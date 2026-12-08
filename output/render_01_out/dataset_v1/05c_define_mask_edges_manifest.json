@@ -1,0 +1,46 @@
+{
+  "created_at": "2026-03-28T19:58:18+01:00",
+  "input_border_root": "output\\render_01_out\\masks_raw_cryptomatte\\cryptomatte\\VRayCryptomatte_border",
+  "output_edge_root": "output\\render_01_out\\dataset_v1",
+  "binarize_output": true,
+  "remove_image_frame_border": true,
+  "frame_border_width": 1,
+  "processed_categories": [
+    {
+      "category_name": "VRayCryptomatte_layer_name",
+      "source_dir": "output\\render_01_out\\masks_raw_cryptomatte\\cryptomatte\\VRayCryptomatte_border\\VRayCryptomatte_layer_name",
+      "files_found": 25,
+      "files_used": 25,
+      "skipped_files": [],
+      "image_size": [
+        512,
+        341
+      ],
+      "output_file": "output\\render_01_out\\dataset_v1\\VRayCryptomatte_layer_name_edge.png"
+    },
+    {
+      "category_name": "VRayCryptomatte_node_material_name",
+      "source_dir": "output\\render_01_out\\masks_raw_cryptomatte\\cryptomatte\\VRayCryptomatte_border\\VRayCryptomatte_node_material_name",
+      "files_found": 44,
+      "files_used": 44,
+      "skipped_files": [],
+      "image_size": [
+        512,
+        341
+      ],
+      "output_file": "output\\render_01_out\\dataset_v1\\VRayCryptomatte_node_material_name_edge.png"
+    },
+    {
+      "category_name": "VRayCryptomatte_node_name_merge",
+      "source_dir": "output\\render_01_out\\masks_raw_cryptomatte\\cryptomatte\\VRayCryptomatte_border\\VRayCryptomatte_node_name_merge",
+      "files_found": 34,
+      "files_used": 34,
+      "skipped_files": [],
+      "image_size": [
+        512,
+        341
+      ],
+      "output_file": "output\\render_01_out\\dataset_v1\\VRayCryptomatte_node_name_merge_edge.png"
+    }
+  ]
+}

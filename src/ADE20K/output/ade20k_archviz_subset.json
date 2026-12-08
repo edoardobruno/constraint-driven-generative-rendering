@@ -1,0 +1,1492 @@
+{
+  "wall": {
+    "ade_id": 1,
+    "class_name": "wall",
+    "layer_name": "wall",
+    "rgb": [
+      120,
+      120,
+      120
+    ]
+  },
+  "building": {
+    "ade_id": 2,
+    "class_name": "building",
+    "layer_name": "building",
+    "rgb": [
+      180,
+      120,
+      120
+    ]
+  },
+  "sky": {
+    "ade_id": 3,
+    "class_name": "sky",
+    "layer_name": "sky",
+    "rgb": [
+      6,
+      230,
+      230
+    ]
+  },
+  "floor": {
+    "ade_id": 4,
+    "class_name": "floor",
+    "layer_name": "floor",
+    "rgb": [
+      80,
+      50,
+      50
+    ]
+  },
+  "tree": {
+    "ade_id": 5,
+    "class_name": "tree",
+    "layer_name": "tree",
+    "rgb": [
+      4,
+      200,
+      3
+    ]
+  },
+  "ceiling": {
+    "ade_id": 6,
+    "class_name": "ceiling",
+    "layer_name": "ceiling",
+    "rgb": [
+      120,
+      120,
+      80
+    ]
+  },
+  "road": {
+    "ade_id": 7,
+    "class_name": "road",
+    "layer_name": "road",
+    "rgb": [
+      140,
+      140,
+      140
+    ]
+  },
+  "bed": {
+    "ade_id": 8,
+    "class_name": "bed",
+    "layer_name": "bed",
+    "rgb": [
+      204,
+      5,
+      255
+    ]
+  },
+  "windowpane": {
+    "ade_id": 9,
+    "class_name": "windowpane",
+    "layer_name": "windowpane",
+    "rgb": [
+      230,
+      230,
+      230
+    ]
+  },
+  "grass": {
+    "ade_id": 10,
+    "class_name": "grass",
+    "layer_name": "grass",
+    "rgb": [
+      4,
+      250,
+      7
+    ]
+  },
+  "cabinet": {
+    "ade_id": 11,
+    "class_name": "cabinet",
+    "layer_name": "cabinet",
+    "rgb": [
+      224,
+      5,
+      255
+    ]
+  },
+  "sidewalk": {
+    "ade_id": 12,
+    "class_name": "sidewalk",
+    "layer_name": "sidewalk",
+    "rgb": [
+      235,
+      255,
+      7
+    ]
+  },
+  "person": {
+    "ade_id": 13,
+    "class_name": "person",
+    "layer_name": "person",
+    "rgb": [
+      150,
+      5,
+      61
+    ]
+  },
+  "earth": {
+    "ade_id": 14,
+    "class_name": "earth",
+    "layer_name": "earth",
+    "rgb": [
+      120,
+      120,
+      70
+    ]
+  },
+  "door": {
+    "ade_id": 15,
+    "class_name": "door",
+    "layer_name": "door",
+    "rgb": [
+      8,
+      255,
+      51
+    ]
+  },
+  "table": {
+    "ade_id": 16,
+    "class_name": "table",
+    "layer_name": "table",
+    "rgb": [
+      255,
+      6,
+      82
+    ]
+  },
+  "mountain": {
+    "ade_id": 17,
+    "class_name": "mountain",
+    "layer_name": "mountain",
+    "rgb": [
+      143,
+      255,
+      140
+    ]
+  },
+  "plant": {
+    "ade_id": 18,
+    "class_name": "plant",
+    "layer_name": "plant",
+    "rgb": [
+      204,
+      255,
+      4
+    ]
+  },
+  "curtain": {
+    "ade_id": 19,
+    "class_name": "curtain",
+    "layer_name": "curtain",
+    "rgb": [
+      255,
+      51,
+      7
+    ]
+  },
+  "chair": {
+    "ade_id": 20,
+    "class_name": "chair",
+    "layer_name": "chair",
+    "rgb": [
+      204,
+      70,
+      3
+    ]
+  },
+  "car": {
+    "ade_id": 21,
+    "class_name": "car",
+    "layer_name": "car",
+    "rgb": [
+      0,
+      102,
+      200
+    ]
+  },
+  "water": {
+    "ade_id": 22,
+    "class_name": "water",
+    "layer_name": "water",
+    "rgb": [
+      61,
+      230,
+      250
+    ]
+  },
+  "painting": {
+    "ade_id": 23,
+    "class_name": "painting",
+    "layer_name": "painting",
+    "rgb": [
+      255,
+      6,
+      51
+    ]
+  },
+  "sofa": {
+    "ade_id": 24,
+    "class_name": "sofa",
+    "layer_name": "sofa",
+    "rgb": [
+      11,
+      102,
+      255
+    ]
+  },
+  "shelf": {
+    "ade_id": 25,
+    "class_name": "shelf",
+    "layer_name": "shelf",
+    "rgb": [
+      255,
+      7,
+      71
+    ]
+  },
+  "house": {
+    "ade_id": 26,
+    "class_name": "house",
+    "layer_name": "house",
+    "rgb": [
+      255,
+      9,
+      224
+    ]
+  },
+  "sea": {
+    "ade_id": 27,
+    "class_name": "sea",
+    "layer_name": "sea",
+    "rgb": [
+      9,
+      7,
+      230
+    ]
+  },
+  "mirror": {
+    "ade_id": 28,
+    "class_name": "mirror",
+    "layer_name": "mirror",
+    "rgb": [
+      220,
+      220,
+      220
+    ]
+  },
+  "rug": {
+    "ade_id": 29,
+    "class_name": "rug",
+    "layer_name": "rug",
+    "rgb": [
+      255,
+      9,
+      92
+    ]
+  },
+  "field": {
+    "ade_id": 30,
+    "class_name": "field",
+    "layer_name": "field",
+    "rgb": [
+      112,
+      9,
+      255
+    ]
+  },
+  "armchair": {
+    "ade_id": 31,
+    "class_name": "armchair",
+    "layer_name": "armchair",
+    "rgb": [
+      8,
+      255,
+      214
+    ]
+  },
+  "seat": {
+    "ade_id": 32,
+    "class_name": "seat",
+    "layer_name": "seat",
+    "rgb": [
+      7,
+      255,
+      224
+    ]
+  },
+  "fence": {
+    "ade_id": 33,
+    "class_name": "fence",
+    "layer_name": "fence",
+    "rgb": [
+      255,
+      184,
+      6
+    ]
+  },
+  "desk": {
+    "ade_id": 34,
+    "class_name": "desk",
+    "layer_name": "desk",
+    "rgb": [
+      10,
+      255,
+      71
+    ]
+  },
+  "rock": {
+    "ade_id": 35,
+    "class_name": "rock",
+    "layer_name": "rock",
+    "rgb": [
+      255,
+      41,
+      10
+    ]
+  },
+  "wardrobe": {
+    "ade_id": 36,
+    "class_name": "wardrobe",
+    "layer_name": "wardrobe",
+    "rgb": [
+      7,
+      255,
+      255
+    ]
+  },
+  "lamp": {
+    "ade_id": 37,
+    "class_name": "lamp",
+    "layer_name": "lamp",
+    "rgb": [
+      224,
+      255,
+      8
+    ]
+  },
+  "bathtub": {
+    "ade_id": 38,
+    "class_name": "bathtub",
+    "layer_name": "bathtub",
+    "rgb": [
+      102,
+      8,
+      255
+    ]
+  },
+  "railing": {
+    "ade_id": 39,
+    "class_name": "railing",
+    "layer_name": "railing",
+    "rgb": [
+      255,
+      61,
+      6
+    ]
+  },
+  "cushion": {
+    "ade_id": 40,
+    "class_name": "cushion",
+    "layer_name": "cushion",
+    "rgb": [
+      255,
+      194,
+      7
+    ]
+  },
+  "base": {
+    "ade_id": 41,
+    "class_name": "base",
+    "layer_name": "base",
+    "rgb": [
+      255,
+      122,
+      8
+    ]
+  },
+  "box": {
+    "ade_id": 42,
+    "class_name": "box",
+    "layer_name": "box",
+    "rgb": [
+      0,
+      255,
+      20
+    ]
+  },
+  "column": {
+    "ade_id": 43,
+    "class_name": "column",
+    "layer_name": "column",
+    "rgb": [
+      255,
+      8,
+      41
+    ]
+  },
+  "signboard": {
+    "ade_id": 44,
+    "class_name": "signboard",
+    "layer_name": "signboard",
+    "rgb": [
+      255,
+      5,
+      153
+    ]
+  },
+  "chest": {
+    "ade_id": 45,
+    "class_name": "chest",
+    "layer_name": "chest",
+    "rgb": [
+      6,
+      51,
+      255
+    ]
+  },
+  "counter": {
+    "ade_id": 46,
+    "class_name": "counter",
+    "layer_name": "counter",
+    "rgb": [
+      235,
+      12,
+      255
+    ]
+  },
+  "sand": {
+    "ade_id": 47,
+    "class_name": "sand",
+    "layer_name": "sand",
+    "rgb": [
+      160,
+      150,
+      20
+    ]
+  },
+  "sink": {
+    "ade_id": 48,
+    "class_name": "sink",
+    "layer_name": "sink",
+    "rgb": [
+      0,
+      163,
+      255
+    ]
+  },
+  "skyscraper": {
+    "ade_id": 49,
+    "class_name": "skyscraper",
+    "layer_name": "skyscraper",
+    "rgb": [
+      140,
+      140,
+      140
+    ]
+  },
+  "fireplace": {
+    "ade_id": 50,
+    "class_name": "fireplace",
+    "layer_name": "fireplace",
+    "rgb": [
+      250,
+      10,
+      15
+    ]
+  },
+  "refrigerator": {
+    "ade_id": 51,
+    "class_name": "refrigerator",
+    "layer_name": "refrigerator",
+    "rgb": [
+      20,
+      255,
+      0
+    ]
+  },
+  "grandstand": {
+    "ade_id": 52,
+    "class_name": "grandstand",
+    "layer_name": "grandstand",
+    "rgb": [
+      31,
+      255,
+      0
+    ]
+  },
+  "path": {
+    "ade_id": 53,
+    "class_name": "path",
+    "layer_name": "path",
+    "rgb": [
+      255,
+      31,
+      0
+    ]
+  },
+  "stairs": {
+    "ade_id": 54,
+    "class_name": "stairs",
+    "layer_name": "stairs",
+    "rgb": [
+      255,
+      224,
+      0
+    ]
+  },
+  "runway": {
+    "ade_id": 55,
+    "class_name": "runway",
+    "layer_name": "runway",
+    "rgb": [
+      153,
+      255,
+      0
+    ]
+  },
+  "case": {
+    "ade_id": 56,
+    "class_name": "case",
+    "layer_name": "case",
+    "rgb": [
+      0,
+      0,
+      255
+    ]
+  },
+  "pool": {
+    "ade_id": 57,
+    "class_name": "pool",
+    "layer_name": "pool",
+    "rgb": [
+      255,
+      71,
+      0
+    ]
+  },
+  "pillow": {
+    "ade_id": 58,
+    "class_name": "pillow",
+    "layer_name": "pillow",
+    "rgb": [
+      0,
+      235,
+      255
+    ]
+  },
+  "screen": {
+    "ade_id": 131,
+    "class_name": "screen",
+    "layer_name": "screen",
+    "rgb": [
+      0,
+      204,
+      255
+    ]
+  },
+  "stairway": {
+    "ade_id": 60,
+    "class_name": "stairway",
+    "layer_name": "stairway",
+    "rgb": [
+      31,
+      0,
+      255
+    ]
+  },
+  "river": {
+    "ade_id": 61,
+    "class_name": "river",
+    "layer_name": "river",
+    "rgb": [
+      11,
+      200,
+      200
+    ]
+  },
+  "bridge": {
+    "ade_id": 62,
+    "class_name": "bridge",
+    "layer_name": "bridge",
+    "rgb": [
+      255,
+      82,
+      0
+    ]
+  },
+  "bookcase": {
+    "ade_id": 63,
+    "class_name": "bookcase",
+    "layer_name": "bookcase",
+    "rgb": [
+      0,
+      255,
+      245
+    ]
+  },
+  "blind": {
+    "ade_id": 64,
+    "class_name": "blind",
+    "layer_name": "blind",
+    "rgb": [
+      0,
+      61,
+      255
+    ]
+  },
+  "coffee": {
+    "ade_id": 65,
+    "class_name": "coffee",
+    "layer_name": "coffee",
+    "rgb": [
+      0,
+      255,
+      112
+    ]
+  },
+  "toilet": {
+    "ade_id": 66,
+    "class_name": "toilet",
+    "layer_name": "toilet",
+    "rgb": [
+      0,
+      255,
+      133
+    ]
+  },
+  "flower": {
+    "ade_id": 67,
+    "class_name": "flower",
+    "layer_name": "flower",
+    "rgb": [
+      255,
+      0,
+      0
+    ]
+  },
+  "book": {
+    "ade_id": 68,
+    "class_name": "book",
+    "layer_name": "book",
+    "rgb": [
+      255,
+      163,
+      0
+    ]
+  },
+  "hill": {
+    "ade_id": 69,
+    "class_name": "hill",
+    "layer_name": "hill",
+    "rgb": [
+      255,
+      102,
+      0
+    ]
+  },
+  "bench": {
+    "ade_id": 70,
+    "class_name": "bench",
+    "layer_name": "bench",
+    "rgb": [
+      194,
+      255,
+      0
+    ]
+  },
+  "countertop": {
+    "ade_id": 71,
+    "class_name": "countertop",
+    "layer_name": "countertop",
+    "rgb": [
+      0,
+      143,
+      255
+    ]
+  },
+  "stove": {
+    "ade_id": 72,
+    "class_name": "stove",
+    "layer_name": "stove",
+    "rgb": [
+      51,
+      255,
+      0
+    ]
+  },
+  "palm": {
+    "ade_id": 73,
+    "class_name": "palm",
+    "layer_name": "palm",
+    "rgb": [
+      0,
+      82,
+      255
+    ]
+  },
+  "kitchen": {
+    "ade_id": 74,
+    "class_name": "kitchen",
+    "layer_name": "kitchen",
+    "rgb": [
+      0,
+      255,
+      41
+    ]
+  },
+  "computer": {
+    "ade_id": 75,
+    "class_name": "computer",
+    "layer_name": "computer",
+    "rgb": [
+      0,
+      255,
+      173
+    ]
+  },
+  "swivel": {
+    "ade_id": 76,
+    "class_name": "swivel",
+    "layer_name": "swivel",
+    "rgb": [
+      10,
+      0,
+      255
+    ]
+  },
+  "boat": {
+    "ade_id": 77,
+    "class_name": "boat",
+    "layer_name": "boat",
+    "rgb": [
+      173,
+      255,
+      0
+    ]
+  },
+  "bar": {
+    "ade_id": 78,
+    "class_name": "bar",
+    "layer_name": "bar",
+    "rgb": [
+      0,
+      255,
+      153
+    ]
+  },
+  "arcade": {
+    "ade_id": 79,
+    "class_name": "arcade",
+    "layer_name": "arcade",
+    "rgb": [
+      255,
+      92,
+      0
+    ]
+  },
+  "hovel": {
+    "ade_id": 80,
+    "class_name": "hovel",
+    "layer_name": "hovel",
+    "rgb": [
+      255,
+      0,
+      255
+    ]
+  },
+  "bus": {
+    "ade_id": 81,
+    "class_name": "bus",
+    "layer_name": "bus",
+    "rgb": [
+      255,
+      0,
+      245
+    ]
+  },
+  "towel": {
+    "ade_id": 82,
+    "class_name": "towel",
+    "layer_name": "towel",
+    "rgb": [
+      255,
+      0,
+      102
+    ]
+  },
+  "light": {
+    "ade_id": 83,
+    "class_name": "light",
+    "layer_name": "light",
+    "rgb": [
+      255,
+      173,
+      0
+    ]
+  },
+  "truck": {
+    "ade_id": 84,
+    "class_name": "truck",
+    "layer_name": "truck",
+    "rgb": [
+      255,
+      0,
+      20
+    ]
+  },
+  "tower": {
+    "ade_id": 85,
+    "class_name": "tower",
+    "layer_name": "tower",
+    "rgb": [
+      255,
+      184,
+      184
+    ]
+  },
+  "chandelier": {
+    "ade_id": 86,
+    "class_name": "chandelier",
+    "layer_name": "chandelier",
+    "rgb": [
+      0,
+      31,
+      255
+    ]
+  },
+  "awning": {
+    "ade_id": 87,
+    "class_name": "awning",
+    "layer_name": "awning",
+    "rgb": [
+      0,
+      255,
+      61
+    ]
+  },
+  "streetlight": {
+    "ade_id": 88,
+    "class_name": "streetlight",
+    "layer_name": "streetlight",
+    "rgb": [
+      0,
+      71,
+      255
+    ]
+  },
+  "booth": {
+    "ade_id": 89,
+    "class_name": "booth",
+    "layer_name": "booth",
+    "rgb": [
+      255,
+      0,
+      204
+    ]
+  },
+  "television": {
+    "ade_id": 90,
+    "class_name": "television",
+    "layer_name": "television",
+    "rgb": [
+      0,
+      255,
+      194
+    ]
+  },
+  "airplane": {
+    "ade_id": 91,
+    "class_name": "airplane",
+    "layer_name": "airplane",
+    "rgb": [
+      0,
+      255,
+      82
+    ]
+  },
+  "dirt": {
+    "ade_id": 92,
+    "class_name": "dirt",
+    "layer_name": "dirt",
+    "rgb": [
+      0,
+      10,
+      255
+    ]
+  },
+  "apparel": {
+    "ade_id": 93,
+    "class_name": "apparel",
+    "layer_name": "apparel",
+    "rgb": [
+      0,
+      112,
+      255
+    ]
+  },
+  "pole": {
+    "ade_id": 94,
+    "class_name": "pole",
+    "layer_name": "pole",
+    "rgb": [
+      51,
+      0,
+      255
+    ]
+  },
+  "land": {
+    "ade_id": 95,
+    "class_name": "land",
+    "layer_name": "land",
+    "rgb": [
+      0,
+      194,
+      255
+    ]
+  },
+  "bannister": {
+    "ade_id": 96,
+    "class_name": "bannister",
+    "layer_name": "bannister",
+    "rgb": [
+      0,
+      122,
+      255
+    ]
+  },
+  "escalator": {
+    "ade_id": 97,
+    "class_name": "escalator",
+    "layer_name": "escalator",
+    "rgb": [
+      0,
+      255,
+      163
+    ]
+  },
+  "ottoman": {
+    "ade_id": 98,
+    "class_name": "ottoman",
+    "layer_name": "ottoman",
+    "rgb": [
+      255,
+      153,
+      0
+    ]
+  },
+  "bottle": {
+    "ade_id": 99,
+    "class_name": "bottle",
+    "layer_name": "bottle",
+    "rgb": [
+      0,
+      255,
+      10
+    ]
+  },
+  "buffet": {
+    "ade_id": 100,
+    "class_name": "buffet",
+    "layer_name": "buffet",
+    "rgb": [
+      255,
+      112,
+      0
+    ]
+  },
+  "poster": {
+    "ade_id": 101,
+    "class_name": "poster",
+    "layer_name": "poster",
+    "rgb": [
+      143,
+      255,
+      0
+    ]
+  },
+  "stage": {
+    "ade_id": 102,
+    "class_name": "stage",
+    "layer_name": "stage",
+    "rgb": [
+      82,
+      0,
+      255
+    ]
+  },
+  "van": {
+    "ade_id": 103,
+    "class_name": "van",
+    "layer_name": "van",
+    "rgb": [
+      163,
+      255,
+      0
+    ]
+  },
+  "ship": {
+    "ade_id": 104,
+    "class_name": "ship",
+    "layer_name": "ship",
+    "rgb": [
+      255,
+      235,
+      0
+    ]
+  },
+  "fountain": {
+    "ade_id": 105,
+    "class_name": "fountain",
+    "layer_name": "fountain",
+    "rgb": [
+      8,
+      184,
+      170
+    ]
+  },
+  "conveyer": {
+    "ade_id": 106,
+    "class_name": "conveyer",
+    "layer_name": "conveyer",
+    "rgb": [
+      133,
+      0,
+      255
+    ]
+  },
+  "canopy": {
+    "ade_id": 107,
+    "class_name": "canopy",
+    "layer_name": "canopy",
+    "rgb": [
+      0,
+      255,
+      92
+    ]
+  },
+  "washer": {
+    "ade_id": 108,
+    "class_name": "washer",
+    "layer_name": "washer",
+    "rgb": [
+      184,
+      0,
+      255
+    ]
+  },
+  "plaything": {
+    "ade_id": 109,
+    "class_name": "plaything",
+    "layer_name": "plaything",
+    "rgb": [
+      255,
+      0,
+      31
+    ]
+  },
+  "swimming": {
+    "ade_id": 110,
+    "class_name": "swimming",
+    "layer_name": "swimming",
+    "rgb": [
+      0,
+      184,
+      255
+    ]
+  },
+  "stool": {
+    "ade_id": 111,
+    "class_name": "stool",
+    "layer_name": "stool",
+    "rgb": [
+      0,
+      214,
+      255
+    ]
+  },
+  "barrel": {
+    "ade_id": 112,
+    "class_name": "barrel",
+    "layer_name": "barrel",
+    "rgb": [
+      255,
+      0,
+      112
+    ]
+  },
+  "basket": {
+    "ade_id": 113,
+    "class_name": "basket",
+    "layer_name": "basket",
+    "rgb": [
+      92,
+      255,
+      0
+    ]
+  },
+  "waterfall": {
+    "ade_id": 114,
+    "class_name": "waterfall",
+    "layer_name": "waterfall",
+    "rgb": [
+      0,
+      224,
+      255
+    ]
+  },
+  "tent": {
+    "ade_id": 115,
+    "class_name": "tent",
+    "layer_name": "tent",
+    "rgb": [
+      112,
+      224,
+      255
+    ]
+  },
+  "bag": {
+    "ade_id": 116,
+    "class_name": "bag",
+    "layer_name": "bag",
+    "rgb": [
+      70,
+      184,
+      160
+    ]
+  },
+  "minibike": {
+    "ade_id": 117,
+    "class_name": "minibike",
+    "layer_name": "minibike",
+    "rgb": [
+      163,
+      0,
+      255
+    ]
+  },
+  "cradle": {
+    "ade_id": 118,
+    "class_name": "cradle",
+    "layer_name": "cradle",
+    "rgb": [
+      153,
+      0,
+      255
+    ]
+  },
+  "oven": {
+    "ade_id": 119,
+    "class_name": "oven",
+    "layer_name": "oven",
+    "rgb": [
+      71,
+      255,
+      0
+    ]
+  },
+  "ball": {
+    "ade_id": 120,
+    "class_name": "ball",
+    "layer_name": "ball",
+    "rgb": [
+      255,
+      0,
+      163
+    ]
+  },
+  "food": {
+    "ade_id": 121,
+    "class_name": "food",
+    "layer_name": "food",
+    "rgb": [
+      255,
+      204,
+      0
+    ]
+  },
+  "step": {
+    "ade_id": 122,
+    "class_name": "step",
+    "layer_name": "step",
+    "rgb": [
+      255,
+      0,
+      143
+    ]
+  },
+  "tank": {
+    "ade_id": 123,
+    "class_name": "tank",
+    "layer_name": "tank",
+    "rgb": [
+      0,
+      255,
+      235
+    ]
+  },
+  "trade": {
+    "ade_id": 124,
+    "class_name": "trade",
+    "layer_name": "trade",
+    "rgb": [
+      133,
+      255,
+      0
+    ]
+  },
+  "microwave": {
+    "ade_id": 125,
+    "class_name": "microwave",
+    "layer_name": "microwave",
+    "rgb": [
+      255,
+      0,
+      235
+    ]
+  },
+  "pot": {
+    "ade_id": 126,
+    "class_name": "pot",
+    "layer_name": "pot",
+    "rgb": [
+      245,
+      0,
+      255
+    ]
+  },
+  "animal": {
+    "ade_id": 127,
+    "class_name": "animal",
+    "layer_name": "animal",
+    "rgb": [
+      255,
+      0,
+      122
+    ]
+  },
+  "bicycle": {
+    "ade_id": 128,
+    "class_name": "bicycle",
+    "layer_name": "bicycle",
+    "rgb": [
+      255,
+      245,
+      0
+    ]
+  },
+  "lake": {
+    "ade_id": 129,
+    "class_name": "lake",
+    "layer_name": "lake",
+    "rgb": [
+      10,
+      190,
+      212
+    ]
+  },
+  "dishwasher": {
+    "ade_id": 130,
+    "class_name": "dishwasher",
+    "layer_name": "dishwasher",
+    "rgb": [
+      214,
+      255,
+      0
+    ]
+  },
+  "blanket": {
+    "ade_id": 132,
+    "class_name": "blanket",
+    "layer_name": "blanket",
+    "rgb": [
+      20,
+      0,
+      255
+    ]
+  },
+  "sculpture": {
+    "ade_id": 133,
+    "class_name": "sculpture",
+    "layer_name": "sculpture",
+    "rgb": [
+      255,
+      255,
+      0
+    ]
+  },
+  "hood": {
+    "ade_id": 134,
+    "class_name": "hood",
+    "layer_name": "hood",
+    "rgb": [
+      0,
+      153,
+      255
+    ]
+  },
+  "sconce": {
+    "ade_id": 135,
+    "class_name": "sconce",
+    "layer_name": "sconce",
+    "rgb": [
+      0,
+      41,
+      255
+    ]
+  },
+  "vase": {
+    "ade_id": 136,
+    "class_name": "vase",
+    "layer_name": "vase",
+    "rgb": [
+      0,
+      255,
+      204
+    ]
+  },
+  "traffic": {
+    "ade_id": 137,
+    "class_name": "traffic",
+    "layer_name": "traffic",
+    "rgb": [
+      41,
+      0,
+      255
+    ]
+  },
+  "tray": {
+    "ade_id": 138,
+    "class_name": "tray",
+    "layer_name": "tray",
+    "rgb": [
+      41,
+      255,
+      0
+    ]
+  },
+  "ashcan": {
+    "ade_id": 139,
+    "class_name": "ashcan",
+    "layer_name": "ashcan",
+    "rgb": [
+      173,
+      0,
+      255
+    ]
+  },
+  "fan": {
+    "ade_id": 140,
+    "class_name": "fan",
+    "layer_name": "fan",
+    "rgb": [
+      0,
+      245,
+      255
+    ]
+  },
+  "pier": {
+    "ade_id": 141,
+    "class_name": "pier",
+    "layer_name": "pier",
+    "rgb": [
+      71,
+      0,
+      255
+    ]
+  },
+  "crt": {
+    "ade_id": 142,
+    "class_name": "crt",
+    "layer_name": "crt",
+    "rgb": [
+      122,
+      0,
+      255
+    ]
+  },
+  "plate": {
+    "ade_id": 143,
+    "class_name": "plate",
+    "layer_name": "plate",
+    "rgb": [
+      0,
+      255,
+      184
+    ]
+  },
+  "monitor": {
+    "ade_id": 144,
+    "class_name": "monitor",
+    "layer_name": "monitor",
+    "rgb": [
+      0,
+      92,
+      255
+    ]
+  },
+  "bulletin": {
+    "ade_id": 145,
+    "class_name": "bulletin",
+    "layer_name": "bulletin",
+    "rgb": [
+      184,
+      255,
+      0
+    ]
+  },
+  "shower": {
+    "ade_id": 146,
+    "class_name": "shower",
+    "layer_name": "shower",
+    "rgb": [
+      0,
+      133,
+      255
+    ]
+  },
+  "radiator": {
+    "ade_id": 147,
+    "class_name": "radiator",
+    "layer_name": "radiator",
+    "rgb": [
+      255,
+      214,
+      0
+    ]
+  },
+  "glass": {
+    "ade_id": 148,
+    "class_name": "glass",
+    "layer_name": "glass",
+    "rgb": [
+      25,
+      194,
+      194
+    ]
+  },
+  "clock": {
+    "ade_id": 149,
+    "class_name": "clock",
+    "layer_name": "clock",
+    "rgb": [
+      102,
+      255,
+      0
+    ]
+  },
+  "flag": {
+    "ade_id": 150,
+    "class_name": "flag",
+    "layer_name": "flag",
+    "rgb": [
+      92,
+      0,
+      255
+    ]
+  }
+}

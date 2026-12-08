@@ -1,0 +1,16 @@
+{
+  "item_id": "render_01|render_01__cam_01__material_walls_v1__layer|open_run|06b_sd15_CN_lora|run_0001|output/render_01_out/runs/06b_sd15_CN_lora/run_0001/masked_inpaint/mi_004_condc02_croma_seed42_s0.90_g9.50_n45.png",
+  "short_item_id": "it_0017_15e34f3e23",
+  "qwen3vl_generation_profile": "sampled_qwen_recommended",
+  "mask_inclusion_mode": "auto",
+  "mask_reference_used": true,
+  "mask_reference_reason": "mask_loaded",
+  "qwen3vl_repair_inference_path_used": null,
+  "qwen3vl_repair_inference_diagnostics": {},
+  "repair_was_attempted": false,
+  "repair_succeeded": false,
+  "repair_parse_mode": null,
+  "repair_parse_error": null,
+  "semantic_drift_check": {},
+  "semantic_drift_suspected": false
+}

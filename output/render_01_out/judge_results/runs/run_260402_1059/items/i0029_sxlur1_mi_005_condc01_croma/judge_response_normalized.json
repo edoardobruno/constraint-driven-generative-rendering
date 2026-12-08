@@ -1,0 +1,63 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'area editata corrisponde esattamente alla parete sinistra e al soffitto adiacente, come definito dalla maschera binaria; nessuna estensione fuori regione è visibile.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 4,
+      "rationale": "La struttura architettonica complessiva (travi, colonne, pavimento) rimane intatta e geometricamente coerente; non si osservano deformazioni proporzionali globali.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 2,
+      "rationale": "Sono visibili sbordamenti cromatici e aloni rosa sui bordi della parete editata che si estendono verso le travi e la cornice della porta; viola il principio di integrazione locale.",
+      "failure_flag": true
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 3,
+      "rationale": "Il colore rosso porpora applicato è vicino al target 'crimson_red', ma presenta una leggera deviazione cromatica verso il magenta che non è giustificata dall'illuminazione ambientale.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 4,
+      "rationale": "La superficie presenta un gradiente di luce coerente e variazioni tonali locali che simulano una texture uniforme; non sono evidenti artefatti di compressione o ingrandimento della texture.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 3,
+      "rationale": "L'illuminazione generale e le ombre sono coerenti con la scena originale, ma l'integrazione cromatica non plausibile ai bordi riduce la credibilità complessiva del rendering.",
+      "failure_flag": false
+    }
+  ],
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita.",
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "La resa complessiva è coerente con il compito ma presenta criticità visibili. La struttura architettonica rimane stabile e il colore applicato è vicino al target. Tuttavia, gli sbordamenti cromatici ai bordi compromettono l'integrazione locale e riducono la credibilità archviz. La luce è coerente ma il colore non risulta perfettamente plausibile.",
+  "main_strengths": [
+    "Preservazione strutturale e proporzionale adeguata",
+    "Gradiente di luce coerente sulla superficie editata"
+  ],
+  "main_weaknesses": [
+    "Sbordamenti cromatici e aloni ai bordi architettonici",
+    "Deviazione cromatica non giustificata dall'illuminazione"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Rendering stabile ma con artefatti di compositing ai bordi.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "near_target"
+}

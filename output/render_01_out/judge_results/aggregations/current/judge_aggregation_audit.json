@@ -1,0 +1,86 @@
+{
+  "judge_output_version_target": "judge_output_v2",
+  "judge_system_version": "judge_system_v1",
+  "judge_prompt_version": "judge_prompt_v1",
+  "judge_rubric_version": "judge_rubric_v1",
+  "active_criteria": [
+    "J1",
+    "J2",
+    "J3",
+    "J4",
+    "J5",
+    "J6"
+  ],
+  "run_root": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/judge_results/runs/run_260402_1059",
+  "run_root_relative": "output/render_01_out/judge_results/runs/run_260402_1059",
+  "items_root": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/judge_results/runs/run_260402_1059/items",
+  "items_root_relative": "output/render_01_out/judge_results/runs/run_260402_1059/items",
+  "aggregation_output_root": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/judge_results/aggregations/current",
+  "aggregation_output_root_relative": "output/render_01_out/judge_results/aggregations/current",
+  "read_stats": {
+    "files_found": 40,
+    "files_read_ok": 40,
+    "files_skipped_unusable": 0
+  },
+  "global_counts": {
+    "total_available_manifest_items": 40,
+    "total_selected_items": 40,
+    "total_present_items": 40,
+    "total_processed_items": 40,
+    "total_valid_items": 40,
+    "total_invalid_items": 0,
+    "repair_attempted_items": 0,
+    "repair_success_items": 0,
+    "semantic_drift_suspected_items": 0
+  },
+  "selection_mode": "manual_subset",
+  "selection_source": "config_manual_folders",
+  "is_subset_run": true,
+  "subset_reason": "selezione manuale per cartelle per analisi qualitativa",
+  "subset_note": "Run subset manual_subset: 40 item selezionati su 40 disponibili. Motivo: selezione manuale per cartelle per analisi qualitativa.",
+  "score_vector_diagnostics": {
+    "checked": true,
+    "is_subset_run": true,
+    "valid_items_count": 40,
+    "distinct_score_vectors": 16,
+    "most_common_vector": [
+      5,
+      5,
+      2,
+      3,
+      4,
+      3
+    ],
+    "most_common_vector_count": 9,
+    "most_common_vector_ratio": 0.225,
+    "warning_triggered": false,
+    "warning_note": null
+  },
+  "rows_count": {
+    "items": 40,
+    "summary_by_run_family": 7,
+    "summary_by_source_type": 2,
+    "summary_by_scene_id": 1,
+    "summary_by_scene_id_run_family": 7,
+    "coverage_summary": 10,
+    "presentation_table": 7
+  },
+  "output_files": {
+    "judge_items_aggregated_json": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/judge_results/aggregations/current/judge_items_aggregated.json",
+    "judge_items_aggregated_csv": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/judge_results/aggregations/current/judge_items_aggregated.csv",
+    "judge_summary_by_run_family_json": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/judge_results/aggregations/current/judge_summary_by_run_family.json",
+    "judge_summary_by_run_family_csv": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/judge_results/aggregations/current/judge_summary_by_run_family.csv",
+    "judge_summary_by_source_type_json": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/judge_results/aggregations/current/judge_summary_by_source_type.json",
+    "judge_summary_by_source_type_csv": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/judge_results/aggregations/current/judge_summary_by_source_type.csv",
+    "judge_summary_by_scene_id_json": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/judge_results/aggregations/current/judge_summary_by_scene_id.json",
+    "judge_summary_by_scene_id_csv": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/judge_results/aggregations/current/judge_summary_by_scene_id.csv",
+    "judge_summary_by_scene_id_run_family_json": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/judge_results/aggregations/current/judge_summary_by_scene_id_run_family.json",
+    "judge_summary_by_scene_id_run_family_csv": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/judge_results/aggregations/current/judge_summary_by_scene_id_run_family.csv",
+    "judge_coverage_summary_json": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/judge_results/aggregations/current/judge_coverage_summary.json",
+    "judge_coverage_summary_csv": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/judge_results/aggregations/current/judge_coverage_summary.csv",
+    "judge_presentation_table_json": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/judge_results/aggregations/current/judge_presentation_table.json",
+    "judge_presentation_table_csv": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/judge_results/aggregations/current/judge_presentation_table.csv",
+    "judge_runner_summaries_snapshot_json": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/judge_results/aggregations/current/judge_runner_summaries_snapshot.json"
+  },
+  "support_metric_note": "support_sorting_metric_experimental viene usato solo come metrica di supporto ordinabile e non sostituisce la lettura rubric-based criteriale. mean_j1_to_j6_support resta disponibile come alias legacy."
+}

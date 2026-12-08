@@ -1,0 +1,61 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'editing è accuratamente confinato alla parete laterale sinistra, rispettando l'estensione definita dalla maschera binaria senza sovrapposizioni o sbordi visibili su elementi strutturali adiacenti.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 4,
+      "rationale": "La struttura architettonica rimane integra: travi, colonne e pavimento mantengono proporzioni e geometrie originali, con nessuna distorsione visibile fuori dalla zona editata.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 2,
+      "rationale": "I bordi dell'editing mostrano un marcato bleeding cromatico verso la cornice della porta e la parete adiacente, violando la continuità visiva e compromettendo l'integrazione dell'edit nel contesto architettonico.",
+      "failure_flag": true
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 3,
+      "rationale": "Il colore rosso crudo è stato applicato correttamente nella zona editata, ma presenta una leggera saturazione non uniforme che suggerisce variazioni di illuminazione locale non plausibili, nonostante l'instruzione fosse di mantenere l'illuminazione invariata.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 4,
+      "rationale": "La superficie della parete appare omogenea e priva di artefatti di texture ingrandita o compressa; il gradiente di luce coerente indica una simulazione superficiale realistica, sebbene i bordi siano compromessi da bleeding.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 3,
+      "rationale": "La scena mantiene una coerenza globale nell'illuminazione e negli effetti di riflessione, ma il bleeding ai bordi e la deviazione cromatica locale riducono la plausibilità professionale del rendering finale.",
+      "failure_flag": false
+    }
+  ],
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita.",
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "La resa complessiva è coerente con il compito ma mostra criticità visibili. La struttura resta sufficientemente stabile. La componente cromatica e la credibilità archviz richiedono revisione.",
+  "main_strengths": [
+    "Preservazione volumetrica complessiva adeguata"
+  ],
+  "main_weaknesses": [
+    "Coerenza cromatica non pienamente plausibile"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Output stabile ma con limiti cromatici rilevanti in contesto archviz.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "near_target"
+}

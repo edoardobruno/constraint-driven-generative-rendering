@@ -1,0 +1,63 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'area editata corrisponde perfettamente alla maschera fornita, inclusi gli spigoli architettonici e le intersezioni con pareti adiacenti.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 5,
+      "rationale": "Tutte le strutture architettoniche esterne alla maschera rimangono inalterate; nessuna deformazione geometrica o distorsione visibile.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 3,
+      "rationale": "Sono visibili leggeri sbordamenti cromatici lungo i bordi verticali della parete editata, che compromettono l'integrazione con l'ambiente circostante.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 3,
+      "rationale": "La tonalità beige taupe richiesta è stata applicata globalmente, ma presenta una deviazione cromatica uniforme rispetto alla matrice target, non dovuta a variazioni di illuminazione locale plausibili.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 4,
+      "rationale": "La superficie presenta un gradiente di luce coerente e microstrutture tonali naturali, senza evidenze di texture ingrandite o rimpicciolite in modo incoerente.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 3,
+      "rationale": "L'immagine mantiene un'illuminazione coerente e riflessi plausibili, ma la deviazione cromatica e i bleeding ai bordi riducono la credibilità complessiva in contesto archviz.",
+      "failure_flag": false
+    }
+  ],
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "La resa complessiva è coerente con il compito ma presenta criticità visibili. La struttura globale rimane stabile. La componente cromatica e la credibilità archviz richiedono revisione per eliminare artefatti di compositing e migliorare la fedeltà tonale.",
+  "main_strengths": [
+    "Preservazione volumetrica complessiva adeguata",
+    "Gradiente luminoso coerente sulla parete editata"
+  ],
+  "main_weaknesses": [
+    "Bleeding cromatico sui bordi architettonici",
+    "Deviazione cromatica non plausibilmente spiegata dall’illuminazione"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Output stabile ma con limiti cromatici rilevanti in contesto archviz.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "off_target",
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita."
+}

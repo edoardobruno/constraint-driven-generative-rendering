@@ -1,0 +1,63 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'edit è confinato esattamente alla parete sinistra come indicato dalla maschera, senza estensione verso altre superfici visibili.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 5,
+      "rationale": "La struttura architettonica globale, incluse travi, soffitto e pavimento, rimane inalterata e geometricamente coerente.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 2,
+      "rationale": "Sbordamento cromatico evidente sul bordo inferiore della parete e sul cornicione superiore, violando l'integrità visiva del rendering.",
+      "failure_flag": true
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 3,
+      "rationale": "Colore rosso acceso corrisponde al valore target, ma presenta sfumature locali non uniformi che suggeriscono variabilità di illuminazione non desiderata.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 4,
+      "rationale": "La superficie mantiene texture uniforme senza ingrandimenti o deformazioni, con gradiente di luce coerente che supporta la percezione di materiale solido.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 3,
+      "rationale": "L'illuminazione e gli oggetti rimangono plausibilmente coerenti, ma i bleeding ai bordi compromettono la qualità professionale del rendering finale.",
+      "failure_flag": false
+    }
+  ],
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "L'edit è accuratamente localizzato e la struttura globale è intatta, ma i bleeding ai bordi compromettono l'integrazione visiva. La cromatica è vicina al target ma con sfumature inconsistenti. La credibilità archviz è ridotta per artefatti di compositing.",
+  "main_strengths": [
+    "Preservazione geometrica completa dell'ambiente",
+    "Texture superficiale coerente e non degradata"
+  ],
+  "main_weaknesses": [
+    "Bleeding cromatico sui bordi architettonici",
+    "Sfumature cromatiche non uniformi"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Rendering strutturalmente corretto ma con artefatti di integrazione visiva.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "near_target",
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita."
+}

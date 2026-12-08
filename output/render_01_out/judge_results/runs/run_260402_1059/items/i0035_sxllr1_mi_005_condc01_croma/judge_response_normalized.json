@@ -1,0 +1,61 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'editing è confinato alla porzione di parete designata dalla maschera binaria, senza estensione su superfici adiacenti o elementi strutturali.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 4,
+      "rationale": "La struttura architettonica rimane invariata, con travi e colonne mantenute in posizione e proporzioni originali.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 2,
+      "rationale": "Sono visibili sbordamenti cromatici sulle cornici e sul soffitto adiacente, indicando blending imperfetto e perdita di definizione ai confini.",
+      "failure_flag": true
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 3,
+      "rationale": "Il colore rosso è coerente con la descrizione 'crimson_red', ma presenta variazioni tonali locali non uniformi che suggeriscono sfumature non intenzionali.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 3,
+      "rationale": "La superficie presenta gradiente di luce coerente e microstruttura uniforme, compatibile con un rivestimento pittorico fotorealistico.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 3,
+      "rationale": "L'illuminazione globale è plausibile e i riflessi sugli arredi mantengono coerenza con la nuova parete, nonostante i problemi di integrazione ai bordi.",
+      "failure_flag": false
+    }
+  ],
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita.",
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "L'editing risulta correttamente localizzato e la struttura architettonica è ben conservata. Tuttavia, gli sbordamenti cromatici ai bordi riducono significativamente l'integrazione visiva. La cromatica è vicina al target ma con variazioni locali. La credibilità archviz è sufficiente ma compromessa dall'integrazione superficiale.",
+  "main_strengths": [
+    "Preservazione strutturale e lighting coerente"
+  ],
+  "main_weaknesses": [
+    "Sbordamenti cromatici ai bordi architettonici"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Edit localizzato ma con artefatti di blending visibili ai bordi.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "near_target"
+}

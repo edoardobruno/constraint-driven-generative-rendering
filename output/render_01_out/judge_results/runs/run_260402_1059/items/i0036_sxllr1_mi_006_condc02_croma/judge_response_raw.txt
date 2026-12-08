@@ -1,0 +1,62 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'area editata corrisponde perfettamente alla maschera fornita, inclusi gli angoli e le intersezioni con travi e cornici. Nessuna estensione o omissione visibile.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 5,
+      "rationale": "Tutti gli elementi strutturali (travi, colonne, pavimento) mantengono le loro posizioni e proporzioni senza deformazioni. La geometria complessiva è invariata.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 2,
+      "rationale": "Sono visibili sbordamenti cromatici netti sui bordi tra parete rossa e soffitto, travi e finestre. Il bleeding è evidente e compromette l'integrazione visiva locale.",
+      "failure_flag": true
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 3,
+      "rationale": "Il colore rosso è stato applicato in modo uniforme nell'area editata, ma presenta una saturazione eccessiva rispetto al valore target [180,30,30], con leggero calo di luminosità sui bordi per effetto del lighting ambiente.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 4,
+      "rationale": "La superficie appare uniforme e priva di texture aggiuntiva. Non ci sono deformazioni microstrutturali. Tuttavia, manca la microstruttura tipica di pittura murale (grana, granulazione) per una resa fotorealistica.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 3,
+      "rationale": "L'illuminazione globale è coerente con la scena originale, ma l'integrazione dei bordi rossi genera artefatti visivi. La credibilità è ridotta dall'effetto di bleeding sulle strutture adiacenti.",
+      "failure_flag": false
+    }
+  ],
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "La resa complessiva mantiene la struttura architettonica intatta, ma presenta sbordamenti cromatici significativi ai bordi che riducono la coerenza visiva locale. La saturazione del colore è leggermente fuori target, mentre la microstruttura manca di dettaglio. La credibilità archviz è compromessa dall'integrazione non perfetta.",
+  "main_strengths": [
+    "Preservazione geometrica completa e stabilità strutturale"
+  ],
+  "main_weaknesses": [
+    "Bleeding cromatico sui bordi architettonici",
+    "Saturazione colore leggermente eccessiva"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Output stabile ma con limiti cromatici rilevanti in contesto archviz.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "near_target",
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita."
+}

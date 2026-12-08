@@ -1,0 +1,213 @@
+{
+  "created_at": "2026-04-11T09:12:30",
+  "runtime_mode": "colab",
+  "project_root": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen",
+  "dataset_sample_dir": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/dataset_v1",
+  "rgb_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/dataset_v1/rgb.png",
+  "mask_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/dataset_v1/mask_edit.png",
+  "hf_cache_dir": "/content/hf_cache",
+  "orig_size": {
+    "w": 512,
+    "h": 341
+  },
+  "work_size": {
+    "w": 1024,
+    "h": 680
+  },
+  "device": "cuda",
+  "dtype": "torch.float16",
+  "models": {
+    "sdxl_base": "stabilityai/stable-diffusion-xl-base-1.0",
+    "sdxl_inpaint": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+    "controlnet_depth": "diffusers/controlnet-depth-sdxl-1.0",
+    "controlnet_seg": "SargeZT/sdxl-controlnet-seg",
+    "controlnet_tile": "xinsir/controlnet-tile-sdxl-1.0",
+    "controlnet_canny": "xinsir/controlnet-canny-sdxl-1.0"
+  },
+  "controlnet_enabled": {
+    "depth": false,
+    "seg": false,
+    "tile": false,
+    "edge": false
+  },
+  "controlnet_scales": {
+    "depth": 0.9,
+    "seg": 0.8,
+    "tile": 0.4,
+    "edge": 0.5
+  },
+  "depth_source_path": null,
+  "seg_source_path": null,
+  "edge_source_path": null,
+  "safety_checker_disabled": true,
+  "prompt": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+  "negative_prompt": "object insertion, low quality, blurry, distorted geometry, warped perspective, extra furniture, missing furniture, unrealistic lighting, color bleeding outside masked walls, overexposed, underexposed, artifacts, text, watermark",
+  "mask_diagnostics": {
+    "binarize_threshold": 80,
+    "coverage_min": 0.001,
+    "coverage_max": 0.95,
+    "work_mask_coverage": 0.2530575022977941,
+    "hard_mask_latents": false,
+    "hard_mask_threshold": 0.5,
+    "output_composite_edge_blur_px": 0
+  },
+  "sdxl_runtime": {
+    "sdxl_time_ids_mode": "train",
+    "sdxl_size_kwargs_requested": {
+      "original_size": [
+        680,
+        1024
+      ],
+      "target_size": [
+        680,
+        1024
+      ],
+      "crops_coords_top_left": [
+        0,
+        0
+      ],
+      "negative_original_size": [
+        680,
+        1024
+      ],
+      "negative_target_size": [
+        680,
+        1024
+      ],
+      "negative_crops_coords_top_left": [
+        0,
+        0
+      ]
+    }
+  },
+  "protocol": {
+    "num_images_per_condition": 1,
+    "seed_start": 42,
+    "use_same_seeds_across_conditions": true,
+    "condition_selection": {
+      "num_active_conditions": 6
+    },
+    "conditions": [
+      {
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c01",
+        "condition_group": "standard",
+        "uses_original_croma": false,
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.15,
+        "prompt_only_guidance_scale": 6.0,
+        "masked_inpaint_strength": 0.62,
+        "masked_inpaint_guidance_scale": 6.8,
+        "inpaint_masked_content": "original",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 0
+      },
+      {
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c02",
+        "condition_group": "standard",
+        "uses_original_croma": false,
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.22,
+        "prompt_only_guidance_scale": 6.8,
+        "masked_inpaint_strength": 0.68,
+        "masked_inpaint_guidance_scale": 7.6,
+        "inpaint_masked_content": "original",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 0
+      },
+      {
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c03",
+        "condition_group": "standard",
+        "uses_original_croma": false,
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.28,
+        "prompt_only_guidance_scale": 7.6,
+        "masked_inpaint_strength": 0.74,
+        "masked_inpaint_guidance_scale": 8.6,
+        "inpaint_masked_content": "original",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 0
+      },
+      {
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c04",
+        "condition_group": "standard",
+        "uses_original_croma": false,
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.36,
+        "prompt_only_guidance_scale": 8.8,
+        "masked_inpaint_strength": 0.8,
+        "masked_inpaint_guidance_scale": 9.8,
+        "inpaint_masked_content": "original",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 0
+      },
+      {
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c05",
+        "condition_group": "standard",
+        "uses_original_croma": false,
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.45,
+        "prompt_only_guidance_scale": 10.0,
+        "masked_inpaint_strength": 0.88,
+        "masked_inpaint_guidance_scale": 11.0,
+        "inpaint_masked_content": "original",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 0
+      },
+      {
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c06",
+        "condition_group": "standard",
+        "uses_original_croma": false,
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.5,
+        "prompt_only_guidance_scale": 11.0,
+        "masked_inpaint_strength": 0.95,
+        "masked_inpaint_guidance_scale": 11.5,
+        "inpaint_masked_content": "original",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 0
+      }
+    ]
+  }
+}

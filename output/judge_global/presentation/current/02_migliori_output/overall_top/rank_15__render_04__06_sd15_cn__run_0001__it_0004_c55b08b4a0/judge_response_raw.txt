@@ -1,0 +1,62 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'edit è confinato esattamente alla zona delle pareti indicate dalla maschera, senza estensioni o sovrapposizioni nei settori circostanti.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 5,
+      "rationale": "Tutte le strutture architettoniche rimangono inalterate, comprese le travi, le colonne e gli elementi mobili, senza deformazioni o distorsioni.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 3,
+      "rationale": "I bordi mostrano leggero bleeding cromatico verso le zone adiacenti, causando un effetto di sfumatura non desiderato sulle giunzioni architettoniche.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 3,
+      "rationale": "La tonalità risultante si discosta dall'obiettivo [151,137,115] per un valore RGB medio inferiore, con tendenza a un beige più chiaro rispetto al sand richiesto.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 4,
+      "rationale": "La superficie presenta un gradiente di luce coerente e variazioni tonali plausibili, senza perdita di microstruttura o ingrandimento forzato della texture.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 3,
+      "rationale": "L'illuminazione rimane coerente ma la mancanza di fedeltà cromatica e i bordi non perfettamente integrati riducono la credibilità del rendering finale.",
+      "failure_flag": false
+    }
+  ],
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "La resa complessiva è coerente con il compito ma presenta criticità visibili. La struttura rimane stabile, ma la correttezza cromatica e l'integrazione ai bordi richiedono revisione. La credibilità archviz è compromessa dai difetti locali.",
+  "main_strengths": [
+    "Preservazione volumetrica complessiva adeguata"
+  ],
+  "main_weaknesses": [
+    "Coerenza cromatica non pienamente plausibile",
+    "Bleeding ai bordi architettonici rilevante"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Output stabile ma con limiti cromatici e di integrazione ai bordi.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "off_target",
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita."
+}

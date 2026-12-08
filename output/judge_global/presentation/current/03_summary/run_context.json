@@ -1,0 +1,7 @@
+{
+  "source_mode": "global_15e",
+  "global_aggregation_root": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\judge_global\\aggregations\\current",
+  "per_scene_roots": [],
+  "global_items_csv": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\judge_global\\aggregations\\current\\judge_items_aggregated.csv",
+  "global_best_model_csv": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\judge_global\\aggregations\\current\\judge_best_model_ranking.csv"
+}

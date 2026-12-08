@@ -1,0 +1,94 @@
+{
+  "item_id": "render_01|render_01__cam_01__material_walls_v1__layer|open_run|07b_sdxl_CN_lora|run_0001|output/render_01_out/runs/07b_sdxl_CN_lora/run_0001/masked_inpaint/mi_002_condc02_seed42_s0.90_g7.00_n45.png",
+  "short_item_id": "it_0033_4a122c657c",
+  "qwen3vl_generation_profile": "sampled_qwen_recommended",
+  "mask_inclusion_mode": "auto",
+  "mask_reference_used": true,
+  "mask_reference_reason": "mask_loaded",
+  "mask_reference_path": "output/render_01_out/dataset_v1/mask_edit.png",
+  "qwen3vl_inference_path_used": "official_one_pass",
+  "qwen3vl_inference_diagnostics": {
+    "qwen3vl_inference_path_used": "official_one_pass",
+    "qwen3vl_inference_path_priority": [
+      "official_one_pass",
+      "compatibility_two_stage_fallback"
+    ],
+    "primary_inference_attempted": true,
+    "primary_inference_error": null,
+    "fallback_reason": null,
+    "fallback_exception_type": null,
+    "message_normalization_applied": false,
+    "message_normalization_notes": [],
+    "generation_kwargs_adjustment": "presence_penalty_removed_after_runtime_error"
+  },
+  "qwen3vl_repair_inference_path_used": null,
+  "qwen3vl_repair_inference_diagnostics": {},
+  "direct_parse_mode": "parsed_direct",
+  "direct_parse_error": null,
+  "direct_parsed_payload": {
+    "criteria": [
+      {
+        "criterion_id": "J1",
+        "criterion_name": "Localizzazione percettiva dell'edit",
+        "score": 5,
+        "rationale": "L'area editata corrisponde perfettamente alla maschera binaria fornita, senza estensioni o omissioni visibili.",
+        "failure_flag": false
+      },
+      {
+        "criterion_id": "J2",
+        "criterion_name": "Preservazione strutturale globale",
+        "score": 4,
+        "rationale": "Gli elementi architettonici fuori dall'area editata (travi, pavimento, mobili) rimangono invariati e mantengono la loro geometria originaria.",
+        "failure_flag": false
+      },
+      {
+        "criterion_id": "J3",
+        "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+        "score": 2,
+        "rationale": "Sono visibili sbordamenti cromatici netti ai bordi della parete editata, che si estendono verso le travi e l'imbottitura circostante, violando il principio di integrazione locale.",
+        "failure_flag": true
+      },
+      {
+        "criterion_id": "J4",
+        "criterion_name": "Correttezza cromatica percettiva",
+        "score": 4,
+        "rationale": "Il colore rosso scarlatto è stato applicato con fedeltà cromatica rispetto alla specifica RGB [180,30,30], senza variazioni indesiderate dovute a illuminazione locale.",
+        "failure_flag": false
+      },
+      {
+        "criterion_id": "J5",
+        "criterion_name": "Plausibilita superficiale e microstrutturale",
+        "score": 3,
+        "rationale": "La superficie appare uniforme e priva di texture o microstrutture, coerentemente con la richiesta di colore solido, ma manca di gradiente di luce che confermerebbe la plausibilità fisica della superficie.",
+        "failure_flag": false
+      },
+      {
+        "criterion_id": "J6",
+        "criterion_name": "Credibilita professionale archviz complessiva",
+        "score": 3,
+        "rationale": "L'illuminazione globale e le ombre rimangono coerenti con la scena originale, ma la presenza di bleeding cromatico ai bordi compromette la credibilità professionale del rendering.",
+        "failure_flag": false
+      }
+    ],
+    "overall_band": "acceptable_with_issues",
+    "executive_summary": "L'editing è correttamente localizzato e rispetta le proporzioni globali, ma presenta sbordamenti cromatici significativi ai bordi che ne riducono la qualità professionale. La fedeltà cromatica è buona, mentre la plausibilità superficiale è limitata dalla mancanza di dettaglio e gradiente luminoso.",
+    "main_strengths": [
+      "Localizzazione precisa dell'edit",
+      "Preservazione strutturale globale"
+    ],
+    "main_weaknesses": [
+      "Bleeding cromatico ai bordi architettonici",
+      "Assenza di gradiente luminoso sulla superficie editata"
+    ],
+    "critical_failures": [],
+    "presentation_reason": "Editing localizzato ma con artefatti di compositing visibili ai bordi.",
+    "recommended_use": "needs_manual_review",
+    "texture_preservation_status": "flattened",
+    "lighting_consistency_status": "consistent",
+    "attribute_fidelity_status": "on_target",
+    "global_notes": "Campo legacy mantenuto per retrocompatibilita."
+  },
+  "repair_parse_mode": "not_executed",
+  "repair_parse_error": null,
+  "repair_parsed_payload": null
+}

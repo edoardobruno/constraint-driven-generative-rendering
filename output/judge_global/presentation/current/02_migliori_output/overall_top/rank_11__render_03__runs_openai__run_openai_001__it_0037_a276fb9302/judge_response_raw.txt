@@ -1,0 +1,63 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'area editata corrisponde perfettamente alla maschera fornita, inclusi gli spigoli architettonici e le zone di transizione con soffitto e pavimento.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 5,
+      "rationale": "Tutti gli elementi estranei al muro target (arredi, illuminazione, finestre, geometrie) sono invariati e rispettano l'orientamento spaziale originale.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 3,
+      "rationale": "Sono presenti leggere sfumature di colore ai bordi del muro, suggerendo una transizione non perfetta, ma senza bleeding visibile su elementi strutturali adiacenti.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 4,
+      "rationale": "Il colore beige matto è stato applicato uniformemente, con leggera deviazione tonale dovuta a riflesso ambientale, non a scelta cromatica errata.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 4,
+      "rationale": "La texture presenta gradiente di luce coerente e microvariazioni tonali che simulano la superficie murale, senza ingrandimenti o distorsioni.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 4,
+      "rationale": "L'illuminazione e le ombre mantengono coerenza con la fonte luminosa originale, e la composizione spaziale rimane plausibile per un contesto architettonico.",
+      "failure_flag": false
+    }
+  ],
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "L'editing ha mantenuto la localizzazione precisa e la struttura globale senza alterazioni fuori area. La cromatica e la microstruttura mostrano lievi imperfezioni, ma non compromettono la credibilità professionale dell'immagine.",
+  "main_strengths": [
+    "Precisione nella localizzazione dell'edit",
+    "Coerenza luminica e strutturale globale"
+  ],
+  "main_weaknesses": [
+    "Sfumatura marginale ai bordi del muro",
+    "Leggera deviazione cromatica dovuta a illuminazione"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Editing accurato con limiti minimi di integrazione perimetrale.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "near_target",
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita."
+}

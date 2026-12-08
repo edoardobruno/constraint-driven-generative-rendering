@@ -1,0 +1,63 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'edit è confinato esattamente all'interno della maschera fornita, senza estensione su superfici non target, confermando precisione di selezione e rispetto del dominio editabile.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 5,
+      "rationale": "Tutte le strutture architettoniche esterne alla regione editata sono inalterate, inclusi cornicioni, pavimenti, illuminazione e mobili, garantendo integrità del contesto spaziale.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 3,
+      "rationale": "Sono presenti leggeri sbordamenti cromatici sui bordi verticali delle pareti, che compromettono l'integrazione visiva con gli elementi adiacenti, ma non deformano la geometria.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 4,
+      "rationale": "Il colore applicato è vicino al target RGB [151,137,115], con saturazione adeguata, ma presenta lievi deviazioni tonali rispetto alla luce ambientale, causando un effetto di 'flat tint' non completamente integrato.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 4,
+      "rationale": "La superficie mantiene una grana uniforme e coerente con la scala percettiva del materiale, con gradiente di luce plausibile lungo le pareti, confermando integrità microstrutturale non degradata.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 4,
+      "rationale": "L'illuminazione e i riflessi mantengono coerenza globale con la scena originale, senza artefatti significativi; tuttavia, la mancata integrazione cromatica ai bordi riduce il realismo finale.",
+      "failure_flag": false
+    }
+  ],
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "L'editing è accuratamente localizzato e rispetta la struttura globale della scena, ma presenta sbordamenti cromatici ai bordi e una deviazione tonale non pienamente integrata. La credibilità archviz rimane accettabile sebbene con limiti visibili. La texture e l'illuminazione sono mantenute in modo plausibile.",
+  "main_strengths": [
+    "Precisione nella localizzazione dell'edit",
+    "Integrità strutturale e luminosa globale"
+  ],
+  "main_weaknesses": [
+    "Sbordamenti cromatici ai bordi architettonici",
+    "Deviazione cromatica non plausibilmente integrata"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Editing localizzato con integrità strutturale, ma con artefatti visivi marginali sui bordi.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "near_target",
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita."
+}

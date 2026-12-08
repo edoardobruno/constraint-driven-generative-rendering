@@ -1,0 +1,62 @@
+[
+  {
+    "scene_id_hint": "render_01",
+    "aggregation_root": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_01_out\\judge_results\\aggregations\\current",
+    "aggregation_root_relative": "output\\render_01_out\\judge_results\\aggregations\\current",
+    "scene_output_root": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_01_out",
+    "scene_output_root_relative": "output\\render_01_out",
+    "items_loaded_count": 40,
+    "is_subset_run": true,
+    "subset_note": "Run subset manual_subset: 40 item selezionati su 40 disponibili. Motivo: selezione manuale per cartelle per analisi qualitativa."
+  },
+  {
+    "scene_id_hint": "render_02",
+    "aggregation_root": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_02_out\\judge_results\\aggregations\\current",
+    "aggregation_root_relative": "output\\render_02_out\\judge_results\\aggregations\\current",
+    "scene_output_root": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_02_out",
+    "scene_output_root_relative": "output\\render_02_out",
+    "items_loaded_count": 40,
+    "is_subset_run": true,
+    "subset_note": "Run subset manual_subset: 40 item selezionati su 40 disponibili. Motivo: selezione manuale per cartelle per analisi qualitativa."
+  },
+  {
+    "scene_id_hint": "render_03",
+    "aggregation_root": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_03_out\\judge_results\\aggregations\\current",
+    "aggregation_root_relative": "output\\render_03_out\\judge_results\\aggregations\\current",
+    "scene_output_root": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_03_out",
+    "scene_output_root_relative": "output\\render_03_out",
+    "items_loaded_count": 40,
+    "is_subset_run": true,
+    "subset_note": "Run subset manual_subset: 40 item selezionati su 40 disponibili. Motivo: selezione manuale per cartelle per analisi qualitativa."
+  },
+  {
+    "scene_id_hint": "render_04",
+    "aggregation_root": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_04_out\\judge_results\\aggregations\\current",
+    "aggregation_root_relative": "output\\render_04_out\\judge_results\\aggregations\\current",
+    "scene_output_root": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_04_out",
+    "scene_output_root_relative": "output\\render_04_out",
+    "items_loaded_count": 40,
+    "is_subset_run": true,
+    "subset_note": "Run subset manual_subset: 40 item selezionati su 40 disponibili. Motivo: selezione manuale per cartelle per analisi qualitativa."
+  },
+  {
+    "scene_id_hint": "render_05",
+    "aggregation_root": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_05_out\\judge_results\\aggregations\\current",
+    "aggregation_root_relative": "output\\render_05_out\\judge_results\\aggregations\\current",
+    "scene_output_root": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_05_out",
+    "scene_output_root_relative": "output\\render_05_out",
+    "items_loaded_count": 40,
+    "is_subset_run": true,
+    "subset_note": "Run subset manual_subset: 40 item selezionati su 40 disponibili. Motivo: selezione manuale per cartelle per analisi qualitativa."
+  },
+  {
+    "scene_id_hint": "render_06",
+    "aggregation_root": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_06_out\\judge_results\\aggregations\\current",
+    "aggregation_root_relative": "output\\render_06_out\\judge_results\\aggregations\\current",
+    "scene_output_root": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_06_out",
+    "scene_output_root_relative": "output\\render_06_out",
+    "items_loaded_count": 40,
+    "is_subset_run": true,
+    "subset_note": "Run subset manual_subset: 40 item selezionati su 40 disponibili. Motivo: selezione manuale per cartelle per analisi qualitativa."
+  }
+]

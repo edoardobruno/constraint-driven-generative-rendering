@@ -1,0 +1,63 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'editing è confinato esattamente alla porzione di parete designata dalla maschera, senza estensioni o sbordamenti visibili in zone non target.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 5,
+      "rationale": "Tutti gli elementi architettonici circostanti mantengono la loro forma, dimensione e relazione spaziale senza deformazioni o distorsioni.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 4,
+      "rationale": "I bordi dell'editing mostrano leggeri aloni cromatici che compromettono l'integrazione, ma non vi sono deformazioni strutturali o bleeding significativo sui materiali adiacenti.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 3,
+      "rationale": "La tonalità beige taupe è correttamente applicata nella regione target, ma presenta deviazioni cromatiche rispetto al valore RGB target [195, 175, 155] per effetto di illuminazione locale non uniforme.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 4,
+      "rationale": "La superficie presenta una grana coerente e graduale, con gradiente di luce plausibile che suggerisce illuminazione ambientale naturale, senza ingrandimenti o riduzioni di scala texture non giustificate.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 4,
+      "rationale": "L'immagine mantiene l'equilibrio ottico e la coerenza luminosa globale, con ombre e riflessi plausibili, sebbene la cromatica locale sia parzialmente distorta da effetti di luce.",
+      "failure_flag": false
+    }
+  ],
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "La modifica è accuratamente localizzata e rispetta la geometria globale, ma presenta aloni cromatici ai bordi e deviazioni tonali non completamente allineate al target. La microstruttura e la coerenza luce sono soddisfacenti. La credibilità complessiva rimane accettabile ma richiede correzioni cromatiche precise.",
+  "main_strengths": [
+    "Preservazione geometrica e strutturale perfetta",
+    "Gradiente di luce coerente e plausibile sulle pareti"
+  ],
+  "main_weaknesses": [
+    "Aloni cromatici ai bordi dell'editing",
+    "Deviazioni cromatiche rispetto al target RGB"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Output stabile ma con artefatti cromatici marginali in zona edit.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "near_target",
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita."
+}

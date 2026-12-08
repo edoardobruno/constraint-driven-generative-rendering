@@ -1,0 +1,39 @@
+{
+  "num_cases": 1,
+  "num_checkpoints": 10,
+  "mean_roi_mae_lora_vs_target": 22.96799659729004,
+  "std_roi_mae_lora_vs_target": 5.440825047580335,
+  "mean_protected_region_mae": 7.835692739486694,
+  "best_checkpoint_by_roi_mae": {
+    "checkpoint_name": "lora_step002500.safetensors",
+    "mean_roi_mae": 18.424591064453125
+  },
+  "worst_checkpoint_by_roi_mae": {
+    "checkpoint_name": "lora_step000250.safetensors",
+    "mean_roi_mae": 37.46688461303711
+  },
+  "mean_roi_mae_per_checkpoint": {
+    "lora_step000250.safetensors": 37.46688461303711,
+    "lora_step000500.safetensors": 27.041440963745117,
+    "lora_step000750.safetensors": 23.419567108154297,
+    "lora_step001000.safetensors": 23.042497634887695,
+    "lora_step001250.safetensors": 20.348230361938477,
+    "lora_step001500.safetensors": 18.680402755737305,
+    "lora_step001750.safetensors": 18.866012573242188,
+    "lora_step002000.safetensors": 21.148651123046875,
+    "lora_step002250.safetensors": 21.241687774658203,
+    "lora_step002500.safetensors": 18.424591064453125
+  },
+  "mean_protected_region_mae_per_checkpoint": {
+    "lora_step000250.safetensors": 7.257126808166504,
+    "lora_step000500.safetensors": 6.968391418457031,
+    "lora_step000750.safetensors": 8.85898208618164,
+    "lora_step001000.safetensors": 6.6016058921813965,
+    "lora_step001250.safetensors": 7.444851875305176,
+    "lora_step001500.safetensors": 8.393587112426758,
+    "lora_step001750.safetensors": 7.608191967010498,
+    "lora_step002000.safetensors": 7.713836669921875,
+    "lora_step002250.safetensors": 7.891207218170166,
+    "lora_step002500.safetensors": 9.619146347045898
+  }
+}

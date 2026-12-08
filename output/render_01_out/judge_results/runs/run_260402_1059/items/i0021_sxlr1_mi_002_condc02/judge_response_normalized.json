@@ -1,0 +1,67 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 4,
+      "rationale": "L'edit è confinato alla regione muraria designata dalla maschera, senza estensione verso elementi strutturali adiacenti o superfici non indicate.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 5,
+      "rationale": "Tutti gli elementi architettonici estranei alla regione editata mantengono integrità geometrica e proporzioni originali senza deformazioni.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 2,
+      "rationale": "Sono presenti sbordamenti cromatici evidenti sulle cornici murarie e sugli intonaci circostanti, con aloni visibili che compromettono l'integrazione con il contesto.",
+      "failure_flag": true
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 2,
+      "rationale": "Il colore applicato presenta deviazioni significative rispetto al target 'crimson_red', con tonalità più pallide e saturazione inferiore, oltre a riflessi non coerenti con l'illuminazione ambientale.",
+      "failure_flag": true
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 3,
+      "rationale": "La superficie appare uniforme ma manca di microstruttura legittima per un muro fotorealistico; la luce produce un gradiente coerente, ma il texture non è coerentemente scalata con la profondità.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 2,
+      "rationale": "La composizione architettonica rimane coerente, ma l'editing non soddisfa lo standard di plausibilità cromatica e di integrazione superficiale, riducendo la credibilità complessiva del rendering.",
+      "failure_flag": true
+    }
+  ],
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita.",
+  "overall_band": "not_professionally_credible",
+  "executive_summary": "L'editing mostra gravi difetti cromatici e integrazione superficiale insufficiente, con aloni ai bordi che violano il principio di isolamento regionale. La credibilità archviz è compromessa dal disallineamento con l'illuminazione e dai colori non target. La struttura rimane integra, ma la qualità dell'editing è sotto la soglia accettabile.",
+  "main_strengths": [
+    "Struttura architettonica globalmente preservata",
+    "Gradiente di luce coerente sulle superfici modificate"
+  ],
+  "main_weaknesses": [
+    "Aloni cromatici ai bordi strutturali",
+    "Deviazione cromatica non plausibile rispetto al target",
+    "Microstruttura superficiale non coerente"
+  ],
+  "critical_failures": [
+    "Bleeding cromatico su elementi architettonici adiacenti",
+    "Colore non conforme al target crimson_red"
+  ],
+  "presentation_reason": "Editing con aloni e colori non plausibili, non idoneo per pubblicazione.",
+  "recommended_use": "discard",
+  "texture_preservation_status": "flattened",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "off_target"
+}

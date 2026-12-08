@@ -1,0 +1,39 @@
+{
+  "model": "gpt-image-1-mini",
+  "timestamp_utc": "2026-03-10T17:52:59Z",
+  "elapsed_seconds": 22.57,
+  "status": "success",
+  "input_image_path": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_01_out\\dataset_v1\\render_01__cam_01__material_walls_v1__layer\\rgb.png",
+  "input_size": [
+    512,
+    341
+  ],
+  "output_image_path": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_01_out\\runs_openai\\run_openai_003\\gpt-image-1-mini_output.png",
+  "output_native_path": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_01_out\\runs_openai\\run_openai_003\\gpt-image-1-mini_native.png",
+  "output_resized_path": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_01_out\\runs_openai\\run_openai_003\\gpt-image-1-mini_output.png",
+  "output_size_raw": [
+    1536,
+    1024
+  ],
+  "output_size_final": [
+    512,
+    341
+  ],
+  "use_mask": true,
+  "resize_output_to_input": true,
+  "resize_applied": true,
+  "resize_method": "center_crop_then_resize",
+  "crop_box": [
+    0,
+    0,
+    1536,
+    1023
+  ],
+  "prompt": "Edit only the wall surfaces.\nRepaint the walls in solid matte crimson red.\nDo not modify furniture, floor, ceiling, windows, lighting, shadows,\nreflections, camera framing, or geometry.\nPreserve the exact composition of the original interior render.\nPhotorealistic architectural visualization.",
+  "n_images": 1,
+  "output_format": "png",
+  "image_size": "auto",
+  "image_quality": "auto",
+  "use_input_fidelity": false,
+  "input_fidelity": null
+}

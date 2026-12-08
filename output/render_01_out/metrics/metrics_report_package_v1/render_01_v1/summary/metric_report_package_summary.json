@@ -1,0 +1,215 @@
+{
+  "scene_id": "render_01",
+  "dataset_unit_name": "render_01__cam_01__material_walls_v1__layer",
+  "timestamp": "2026-04-02T12:52:28",
+  "input_files": {
+    "aggregated_csv": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_aggregated_v1/render_01_v1/scene_metrics_aggregated.csv",
+    "aggregated_json": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_aggregated_v1/render_01_v1/scene_metrics_aggregated.json",
+    "visual_report_root_dir": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_visual_report_v1/render_01_v1",
+    "visual_reporting_diagnostics_json": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_visual_report_v1/render_01_v1/diagnostics/visual_reporting_diagnostics.json"
+  },
+  "input_read_errors": {
+    "aggregated_json": "",
+    "visual_reporting_diagnostics_json": ""
+  },
+  "record_counts": {
+    "aggregated_rows_final": 42,
+    "aggregated_rows_complete": 42,
+    "aggregated_csv_rows": 42
+  },
+  "families_available": [
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M6"
+  ],
+  "family_primary_metric": {
+    "M1": "edit_changed_ratio",
+    "M2": "protect_changed_ratio",
+    "M3": "border_changed_ratio",
+    "M4": "distance_lab_generated_to_target",
+    "M6": "highpass_rmse"
+  },
+  "family_asset_balance": {
+    "expected_m4_assets_found": [
+      "ranking",
+      "chart",
+      "panel"
+    ],
+    "expected_m4_assets_missing": [],
+    "expected_m6_assets_found": [
+      "ranking",
+      "chart",
+      "panel"
+    ],
+    "expected_m6_assets_missing": []
+  },
+  "selected_files": [
+    {
+      "category": "selected_tables",
+      "role": "aggregated_csv",
+      "source_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_aggregated_v1/render_01_v1/scene_metrics_aggregated.csv",
+      "package_relative_path": "selected_tables/scene_metrics_aggregated.csv",
+      "size_bytes": 221919
+    },
+    {
+      "category": "selected_tables",
+      "role": "aggregated_json",
+      "source_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_aggregated_v1/render_01_v1/scene_metrics_aggregated.json",
+      "package_relative_path": "selected_tables/scene_metrics_aggregated.json",
+      "size_bytes": 499918
+    },
+    {
+      "category": "selected_tables",
+      "role": "summary_global_scene_csv",
+      "source_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_visual_report_v1/render_01_v1/tables/summaries/summary_global_scene.csv",
+      "package_relative_path": "selected_tables/summary_global_scene.csv",
+      "size_bytes": 120
+    },
+    {
+      "category": "selected_tables",
+      "role": "summary_global_scene_json",
+      "source_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_visual_report_v1/render_01_v1/tables/summaries/summary_global_scene.json",
+      "package_relative_path": "selected_tables/summary_global_scene.json",
+      "size_bytes": 189
+    },
+    {
+      "category": "selected_tables",
+      "role": "summary_by_model_csv",
+      "source_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_visual_report_v1/render_01_v1/tables/summaries/summary_by_model.csv",
+      "package_relative_path": "selected_tables/summary_by_model.csv",
+      "size_bytes": 9637
+    },
+    {
+      "category": "selected_tables",
+      "role": "summary_by_model_json",
+      "source_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_visual_report_v1/render_01_v1/tables/summaries/summary_by_model.json",
+      "package_relative_path": "selected_tables/summary_by_model.json",
+      "size_bytes": 25771
+    },
+    {
+      "category": "selected_tables",
+      "role": "summary_m6_primary_secondary_by_model_csv",
+      "source_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_visual_report_v1/render_01_v1/tables/summaries/summary_m6_primary_secondary_by_model.csv",
+      "package_relative_path": "selected_tables/summary_m6_primary_secondary_by_model.csv",
+      "size_bytes": 2552
+    },
+    {
+      "category": "selected_tables",
+      "role": "summary_m6_primary_secondary_by_model_json",
+      "source_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_visual_report_v1/render_01_v1/tables/summaries/summary_m6_primary_secondary_by_model.json",
+      "package_relative_path": "selected_tables/summary_m6_primary_secondary_by_model.json",
+      "size_bytes": 6326
+    },
+    {
+      "category": "selected_rankings",
+      "role": "ranking_m4_primary_csv",
+      "source_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_visual_report_v1/render_01_v1/tables/rankings/ranking_m4_color_adherence_by_model.csv",
+      "package_relative_path": "selected_rankings/ranking_m4_color_adherence_by_model.csv",
+      "size_bytes": 2278
+    },
+    {
+      "category": "selected_rankings",
+      "role": "ranking_m4_primary_json",
+      "source_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_visual_report_v1/render_01_v1/tables/rankings/ranking_m4_color_adherence_by_model.json",
+      "package_relative_path": "selected_rankings/ranking_m4_color_adherence_by_model.json",
+      "size_bytes": 5848
+    },
+    {
+      "category": "selected_rankings",
+      "role": "ranking_m6_primary_csv",
+      "source_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_visual_report_v1/render_01_v1/tables/rankings/ranking_m6_surface_texture_consistency_relative_to_original_by_model.csv",
+      "package_relative_path": "selected_rankings/ranking_m6_surface_texture_consistency_relative_to_original_by_model.csv",
+      "size_bytes": 2426
+    },
+    {
+      "category": "selected_rankings",
+      "role": "ranking_m6_primary_json",
+      "source_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_visual_report_v1/render_01_v1/tables/rankings/ranking_m6_surface_texture_consistency_relative_to_original_by_model.json",
+      "package_relative_path": "selected_rankings/ranking_m6_surface_texture_consistency_relative_to_original_by_model.json",
+      "size_bytes": 5996
+    },
+    {
+      "category": "selected_charts",
+      "role": "chart_m4_primary",
+      "source_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_visual_report_v1/render_01_v1/charts/chart_m4_color_adherence_top_models_bar.png",
+      "package_relative_path": "selected_charts/chart_m4_color_adherence_top_models_bar.png",
+      "size_bytes": 58477
+    },
+    {
+      "category": "selected_charts",
+      "role": "chart_m6_primary",
+      "source_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_visual_report_v1/render_01_v1/charts/chart_m6_surface_texture_consistency_relative_to_original_top_models_bar.png",
+      "package_relative_path": "selected_charts/chart_m6_surface_texture_consistency_relative_to_original_top_models_bar.png",
+      "size_bytes": 52934
+    },
+    {
+      "category": "selected_charts",
+      "role": "chart_m6_secondary",
+      "source_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_visual_report_v1/render_01_v1/charts/chart_m6_surface_texture_consistency_relative_to_original_highpass_correlation_secondary_histogram.png",
+      "package_relative_path": "selected_charts/chart_m6_surface_texture_consistency_relative_to_original_highpass_correlation_secondary_histogram.png",
+      "size_bytes": 24186
+    },
+    {
+      "category": "selected_panels",
+      "role": "panel_overview",
+      "source_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_visual_report_v1/render_01_v1/panels/panel_overview_scene_01.png",
+      "package_relative_path": "selected_panels/panel_overview_scene_01.png",
+      "size_bytes": 152649
+    },
+    {
+      "category": "selected_panels",
+      "role": "panel_m4",
+      "source_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_visual_report_v1/render_01_v1/panels/panel_m4_color_adherence.png",
+      "package_relative_path": "selected_panels/panel_m4_color_adherence.png",
+      "size_bytes": 99465
+    },
+    {
+      "category": "selected_panels",
+      "role": "panel_m6",
+      "source_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_visual_report_v1/render_01_v1/panels/panel_m6_surface_texture.png",
+      "package_relative_path": "selected_panels/panel_m6_surface_texture.png",
+      "size_bytes": 98570
+    },
+    {
+      "category": "diagnostics",
+      "role": "visual_reporting_diagnostics_json",
+      "source_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_visual_report_v1/render_01_v1/diagnostics/visual_reporting_diagnostics.json",
+      "package_relative_path": "diagnostics/visual_reporting_diagnostics.json",
+      "size_bytes": 32820
+    },
+    {
+      "category": "diagnostics",
+      "role": "match_status_counts_csv",
+      "source_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_visual_report_v1/render_01_v1/diagnostics/table_match_status_counts.csv",
+      "package_relative_path": "diagnostics/table_match_status_counts.csv",
+      "size_bytes": 41
+    },
+    {
+      "category": "diagnostics",
+      "role": "match_status_counts_json",
+      "source_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_visual_report_v1/render_01_v1/diagnostics/table_match_status_counts.json",
+      "package_relative_path": "diagnostics/table_match_status_counts.json",
+      "size_bytes": 72
+    }
+  ],
+  "selected_files_count": 21,
+  "warnings": [],
+  "method_notes": {
+    "no_composite_score": true,
+    "benchmark_editorial_main_axes": [
+      "M4",
+      "M6"
+    ],
+    "m4_definition": "color_adherence",
+    "m4_target_relation": "target_relative",
+    "m4_primary_metric_for_ranking": "distance_lab_generated_to_target",
+    "m6_definition": "surface_texture_consistency_relative_to_original",
+    "m6_target_relation": "non_target_relative",
+    "m6_not_material_target_adherence": true,
+    "m6_primary_metric_for_ranking": "highpass_rmse",
+    "m6_secondary_metric_for_interpretation": "highpass_correlation",
+    "package_role": "selection_and_consolidation_only"
+  }
+}

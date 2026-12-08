@@ -1,0 +1,61 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'edit è applicato esclusivamente sulle superfici murarie indicate dalla maschera, senza estensione su elementi estranei come pavimenti o mobili.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 4,
+      "rationale": "La struttura architettonica complessiva è mantenuta, con travi e colonne in legno originali, non alterate dall'editing.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 2,
+      "rationale": "I bordi dell'editing mostrano sbordamenti cromatici verso l'ambiente circostante, con aloni visibili lungo cornici e travi, compromettendo l'integrazione locale.",
+      "failure_flag": true
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 3,
+      "rationale": "Il colore rosso scuro richiesto è presente, ma presenta deviazioni tonali in alcune zone a causa di riflessi ambientali non coerenti con l'illuminazione globale.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 3,
+      "rationale": "La texture del muro appare uniforme, ma la scala dei dettagli non rispecchia la microstruttura reale del materiale, presentando una certa piattezza superficiale.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 3,
+      "rationale": "L'immagine mantiene una coerenza generale nell'illuminazione e negli ombreggi, ma la mancanza di integrazione ai bordi e la piattezza cromatica riducono la credibilità complessiva.",
+      "failure_flag": false
+    }
+  ],
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita.",
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "L'editing è correttamente localizzato e non altera la struttura globale, ma presenta aloni cromatici significativi ai bordi che danneggiano l'integrazione locale. La fedeltà cromatica è parziale e la superficie appare piatta. La credibilità complessiva rimane accettabile ma con criticità evidenti.",
+  "main_strengths": [
+    "Localizzazione precisa dell'editing senza estensioni fuori regione"
+  ],
+  "main_weaknesses": [
+    "Aloni cromatici ai bordi compromettono l'integrazione visiva"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Editing correttamente localizzato ma con aloni cromatici critici ai bordi.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "flattened",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "near_target"
+}

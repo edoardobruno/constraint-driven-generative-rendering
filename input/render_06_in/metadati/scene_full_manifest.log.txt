@@ -1,0 +1,18 @@
+======================================================================
+EXPORT DATASET 3DS MAX
+======================================================================
+
+[INFO] Timestamp: 2026-03-09T13:51:30
+[INFO] Scene ID: render_06
+[INFO] Camera attiva: VRayPhysicalCamera001
+
+[INFO] Raccolta materiali...
+[INFO] Materiali totali: 163
+[INFO] Raccolta nodi...
+[INFO] Nodi totali: 883
+[INFO] Validazione...
+[INFO] Warnings generati: 14
+[INFO] Assemblaggio JSON
+
+[INFO] Salvataggio JSON...
+[OK] JSON scritto: G:\Il mio Drive\master_bicocca\project_work\pw_render_aigen\input\render_06_in\metadati\scene_full_manifest.json

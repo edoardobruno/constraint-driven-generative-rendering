@@ -1,0 +1,40 @@
+{
+  "lora_rank": 16,
+  "lora_alpha": 16,
+  "lora_target_modules_unet": [
+    "to_q",
+    "to_k",
+    "to_v",
+    "to_out.0"
+  ],
+  "lora_target_modules_text_encoder": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "out_proj"
+  ],
+  "lora_target_modules": [
+    "to_q",
+    "to_k",
+    "to_v",
+    "to_out.0"
+  ],
+  "checkpoint_format": "standard_diffusers_multi_component",
+  "lora_format_mode": "standard_diffusers_multi_component",
+  "trained_components": [
+    "unet",
+    "text_encoder"
+  ],
+  "init_lora_weights": "gaussian",
+  "primary_lora_format": "diffusers",
+  "primary_checkpoint_name": "lora_step001500.safetensors",
+  "legacy_checkpoint_name": "",
+  "legacy_fallback_mode": "",
+  "legacy_components_included": [],
+  "legacy_is_partial_vs_standard": false,
+  "legacy_equivalent_to_standard": null,
+  "base_model_id": "runwayml/stable-diffusion-inpainting",
+  "train_width": 512,
+  "train_height": 344,
+  "step": 1500
+}

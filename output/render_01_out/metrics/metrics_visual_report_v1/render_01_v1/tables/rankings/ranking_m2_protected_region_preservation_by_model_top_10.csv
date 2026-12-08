@@ -1,0 +1,11 @@
+family_id,family_name,group_kind,primary_metric,direction,count_cases,count_valid,count_null,valid_ratio,metric_mean,metric_median,metric_std,metric_min,metric_max,display_model_label,rank,model_name
+M2,Protected region preservation,display_model_label,protect_changed_ratio,asc,6,6,0,1.0,0.0,0.0,0.0,0.0,0.0,06_sd15_CN,1,06_sd15_CN
+M2,Protected region preservation,display_model_label,protect_changed_ratio,asc,6,6,0,1.0,0.0,0.0,0.0,0.0,0.0,06_sd15_ui_loop_CN,2,06_sd15_ui_loop_CN
+M2,Protected region preservation,display_model_label,protect_changed_ratio,asc,6,6,0,1.0,0.0,0.0,0.0,0.0,0.0,06b_sd15_CN_lora,3,06b_sd15_CN_lora
+M2,Protected region preservation,display_model_label,protect_changed_ratio,asc,6,6,0,1.0,0.0,0.0,0.0,0.0,0.0,07_sdxl_CN,4,07_sdxl_CN
+M2,Protected region preservation,display_model_label,protect_changed_ratio,asc,6,6,0,1.0,0.0,0.0,0.0,0.0,0.0,07_sdxl_ui_loop_CN,5,07_sdxl_ui_loop_CN
+M2,Protected region preservation,display_model_label,protect_changed_ratio,asc,6,6,0,1.0,0.0005449556342000418,0.00063471303277415,0.00030814009439134423,9.23218956762508e-05,0.0008616710263116,07b_sdxl_CN_lora,6,07b_sdxl_CN_lora
+M2,Protected region preservation,display_model_label,protect_changed_ratio,asc,2,2,0,1.0,0.04911140175411215,0.04911140175411215,0.00997173972853394,0.0420603169718385,0.0561624865363858,single_turn_001,7,single_turn_001
+M2,Protected region preservation,display_model_label,protect_changed_ratio,asc,2,2,0,1.0,0.8294660717032751,0.8294660717032751,0.16902452447656827,0.7099476842590622,0.9489844591474882,gpt-image-1,8,gpt-image-1
+M2,Protected region preservation,display_model_label,protect_changed_ratio,asc,1,1,0,1.0,0.8324203723649152,0.8324203723649152,,0.8324203723649152,0.8324203723649152,gpt-image-1.5,9,gpt-image-1.5
+M2,Protected region preservation,display_model_label,protect_changed_ratio,asc,1,1,0,1.0,0.9268118172025752,0.9268118172025752,,0.9268118172025752,0.9268118172025752,gpt-image-1-mini,10,gpt-image-1-mini

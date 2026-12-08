@@ -1,0 +1,63 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'area editata corrisponde esattamente alla maschera fornita, senza estensioni o omissioni visibili; le pareti sono state selezionate con precisione rispetto agli oggetti statici circostanti.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 5,
+      "rationale": "Tutte le strutture architettoniche, mobili e oggetti sono stati mantenuti inalterati; nessuna deformazione geometrica o distorsione è stata introdotta nell'ambiente circostante.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 4,
+      "rationale": "I bordi architettonici mostrano un leggero bleedin' cromatico verso il soffitto e le travi, che compromette l'integrazione perfetta, ma non introduce deformazioni strutturali visibili.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 4,
+      "rationale": "Il colore neutro richiesto è stato applicato uniformemente, ma si osserva una lieve deviazione tonale verso il beige nei punti più luminosi, probabilmente dovuta a riflessi ambientali plausibili.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 5,
+      "rationale": "La texture della parete mantiene la sua microstruttura originale senza ingrandimenti o compressioni; i gradienti di luce sono coerenti e supportano la percezione di materiale solido e matto.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 4,
+      "rationale": "L'immagine mantiene un'alta credibilità architettonica, con ombre e riflessi coerenti; l'unico limite è il bleedin' marginale ai bordi, che non compromette la professionalità complessiva.",
+      "failure_flag": false
+    }
+  ],
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "La resa complessiva è professionale e coerente con il compito, ma presenta un leggero bleedin' cromatico ai bordi e una deviazione tonale minima. La struttura e la texture sono state mantenute con eccellenza. La credibilità archviz è alta ma richiede una revisione minima per integrare meglio i confini.",
+  "main_strengths": [
+    "Preservazione strutturale e texture impeccabile",
+    "Gradiente di luce coerente e realistico"
+  ],
+  "main_weaknesses": [
+    "Bleedin' marginale ai bordi architettonici",
+    "Deviazione tonale leggera non plausibilmente causata dall'illuminazione"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Output stabile con minori artefatti di compositing ai bordi.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "near_target",
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita."
+}

@@ -1,0 +1,80 @@
+{
+  "render_01": {
+    "06_sd15_CN": "run_0001",
+    "06_sd15_ui_loop_CN": "run_0001",
+    "06b_sd15_CN_lora": "run_0001",
+    "07_sdxl_CN": "run_0001",
+    "07_sdxl_ui_loop_CN": "run_0001",
+    "07b_sdxl_CN_lora": "run_0001",
+    "gemini-2.5-flash-image": "single_turn_001",
+    "gemini-3-pro-image-preview": "single_turn_001",
+    "gpt-image-1": "run_openai_001",
+    "gpt-image-1.5": "run_openai_001",
+    "gpt-image-1-mini": "run_openai_001"
+  },
+  "render_02": {
+    "06_sd15_CN": "run_0001",
+    "06_sd15_ui_loop_CN": "run_0001",
+    "06b_sd15_CN_lora": "run_0001",
+    "07_sdxl_CN": "run_0001",
+    "07_sdxl_ui_loop_CN": "run_0001",
+    "07b_sdxl_CN_lora": "run_0001",
+    "gemini-2.5-flash-image": "single_turn_001",
+    "gemini-3-pro-image-preview": "single_turn_001",
+    "gpt-image-1": "run_openai_001",
+    "gpt-image-1.5": "run_openai_001",
+    "gpt-image-1-mini": "run_openai_001"
+  },
+  "render_03": {
+    "06_sd15_CN": "run_0001",
+    "06_sd15_ui_loop_CN": "run_0001",
+    "06b_sd15_CN_lora": "run_0001",
+    "07_sdxl_CN": "run_0001",
+    "07_sdxl_ui_loop_CN": "run_0001",
+    "07b_sdxl_CN_lora": "run_0001",
+    "gemini-2.5-flash-image": "single_turn_001",
+    "gemini-3-pro-image-preview": "single_turn_001",
+    "gpt-image-1": "run_openai_001",
+    "gpt-image-1.5": "run_openai_001",
+    "gpt-image-1-mini": "run_openai_001"
+  },
+  "render_04": {
+    "06_sd15_CN": "run_0001",
+    "06_sd15_ui_loop_CN": "run_0001",
+    "06b_sd15_CN_lora": "run_0001",
+    "07_sdxl_CN": "run_0001",
+    "07_sdxl_ui_loop_CN": "run_0001",
+    "07b_sdxl_CN_lora": "run_0001",
+    "gemini-2.5-flash-image": "single_turn_001",
+    "gemini-3-pro-image-preview": "single_turn_001",
+    "gpt-image-1": "run_openai_001",
+    "gpt-image-1.5": "run_openai_001",
+    "gpt-image-1-mini": "run_openai_001"
+  },
+  "render_05": {
+    "06_sd15_CN": "run_0001",
+    "06_sd15_ui_loop_CN": "run_0001",
+    "06b_sd15_CN_lora": "run_0001",
+    "07_sdxl_CN": "run_0001",
+    "07_sdxl_ui_loop_CN": "run_0001",
+    "07b_sdxl_CN_lora": "run_0001",
+    "gemini-2.5-flash-image": "single_turn_002",
+    "gemini-3-pro-image-preview": "single_turn_002",
+    "gpt-image-1": "run_openai_003",
+    "gpt-image-1.5": "run_openai_003",
+    "gpt-image-1-mini": "run_openai_003"
+  },
+  "render_06": {
+    "06_sd15_CN": "run_0001",
+    "06_sd15_ui_loop_CN": "run_0001",
+    "06b_sd15_CN_lora": "run_0001",
+    "07_sdxl_CN": "run_0001",
+    "07_sdxl_ui_loop_CN": "run_0001",
+    "07b_sdxl_CN_lora": "run_0001",
+    "gemini-2.5-flash-image": "single_turn_001",
+    "gemini-3-pro-image-preview": "single_turn_001",
+    "gpt-image-1": "run_openai_001",
+    "gpt-image-1.5": "run_openai_001",
+    "gpt-image-1-mini": "run_openai_001"
+  }
+}

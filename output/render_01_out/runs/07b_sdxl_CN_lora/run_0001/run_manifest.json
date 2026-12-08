@@ -1,0 +1,916 @@
+{
+  "created_at": "2026-03-27T12:53:49",
+  "runtime_mode": "colab",
+  "project_root": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen",
+  "dataset_sample_dir": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/dataset_v1/render_01__cam_01__material_walls_v1__layer",
+  "rgb_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/dataset_v1/render_01__cam_01__material_walls_v1__layer/rgb.png",
+  "mask_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/dataset_v1/render_01__cam_01__material_walls_v1__layer/mask_edit.png",
+  "hf_cache_dir": "/content/hf_cache",
+  "orig_size": {
+    "w": 512,
+    "h": 341
+  },
+  "work_size": {
+    "w": 512,
+    "h": 344
+  },
+  "device": "cuda",
+  "dtype": "torch.float16",
+  "models": {
+    "sdxl_base": "stabilityai/stable-diffusion-xl-base-1.0",
+    "sdxl_inpaint": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+    "controlnet_depth": "diffusers/controlnet-depth-sdxl-1.0",
+    "controlnet_seg": "SargeZT/sdxl-controlnet-seg",
+    "controlnet_tile": "xinsir/controlnet-tile-sdxl-1.0",
+    "controlnet_canny": "xinsir/controlnet-canny-sdxl-1.0"
+  },
+  "controlnet_enabled": {
+    "depth": true,
+    "seg": false,
+    "tile": true,
+    "edge": false
+  },
+  "controlnet_scales": {
+    "depth": 0.5,
+    "seg": 0.3,
+    "tile": 0.15,
+    "edge": 0.15
+  },
+  "depth_source_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/input/render_01_in/render_01_exr/render_01.VRayZDepth.0000.exr",
+  "seg_source_path": null,
+  "edge_source_path": null,
+  "safety_checker_disabled": true,
+  "prompt": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red, Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+  "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+  "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+  "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red, Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+  "prompt_mode_effective": "structured_then_natural",
+  "prompt_alignment_found": true,
+  "prompt_2_effective": "",
+  "lora_prompt_2_is_natural_only": false,
+  "negative_prompt": "object insertion, low quality, blurry, distorted geometry, warped perspective, extra furniture, missing furniture, unrealistic lighting, color bleeding outside masked walls, overexposed, underexposed, artifacts, text, watermark",
+  "lora": {
+    "enabled": true,
+    "weights_dir_rel": "output/lora/lora_inpaint_sdxl_wall_color300",
+    "weight_name_override": "lora_step001500.safetensors",
+    "weight_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+    "meta_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.meta.json",
+    "metadata": {
+      "lora_rank": 16,
+      "lora_alpha": 16,
+      "lora_target_modules_unet": [
+        "to_q",
+        "to_k",
+        "to_v",
+        "to_out.0"
+      ],
+      "lora_target_modules_text_encoder": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "out_proj"
+      ],
+      "lora_target_modules_text_encoder_2": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "out_proj"
+      ],
+      "lora_target_modules": [
+        "to_q",
+        "to_k",
+        "to_v",
+        "to_out.0"
+      ],
+      "checkpoint_format": "standard_diffusers_multi_component",
+      "lora_format_mode": "standard_diffusers_multi_component",
+      "trained_components": [
+        "unet",
+        "text_encoder",
+        "text_encoder_2"
+      ],
+      "init_lora_weights": "gaussian",
+      "primary_lora_format": "diffusers",
+      "primary_checkpoint_name": "lora_step001500.safetensors",
+      "legacy_checkpoint_name": "",
+      "legacy_fallback_mode": "",
+      "legacy_components_included": [],
+      "legacy_is_partial_vs_standard": false,
+      "legacy_equivalent_to_standard": null,
+      "base_model_id": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+      "train_width": 512,
+      "train_height": 344,
+      "TRAIN_HEIGHT": 344,
+      "LETTERBOX_FILL_RGB": 127,
+      "LETTERBOX_FILL_MASK": 0,
+      "sdxl_time_ids_mode": "train",
+      "step": 1500
+    },
+    "train_width_used": 512,
+    "train_height_used": 344,
+    "train_size_source": "lora_meta",
+    "sdxl_time_ids_mode": "train",
+    "scale": 0.9,
+    "trigger_token": "pwarchviz",
+    "structured_prompt_prefix": "pwarchviz, interior_render, edit_wall, repaint",
+    "format_policy": {
+      "standard": "standard_diffusers_multi_component",
+      "legacy_fallback": "legacy_pt_unet_only"
+    },
+    "components_standard_expected": [
+      "unet",
+      "text_encoder",
+      "text_encoder_2"
+    ],
+    "components_legacy_expected": [
+      "unet"
+    ],
+    "runtime_load_reports": [
+      {
+        "requested": true,
+        "applied": true,
+        "weight_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ]
+      },
+      {
+        "requested": true,
+        "applied": true,
+        "weight_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ]
+      },
+      {
+        "requested": true,
+        "applied": true,
+        "weight_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ]
+      },
+      {
+        "requested": true,
+        "applied": true,
+        "weight_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ]
+      },
+      {
+        "requested": true,
+        "applied": true,
+        "weight_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ]
+      },
+      {
+        "requested": true,
+        "applied": true,
+        "weight_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ]
+      },
+      {
+        "requested": true,
+        "applied": true,
+        "weight_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ]
+      },
+      {
+        "requested": true,
+        "applied": true,
+        "weight_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ]
+      },
+      {
+        "requested": true,
+        "applied": true,
+        "weight_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ]
+      },
+      {
+        "requested": true,
+        "applied": true,
+        "weight_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ]
+      },
+      {
+        "requested": true,
+        "applied": true,
+        "weight_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ]
+      },
+      {
+        "requested": true,
+        "applied": true,
+        "weight_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ]
+      },
+      {
+        "requested": true,
+        "applied": true,
+        "weight_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ]
+      },
+      {
+        "requested": true,
+        "applied": true,
+        "weight_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ]
+      },
+      {
+        "requested": true,
+        "applied": true,
+        "weight_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ]
+      },
+      {
+        "requested": true,
+        "applied": true,
+        "weight_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sdxl_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder",
+          "text_encoder_2"
+        ]
+      }
+    ]
+  },
+  "mask_diagnostics": {
+    "binarize_threshold": 80,
+    "coverage_min": 0.001,
+    "coverage_max": 0.95,
+    "work_mask_coverage": 0.25159543059593026,
+    "hard_mask_latents": false,
+    "hard_mask_threshold": 0.5,
+    "output_composite_edge_blur_px": 0
+  },
+  "sdxl_runtime": {
+    "orig_size": {
+      "w": 512,
+      "h": 341
+    },
+    "work_size": {
+      "w": 512,
+      "h": 344
+    },
+    "sdxl_size_kwargs_requested": {
+      "original_size": [
+        344,
+        512
+      ],
+      "target_size": [
+        344,
+        512
+      ],
+      "crops_coords_top_left": [
+        0,
+        0
+      ],
+      "negative_original_size": [
+        344,
+        512
+      ],
+      "negative_target_size": [
+        344,
+        512
+      ],
+      "negative_crops_coords_top_left": [
+        0,
+        0
+      ]
+    }
+  },
+  "protocol": {
+    "num_images_per_condition": 1,
+    "seed_start": 42,
+    "use_same_seeds_across_conditions": true,
+    "condition_selection": {
+      "num_active_conditions": 8
+    },
+    "conditions": [
+      {
+        "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+        "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+        "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red, Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+        "prompt_mode_effective": "structured_then_natural",
+        "prompt_alignment_found": true,
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c00",
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.15,
+        "prompt_only_guidance_scale": 6.0,
+        "masked_inpaint_strength": 0.9,
+        "masked_inpaint_guidance_scale": 6.0,
+        "inpaint_masked_content": "original",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 6
+      },
+      {
+        "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+        "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+        "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red, Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+        "prompt_mode_effective": "structured_then_natural",
+        "prompt_alignment_found": true,
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c01",
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.15,
+        "prompt_only_guidance_scale": 6.0,
+        "masked_inpaint_strength": 0.9,
+        "masked_inpaint_guidance_scale": 6.5,
+        "inpaint_masked_content": "original",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 6
+      },
+      {
+        "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+        "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+        "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red, Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+        "prompt_mode_effective": "structured_then_natural",
+        "prompt_alignment_found": true,
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c02",
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.2,
+        "prompt_only_guidance_scale": 6.5,
+        "masked_inpaint_strength": 0.9,
+        "masked_inpaint_guidance_scale": 7.0,
+        "inpaint_masked_content": "original",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 6
+      },
+      {
+        "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+        "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+        "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red, Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+        "prompt_mode_effective": "structured_then_natural",
+        "prompt_alignment_found": true,
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c03",
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.25,
+        "prompt_only_guidance_scale": 7.0,
+        "masked_inpaint_strength": 0.9,
+        "masked_inpaint_guidance_scale": 8.0,
+        "inpaint_masked_content": "original",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 6
+      },
+      {
+        "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+        "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+        "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red, Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+        "prompt_mode_effective": "structured_then_natural",
+        "prompt_alignment_found": true,
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c00_croma",
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.15,
+        "prompt_only_guidance_scale": 6.0,
+        "masked_inpaint_strength": 0.9,
+        "masked_inpaint_guidance_scale": 6.0,
+        "inpaint_masked_content": "original_croma",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 6
+      },
+      {
+        "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+        "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+        "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red, Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+        "prompt_mode_effective": "structured_then_natural",
+        "prompt_alignment_found": true,
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c01_croma",
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.15,
+        "prompt_only_guidance_scale": 6.0,
+        "masked_inpaint_strength": 0.9,
+        "masked_inpaint_guidance_scale": 6.5,
+        "inpaint_masked_content": "original_croma",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 6
+      },
+      {
+        "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+        "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+        "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red, Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+        "prompt_mode_effective": "structured_then_natural",
+        "prompt_alignment_found": true,
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c02_croma",
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.2,
+        "prompt_only_guidance_scale": 6.5,
+        "masked_inpaint_strength": 0.9,
+        "masked_inpaint_guidance_scale": 7.0,
+        "inpaint_masked_content": "original_croma",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 6
+      },
+      {
+        "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+        "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+        "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red, Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+        "prompt_mode_effective": "structured_then_natural",
+        "prompt_alignment_found": true,
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c03_croma",
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.25,
+        "prompt_only_guidance_scale": 7.0,
+        "masked_inpaint_strength": 0.9,
+        "masked_inpaint_guidance_scale": 8.0,
+        "inpaint_masked_content": "original_croma",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 6
+      }
+    ]
+  },
+  "runtime_diagnostics": [
+    {
+      "phase": "prompt_only",
+      "condition": "c00",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/07b_sdxl_CN_lora/run_0002/prompt_only/po_000_condc00_seed42_s0.15_g6.00_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red, Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    },
+    {
+      "phase": "prompt_only",
+      "condition": "c01",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/07b_sdxl_CN_lora/run_0002/prompt_only/po_001_condc01_seed42_s0.15_g6.00_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red, Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    },
+    {
+      "phase": "prompt_only",
+      "condition": "c02",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/07b_sdxl_CN_lora/run_0002/prompt_only/po_002_condc02_seed42_s0.20_g6.50_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red, Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    },
+    {
+      "phase": "prompt_only",
+      "condition": "c03",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/07b_sdxl_CN_lora/run_0002/prompt_only/po_003_condc03_seed42_s0.25_g7.00_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red, Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    },
+    {
+      "phase": "prompt_only",
+      "condition": "c00_croma",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/07b_sdxl_CN_lora/run_0002/prompt_only/po_004_condc00_croma_seed42_s0.15_g6.00_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red, Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    },
+    {
+      "phase": "prompt_only",
+      "condition": "c01_croma",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/07b_sdxl_CN_lora/run_0002/prompt_only/po_005_condc01_croma_seed42_s0.15_g6.00_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red, Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    },
+    {
+      "phase": "prompt_only",
+      "condition": "c02_croma",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/07b_sdxl_CN_lora/run_0002/prompt_only/po_006_condc02_croma_seed42_s0.20_g6.50_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red, Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    },
+    {
+      "phase": "prompt_only",
+      "condition": "c03_croma",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/07b_sdxl_CN_lora/run_0002/prompt_only/po_007_condc03_croma_seed42_s0.25_g7.00_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red, Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    },
+    {
+      "phase": "masked_inpaint",
+      "condition": "c00",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/07b_sdxl_CN_lora/run_0002/masked_inpaint/mi_000_condc00_seed42_s0.90_g6.00_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red, Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    },
+    {
+      "phase": "masked_inpaint",
+      "condition": "c01",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/07b_sdxl_CN_lora/run_0002/masked_inpaint/mi_001_condc01_seed42_s0.90_g6.50_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red, Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    },
+    {
+      "phase": "masked_inpaint",
+      "condition": "c02",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/07b_sdxl_CN_lora/run_0002/masked_inpaint/mi_002_condc02_seed42_s0.90_g7.00_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red, Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    },
+    {
+      "phase": "masked_inpaint",
+      "condition": "c03",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/07b_sdxl_CN_lora/run_0002/masked_inpaint/mi_003_condc03_seed42_s0.90_g8.00_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red, Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    },
+    {
+      "phase": "masked_inpaint",
+      "condition": "c00_croma",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/07b_sdxl_CN_lora/run_0002/masked_inpaint/mi_004_condc00_croma_seed42_s0.90_g6.00_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red, Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    },
+    {
+      "phase": "masked_inpaint",
+      "condition": "c01_croma",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/07b_sdxl_CN_lora/run_0002/masked_inpaint/mi_005_condc01_croma_seed42_s0.90_g6.50_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red, Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    },
+    {
+      "phase": "masked_inpaint",
+      "condition": "c02_croma",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/07b_sdxl_CN_lora/run_0002/masked_inpaint/mi_006_condc02_croma_seed42_s0.90_g7.00_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red, Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    },
+    {
+      "phase": "masked_inpaint",
+      "condition": "c03_croma",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/07b_sdxl_CN_lora/run_0002/masked_inpaint/mi_007_condc03_croma_seed42_s0.90_g8.00_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red, Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    }
+  ]
+}

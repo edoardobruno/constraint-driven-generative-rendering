@@ -1,0 +1,42 @@
+{
+  "PROJECT_ROOT": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen_update",
+  "TRAIN_OUTPUT_DIR": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen_update/output/lora/lora_inpaint_sdxl_wall_color300",
+  "DATASET_DIR": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen_update/input/dataset_lora_vray_wall_color300",
+  "OUTPUT_DIR": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen_update/output/lora/lora_inpaint_sdxl_wall_color300_infer",
+  "BASE_MODEL_ID": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+  "LORA_WEIGHTS_PATH": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen_update/output/lora/lora_inpaint_sdxl_wall_color300/lora_step002500.safetensors",
+  "DEVICE": "cuda",
+  "NUM_INFERENCE_STEPS": 35,
+  "GUIDANCE_SCALE": 5.5,
+  "STRENGTH": 0.65,
+  "SEED": 1234,
+  "RUN_MODE": "dataset",
+  "SCENE_IDS": [
+    "002"
+  ],
+  "VALUES": [
+    "green"
+  ],
+  "RESOLUTION_WIDTH": 512,
+  "RESOLUTION_HEIGHT": 344,
+  "AUTO_MODEL_SIZE_FROM_INPUT": false,
+  "AUTO_RESOLUTION_FROM_LORA_META": true,
+  "COMPARE_WITHOUT_LORA": true,
+  "SAVE_DEBUG_INPUTS": true,
+  "RESTORE_ORIGINAL_SIZE": true,
+  "LETTERBOX_FILL_RGB": 127,
+  "LETTERBOX_FILL_MASK": 0,
+  "LORA_ADAPTER_SCALE": 1.0,
+  "ENABLE_HARD_COMPOSITE": true,
+  "HARD_COMPOSITE_EDGE_BLUR_PX": 0,
+  "MODEL_MASK_BLUR_PX": 1.0,
+  "HARD_COMPOSITE_MASK_ERODE_PX": 1,
+  "RUN_MULTI_CHECKPOINT_BENCHMARK": false,
+  "MULTI_CHECKPOINT_EXCLUDE_ZERO": true,
+  "MULTI_CHECKPOINT_MAX_COUNT": 0,
+  "MULTI_CHECKPOINT_WHITELIST": [],
+  "MULTI_CHECKPOINT_BLACKLIST": [],
+  "MULTI_CHECKPOINT_OUTPUT_SUBDIR": "multi_checkpoint",
+  "RUN_TAG": "sdxl_lora_infer",
+  "ENABLE_EXTRA_METRICS": true
+}

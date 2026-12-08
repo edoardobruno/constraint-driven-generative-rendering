@@ -1,0 +1,61 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'area editata coincide perfettamente con la maschera fornita, inclusi i bordi verticali e orizzontali del muro sinistro, senza estensioni o omissioni visibili.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 5,
+      "rationale": "Tutti gli elementi architettonici fuori dalla regione editata mantengono la loro forma, posizione e relazione spaziale originale senza deformazioni strutturali.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 2,
+      "rationale": "Sono presenti sbordamenti cromatici (bleeding) verso il soffitto e le travi adiacenti, nonostante la maschera ben definita, causando disallineamento visivo ai bordi.",
+      "failure_flag": true
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 3,
+      "rationale": "Il colore rosso scuro è stato applicato correttamente nell'area editata, ma presenta una leggera deviazione tonale rispetto al target RGB [180,30,30], con saturazione leggermente più alta.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 4,
+      "rationale": "La superficie presenta un gradiente di luce coerente che suggerisce illuminazione ambientale naturale, con microstrutture tonali realistiche non distorte, sebbene il colore sia uniforme.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 3,
+      "rationale": "L'illuminazione e le ombre rimangono coerenti con la scena originale, ma i bleeding ai bordi compromettono l'effetto di integrazione realistica necessario per un rendering professionale.",
+      "failure_flag": false
+    }
+  ],
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita.",
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "La resa complessiva è coerente con il compito ma mostra criticità visibili. La struttura resta sufficientemente stabile. La componente cromatica e la credibilità archviz richiedono revisione.",
+  "main_strengths": [
+    "Preservazione volumetrica complessiva adeguata"
+  ],
+  "main_weaknesses": [
+    "Coerenza cromatica non pienamente plausibile"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Output stabile ma con limiti cromatici rilevanti in contesto archviz.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "near_target"
+}

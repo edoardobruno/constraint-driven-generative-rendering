@@ -1,0 +1,61 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'area editata corrisponde perfettamente alla maschera fornita, inclusi i bordi architettonici come travi e cornici, senza estensione non autorizzata verso zone neutre o strutturali.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 5,
+      "rationale": "Tutte le strutture architettoniche esterne alla regione editata sono state mantenute inalterate, inclusi soffitto, pavimento, colonne e mobili, garantendo integrità geometrica e dimensionale globale.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 2,
+      "rationale": "I bordi dell'edit presentano sbordamenti cromatici netti verso la zona neutra, con evidente bleeding sulle travi e cornici adiacenti, violando la continuità locale richiesta.",
+      "failure_flag": true
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 4,
+      "rationale": "Il colore rosso acceso è stato applicato con fedeltà cromatica vicina al target RGB [180,30,30], sebbene alcuni punti di luminosità rimangano leggermente sature più di quanto richiesto.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 3,
+      "rationale": "La superficie presenta una texture uniforme ma manca di gradiente di luce coerente, che avrebbe migliorato la percezione di profondità; non vi sono artefatti di microstruttura, ma la grana risulta piatta rispetto all'originale.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 3,
+      "rationale": "La scena mantiene coerenza nell'illuminazione e nei riflessi generali, ma il bleeding ai bordi e la mancanza di gradiente sulla parete riducono la plausibilità finale in contesto fotorealistico.",
+      "failure_flag": false
+    }
+  ],
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "La resa complessiva è coerente con il compito ma mostra criticità visibili. La struttura rimane stabile e le proporzioni globali sono rispettate. Tuttavia, i bleeding ai bordi compromettono l'integrazione locale e la credibilità archviz finale. La fedeltà cromatica è buona ma manca di finezza superficiale e gradiente di luce plausibile.",
+  "main_strengths": [
+    "Preservazione strutturale completa e integrità geometrica globale"
+  ],
+  "main_weaknesses": [
+    "Bleeding significativo ai bordi architettonici, assenza di gradiente di luce sulla parete editata"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Output stabile ma con limiti cromatici e di integrazione ai bordi rilevanti.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "flattened",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "near_target",
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita."
+}

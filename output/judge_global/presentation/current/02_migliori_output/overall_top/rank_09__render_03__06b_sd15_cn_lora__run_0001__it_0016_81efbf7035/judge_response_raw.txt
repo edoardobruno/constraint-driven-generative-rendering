@@ -1,0 +1,62 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'area editata corrisponde esattamente alla maschera fornita, senza estensioni o omissioni visibili, e include solo le superfici murarie target.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 5,
+      "rationale": "Tutti gli elementi architettonici fuori dalla regione editata sono rimasti inalterati, incluso il pavimento, le travi, e gli oggetti mobili.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 3,
+      "rationale": "Sono visibili leggeri sbordamenti cromatici lungo i bordi del muro editato, che compromettono l'integrazione con le superfici adiacenti, ma non ci sono deformazioni strutturali.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 4,
+      "rationale": "Il colore beige taupe è stato applicato correttamente nella regione editata, con tonalità coerenti rispetto al prompt, ma presenta una lieve saturazione più alta rispetto alla target RGB [195,175,155].",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 4,
+      "rationale": "La superficie muriata mostra una texture uniforme e coerente con la luce ambientale, con gradiente di luce plausibile, ma mancano dettagli microstrutturali tipici di intonaco fotorealistico.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 4,
+      "rationale": "L'illuminazione globale e le ombre mantengono la coerenza con la scena originale, ma la mancanza di dettagli superficiali e i bleeding ai bordi riducono la plausibilità fotografica.",
+      "failure_flag": false
+    }
+  ],
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "La resa complessiva è coerente con il compito ma mostra criticità visibili. La struttura rimane stabile. La componente cromatica e la credibilità archviz richiedono revisione per migliorare la plausibilità superficiale e l'integrazione ai bordi.",
+  "main_strengths": [
+    "Preservazione volumetrica complessiva adeguata"
+  ],
+  "main_weaknesses": [
+    "Coerenza cromatica non pienamente plausibile",
+    "Artefatti di compositing ai bordi"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Output stabile ma con limiti cromatici e di integrazione ai bordi.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "near_target",
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita."
+}

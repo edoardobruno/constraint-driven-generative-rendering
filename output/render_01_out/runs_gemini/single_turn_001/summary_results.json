@@ -1,0 +1,26 @@
+{
+  "results": [
+    {
+      "model_name": "gemini-2.5-flash-image",
+      "success": true,
+      "elapsed_seconds": 8.704266548156738,
+      "output_image_paths": [
+        "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_01_out\\runs_gemini\\single_turn_002\\gemini-2.5-flash-image\\edited_image_01.png"
+      ],
+      "output_text_path": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_01_out\\runs_gemini\\single_turn_002\\gemini-2.5-flash-image\\response_text.txt",
+      "metadata_path": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_01_out\\runs_gemini\\single_turn_002\\gemini-2.5-flash-image\\run_metadata.json",
+      "error_message": null
+    },
+    {
+      "model_name": "gemini-3-pro-image-preview",
+      "success": true,
+      "elapsed_seconds": 21.346466779708862,
+      "output_image_paths": [
+        "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_01_out\\runs_gemini\\single_turn_002\\gemini-3-pro-image-preview\\edited_image_01.png"
+      ],
+      "output_text_path": null,
+      "metadata_path": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_01_out\\runs_gemini\\single_turn_002\\gemini-3-pro-image-preview\\run_metadata.json",
+      "error_message": null
+    }
+  ]
+}

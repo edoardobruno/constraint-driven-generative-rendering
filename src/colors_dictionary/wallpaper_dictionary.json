@@ -1,0 +1,252 @@
+{
+  "matte white": [
+    242,
+    242,
+    238
+  ],
+  "chalk white": [
+    236,
+    234,
+    226
+  ],
+  "warm ivory": [
+    236,
+    226,
+    206
+  ],
+  "eggshell beige": [
+    224,
+    210,
+    184
+  ],
+  "sand beige": [
+    210,
+    192,
+    164
+  ],
+  "greige": [
+    190,
+    176,
+    160
+  ],
+  "taupe": [
+    166,
+    148,
+    128
+  ],
+  "stone grey": [
+    166,
+    166,
+    162
+  ],
+  "smoke grey": [
+    140,
+    142,
+    146
+  ],
+  "charcoal": [
+    78,
+    80,
+    84
+  ],
+  "soft black": [
+    42,
+    42,
+    46
+  ],
+  "powder blue": [
+    180,
+    200,
+    220
+  ],
+  "dusty blue": [
+    132,
+    154,
+    180
+  ],
+  "slate blue": [
+    96,
+    120,
+    154
+  ],
+  "navy": [
+    50,
+    66,
+    104
+  ],
+  "sage": [
+    162,
+    178,
+    154
+  ],
+  "olive": [
+    124,
+    132,
+    88
+  ],
+  "forest green": [
+    62,
+    92,
+    74
+  ],
+  "mint": [
+    188,
+    214,
+    198
+  ],
+  "terracotta": [
+    184,
+    110,
+    84
+  ],
+  "clay": [
+    172,
+    126,
+    100
+  ],
+  "rust": [
+    150,
+    84,
+    62
+  ],
+  "blush": [
+    222,
+    174,
+    172
+  ],
+  "rose": [
+    196,
+    134,
+    140
+  ],
+  "burgundy": [
+    116,
+    48,
+    68
+  ],
+  "lavender grey": [
+    176,
+    168,
+    184
+  ],
+  "mauve": [
+    154,
+    130,
+    154
+  ],
+  "plum": [
+    98,
+    72,
+    104
+  ],
+  "mustard": [
+    188,
+    156,
+    62
+  ],
+  "ochre": [
+    174,
+    136,
+    62
+  ],
+  "golden sand": [
+    204,
+    176,
+    118
+  ],
+  "linen texture ivory": [
+    230,
+    220,
+    202
+  ],
+  "linen texture flax": [
+    200,
+    182,
+    154
+  ],
+  "linen texture taupe": [
+    164,
+    146,
+    128
+  ],
+  "micro texture pearl": [
+    224,
+    220,
+    214
+  ],
+  "micro texture stone": [
+    178,
+    174,
+    166
+  ],
+  "micro texture smoke": [
+    132,
+    134,
+    138
+  ],
+  "concrete texture light": [
+    198,
+    198,
+    196
+  ],
+  "concrete texture dark": [
+    112,
+    114,
+    118
+  ],
+  "stripes cream": [
+    232,
+    224,
+    208
+  ],
+  "stripes blue": [
+    148,
+    172,
+    200
+  ],
+  "stripes sage": [
+    168,
+    184,
+    160
+  ],
+  "damask silver": [
+    196,
+    196,
+    200
+  ],
+  "damask gold": [
+    198,
+    170,
+    116
+  ],
+  "damask charcoal": [
+    96,
+    98,
+    104
+  ],
+  "botanical soft green": [
+    166,
+    186,
+    160
+  ],
+  "botanical teal": [
+    86,
+    134,
+    138
+  ],
+  "floral blush": [
+    212,
+    164,
+    168
+  ],
+  "geometric grey": [
+    152,
+    154,
+    160
+  ],
+  "geometric navy": [
+    66,
+    78,
+    118
+  ]
+}

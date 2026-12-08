@@ -1,0 +1,8 @@
+run_family,preserved,flattened,exaggerated,inconsistent,uncertain,missing,other,valid_items_count,group_label
+06_sd15_CN,3,3,0,0,0,0,0,6,06_sd15_CN [validi 6]
+06_sd15_ui_loop_CN,5,1,0,0,0,0,0,6,06_sd15_ui_loop_CN [validi 6]
+06b_sd15_CN_lora,4,2,0,0,0,0,0,6,06b_sd15_CN_lora [validi 6]
+07_sdxl_CN,4,2,0,0,0,0,0,6,07_sdxl_CN [validi 6]
+07_sdxl_ui_loop_CN,6,0,0,0,0,0,0,6,07_sdxl_ui_loop_CN [validi 6]
+07b_sdxl_CN_lora,3,3,0,0,0,0,0,6,07b_sdxl_CN_lora [validi 6]
+runs_openai,4,0,0,0,0,0,0,4,runs_openai [validi 4]

@@ -1,0 +1,63 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'area editata coincide perfettamente con la maschera fornita, limitandosi alle superfici murarie destinate al repaint senza estendersi su elementi estranei.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 5,
+      "rationale": "Tutte le strutture architettoniche e gli oggetti mobili sono stati mantenuti inalterati rispetto all'originale, senza modifiche di geometria o composizione.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 4,
+      "rationale": "I bordi tra muro editato e ambiente circostante mostrano transizioni pulite senza bleeding, ma si osserva leggero sbiadimento cromatico sul bordo inferiore del muro.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 4,
+      "rationale": "Il colore beige taupe è stato applicato uniformemente e risulta coerente con la luce ambientale; non vi sono sfumature anomale che suggeriscano errori di rendering cromatico.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 5,
+      "rationale": "La superficie murale presenta gradiente di luce coerente e microstruttura uniforme, senza artefatti di scala o ingrandimento texture, confermando plausibilità fotorealistica.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 4,
+      "rationale": "L'immagine mantiene coerenza ottica con l'illuminazione e i riflessi, ma il leggero sbiadimento ai bordi riduce la percezione di precisione grafica in contesto professionale.",
+      "failure_flag": false
+    }
+  ],
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "L'editing è accuratamente confinato alla regione murale specificata, mantenendo la struttura globale e la coerenza luminosa. La correttezza cromatica è soddisfacente, ma un lieve effetto di sbiadimento ai bordi riduce la qualità complessiva. La texture e la microstruttura sono plausibili e ben integrate.",
+  "main_strengths": [
+    "Localizzazione precisa dell'edit",
+    "Mantenimento strutturale e texture"
+  ],
+  "main_weaknesses": [
+    "Sbagliato sbiadimento marginale",
+    "Poca nitidezza nei bordi"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Edit accurato con dettaglio superficiale plausibile.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "on_target",
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita."
+}

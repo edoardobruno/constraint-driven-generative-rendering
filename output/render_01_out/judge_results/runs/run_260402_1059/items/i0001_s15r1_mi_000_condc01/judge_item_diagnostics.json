@@ -1,0 +1,76 @@
+{
+  "item_id": "render_01|render_01__cam_01__material_walls_v1__layer|open_run|06_sd15_CN|run_0001|output/render_01_out/runs/06_sd15_CN/run_0001/masked_inpaint/mi_000_condc01_seed42_s0.85_g9.00_n45.png",
+  "short_item_id": "it_0001_6df84b3ef8",
+  "parse_stage_history": [
+    {
+      "timestamp": "2026-04-02T11:01:04.786921+00:00",
+      "stage": "raw_generation",
+      "status": "started"
+    },
+    {
+      "timestamp": "2026-04-02T11:02:07.266875+00:00",
+      "stage": "raw_generation",
+      "status": "completed",
+      "mask_inclusion_mode": "auto",
+      "mask_reference_used": true,
+      "mask_reference_reason": "mask_loaded",
+      "qwen3vl_inference_path_used": "official_one_pass",
+      "primary_inference_attempted": true,
+      "primary_inference_error": null,
+      "fallback_reason": null,
+      "fallback_exception_type": null
+    },
+    {
+      "timestamp": "2026-04-02T11:02:07.274449+00:00",
+      "stage": "direct_parse",
+      "status": "started"
+    },
+    {
+      "timestamp": "2026-04-02T11:02:07.274525+00:00",
+      "stage": "direct_parse",
+      "status": "completed",
+      "note": "parsed_direct",
+      "parse_error": null
+    },
+    {
+      "timestamp": "2026-04-02T11:02:07.274534+00:00",
+      "stage": "schema_validation_direct",
+      "status": "started"
+    },
+    {
+      "timestamp": "2026-04-02T11:02:07.274836+00:00",
+      "stage": "schema_validation_direct",
+      "status": "completed",
+      "validation_errors": [],
+      "detected_version": "judge_output_v2",
+      "validation_meta": {
+        "criteria_input_type": "list",
+        "criteria_conversion_notes": [
+          "criteria_input_list"
+        ],
+        "criteria_input_count": 6,
+        "criteria_normalized_count": 6,
+        "expected_criteria_count": 6,
+        "enum_normalization_applied": false,
+        "enum_normalization_changes": []
+      }
+    }
+  ],
+  "error_type": null,
+  "validation_errors": [],
+  "repair_was_attempted": false,
+  "repair_succeeded": false,
+  "semantic_drift_check": {},
+  "semantic_drift_suspected": false,
+  "qwen3vl_generation_profile": "sampled_qwen_recommended",
+  "qwen3vl_inference_path_used": "official_one_pass",
+  "qwen3vl_repair_inference_path_used": null,
+  "primary_inference_attempted": true,
+  "primary_inference_error": null,
+  "fallback_reason": null,
+  "fallback_exception_type": null,
+  "mask_inclusion_mode": "auto",
+  "mask_reference_used": true,
+  "mask_reference_reason": "mask_loaded",
+  "mask_reference_path": "output/render_01_out/dataset_v1/mask_edit.png"
+}

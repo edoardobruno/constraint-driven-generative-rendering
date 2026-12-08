@@ -1,0 +1,197 @@
+{
+  "created_at": "2026-04-11T08:54:09",
+  "runtime_mode": "colab",
+  "project_root": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen",
+  "dataset_sample_dir": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/dataset_v1",
+  "rgb_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/dataset_v1/rgb.png",
+  "mask_edit_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/dataset_v1/mask_edit.png",
+  "hf_cache_dir": "/content/hf_cache",
+  "orig_size": {
+    "w": 512,
+    "h": 341
+  },
+  "work_size": {
+    "w": 512,
+    "h": 344
+  },
+  "device": "cuda",
+  "dtype": "torch.float32",
+  "models": {
+    "sd15_base": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "sd15_inpaint": "stable-diffusion-v1-5/stable-diffusion-inpainting",
+    "controlnet_depth": "lllyasviel/control_v11f1p_sd15_depth",
+    "controlnet_tile": "lllyasviel/control_v11f1e_sd15_tile",
+    "controlnet_seg": "lllyasviel/control_v11p_sd15_seg",
+    "controlnet_edge": null,
+    "controlnet_normal": null,
+    "color_dictionary_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/src/colors_dictionary/colors_dictionary_300.json"
+  },
+  "controlnet_enabled": {
+    "depth": false,
+    "tile": false,
+    "seg": false,
+    "edge": false,
+    "normal": false
+  },
+  "controlnet_scales": {
+    "depth": 0.9,
+    "tile": 0.15,
+    "seg": 0.8,
+    "edge": 0.6,
+    "normal": 0.6
+  },
+  "depth_source_path": null,
+  "seg_source_path": null,
+  "edge_source_path": "output/render_01_out/dataset_v1/VRayCryptomatte_layer_name_edge.png",
+  "normal_source_path": "input/render_01_in/render_01_exr/render_01.VRayNormals.0000.exr",
+  "edge_enabled": false,
+  "normal_enabled": false,
+  "safety_checker_disabled": true,
+  "prompt": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+  "negative_prompt": "object insertion, low quality, blurry, distorted geometry, warped perspective, extra furniture, missing furniture, unrealistic lighting, color bleeding outside masked walls, overexposed, underexposed, artifacts, text, watermark",
+  "mask_diagnostics": {
+    "binarize_threshold": 80,
+    "coverage_min": 0.001,
+    "coverage_max": 0.95,
+    "edit_work_mask_coverage": 0.25159543059593026,
+    "mask_dilate_px": 0,
+    "mask_feather_px": 0,
+    "hard_mask_latents": false,
+    "hard_mask_threshold": 0.5
+  },
+  "context_window": {
+    "enabled": false,
+    "pad_px": 96,
+    "min_size_px": 320
+  },
+  "protocol": {
+    "num_images_per_condition": 1,
+    "seed_start": 42,
+    "use_same_seeds_across_conditions": true,
+    "condition_selection": {
+      "num_active_conditions": 6
+    },
+    "conditions": [
+      {
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c01",
+        "condition_group": "standard",
+        "uses_original_croma": false,
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.15,
+        "prompt_only_guidance_scale": 6.0,
+        "masked_inpaint_strength": 0.85,
+        "masked_inpaint_guidance_scale": 9.0,
+        "inpaint_masked_content": "original",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 6
+      },
+      {
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c02",
+        "condition_group": "standard",
+        "uses_original_croma": false,
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.2,
+        "prompt_only_guidance_scale": 6.5,
+        "masked_inpaint_strength": 0.9,
+        "masked_inpaint_guidance_scale": 9.5,
+        "inpaint_masked_content": "original",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 6
+      },
+      {
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c03",
+        "condition_group": "standard",
+        "uses_original_croma": false,
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.25,
+        "prompt_only_guidance_scale": 7.0,
+        "masked_inpaint_strength": 0.95,
+        "masked_inpaint_guidance_scale": 10.0,
+        "inpaint_masked_content": "original",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 6
+      },
+      {
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c04",
+        "condition_group": "standard",
+        "uses_original_croma": false,
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.3,
+        "prompt_only_guidance_scale": 8.0,
+        "masked_inpaint_strength": 0.65,
+        "masked_inpaint_guidance_scale": 8.0,
+        "inpaint_masked_content": "original",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 6
+      },
+      {
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c05",
+        "condition_group": "standard",
+        "uses_original_croma": false,
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.35,
+        "prompt_only_guidance_scale": 9.0,
+        "masked_inpaint_strength": 0.75,
+        "masked_inpaint_guidance_scale": 8.5,
+        "inpaint_masked_content": "original",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 6
+      },
+      {
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c06",
+        "condition_group": "standard",
+        "uses_original_croma": false,
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.4,
+        "prompt_only_guidance_scale": 10.0,
+        "masked_inpaint_strength": 0.95,
+        "masked_inpaint_guidance_scale": 11.0,
+        "inpaint_masked_content": "original",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 6
+      }
+    ]
+  }
+}

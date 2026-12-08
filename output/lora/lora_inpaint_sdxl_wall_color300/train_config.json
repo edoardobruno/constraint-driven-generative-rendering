@@ -1,0 +1,56 @@
+{
+  "PROJECT_ROOT": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen_update",
+  "DATASET_DIR": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen_update/input/dataset_lora_vray_wall_color300",
+  "OUTPUT_DIR": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen_update/output/lora/lora_inpaint_sdxl_wall_color300",
+  "BASE_MODEL_ID": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+  "SEED": 42,
+  "DEVICE": "cuda",
+  "TRAIN_WIDTH": 512,
+  "TRAIN_HEIGHT": 344,
+  "LETTERBOX_FILL_RGB": 127,
+  "LETTERBOX_FILL_MASK": 0,
+  "BATCH_SIZE": 1,
+  "GRAD_ACCUM_STEPS": 4,
+  "MAX_TRAIN_STEPS": 2500,
+  "LEARNING_RATE": 0.0001,
+  "MAX_GRAD_NORM": 1.0,
+  "LORA_RANK": 16,
+  "LORA_ALPHA": 16,
+  "SAVE_EVERY_STEPS": 250,
+  "SAVE_AT_START": true,
+  "MIXED_PRECISION": "no",
+  "ADAM_EPS": 1e-08,
+  "TOKENIZER_MAX_LENGTH": 77,
+  "SDXL_TIME_IDS_MODE": "train",
+  "ENABLE_GRADIENT_CHECKPOINTING": false,
+  "PREDICTION_TYPE_OVERRIDE": "",
+  "LORA_TARGET_MODULES_UNET": [
+    "to_q",
+    "to_k",
+    "to_v",
+    "to_out.0"
+  ],
+  "LORA_TARGET_MODULES_TEXT_ENCODER": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "out_proj"
+  ],
+  "LORA_TARGET_MODULES_TEXT_ENCODER_2": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "out_proj"
+  ],
+  "TRAINED_COMPONENTS": [
+    "unet",
+    "text_encoder",
+    "text_encoder_2"
+  ],
+  "INIT_LORA_WEIGHTS": "gaussian",
+  "USE_DIFFUSERS_LORA_SAVE": true,
+  "SAVE_LEGACY_PT_FALLBACK": false,
+  "ALLOW_DATASET_UPSCALE": false,
+  "DEFAULT_NATIVE_TRAIN_WIDTH": 512,
+  "DEFAULT_NATIVE_TRAIN_HEIGHT": 344
+}

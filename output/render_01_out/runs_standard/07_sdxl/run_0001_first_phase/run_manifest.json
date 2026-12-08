@@ -1,0 +1,119 @@
+{
+  "created_at": "2026-02-19T17:18:29",
+  "runtime_mode": "colab",
+  "project_root": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen",
+  "dataset_sample_dir": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/dataset_v1/render_01__cam_01__material_walls_v1__layer",
+  "rgb_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/dataset_v1/render_01__cam_01__material_walls_v1__layer/rgb.png",
+  "mask_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/dataset_v1/render_01__cam_01__material_walls_v1__layer/mask_edit.png",
+  "hf_cache_dir": "/content/hf_cache",
+  "orig_size": {
+    "w": 512,
+    "h": 341
+  },
+  "work_size": {
+    "w": 1024,
+    "h": 680
+  },
+  "device": "cuda",
+  "dtype": "torch.float16",
+  "models": {
+    "sdxl_base": "stabilityai/stable-diffusion-xl-base-1.0",
+    "sdxl_inpaint": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+    "controlnet_depth": "diffusers/controlnet-depth-sdxl-1.0",
+    "controlnet_seg": "SargeZT/sdxl-controlnet-seg",
+    "controlnet_tile": "xinsir/controlnet-tile-sdxl-1.0"
+  },
+  "controlnet_enabled": {
+    "depth": false,
+    "seg": false,
+    "tile": false
+  },
+  "controlnet_scales": {
+    "depth": 0.9,
+    "seg": 0.8,
+    "tile": 0.6
+  },
+  "depth_source_path": null,
+  "seg_source_path": null,
+  "safety_checker_disabled": true,
+  "prompt": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep architecture, furniture, windows, floor, ceiling, lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+  "negative_prompt": "person, people, human, statue, object insertion, low quality, blurry, distorted geometry, warped perspective, extra furniture, missing furniture, altered furniture, unrealistic lighting, color bleeding outside masked walls, pink walls, salmon walls, orange walls, overexposed, underexposed, artifacts, text, watermark",
+  "pattern": {
+    "enabled": false,
+    "path": "",
+    "repeat_scale": 1.0
+  },
+  "mask_diagnostics": {
+    "binarize_threshold": 80,
+    "coverage_min": 0.001,
+    "coverage_max": 0.95,
+    "work_mask_coverage": 0.2641055836397059,
+    "hard_mask_latents": false,
+    "hard_mask_threshold": 0.5,
+    "output_composite_edge_blur_px": 0,
+    "post_chroma_lock_enabled": true,
+    "post_chroma_lock_strength": 0.55,
+    "post_chroma_lock_use_original_value": true
+  },
+  "protocol": {
+    "num_images_per_condition": 1,
+    "seed_start": 42,
+    "use_same_seeds_across_conditions": true,
+    "conditions": [
+      {
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c00",
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.15,
+        "prompt_only_guidance_scale": 6.0,
+        "masked_inpaint_strength": 0.62,
+        "masked_inpaint_guidance_scale": 6.8,
+        "inpaint_masked_content": "original",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 0
+      },
+      {
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c02",
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.28,
+        "prompt_only_guidance_scale": 7.6,
+        "masked_inpaint_strength": 0.74,
+        "masked_inpaint_guidance_scale": 8.6,
+        "inpaint_masked_content": "original",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 0
+      },
+      {
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c04",
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.45,
+        "prompt_only_guidance_scale": 10.0,
+        "masked_inpaint_strength": 0.88,
+        "masked_inpaint_guidance_scale": 11.0,
+        "inpaint_masked_content": "original",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 0
+      }
+    ]
+  }
+}

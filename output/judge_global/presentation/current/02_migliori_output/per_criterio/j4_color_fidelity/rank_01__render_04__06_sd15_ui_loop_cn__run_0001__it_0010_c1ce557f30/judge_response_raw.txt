@@ -1,0 +1,61 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'area editata coincide perfettamente con la maschera fornita, senza estensioni o omissioni visibili; i bordi architettonici non mostrano alcuna deviazione rispetto alla regione di modifica.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 5,
+      "rationale": "Tutte le strutture architettoniche fuori dalla regione editata rimangono inalterate; non si osserva deformazione, distorsione o cambiamento di prospettiva globale.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 5,
+      "rationale": "I bordi dell'editing sono perfettamente integrati con gli elementi circostanti; non si riscontrano aloni, bleeding o transizioni non naturali tra l'area modificata e l'ambiente circostante.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 4,
+      "rationale": "La tonalità del colore applicato è coerente con il valore RGB target [151, 137, 115], sebbene presenti lievi variazioni tonali dovute a riflessi ambientali plausibili che non compromettono la fedeltà cromatica.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 5,
+      "rationale": "La superficie presenta una microstruttura uniforme e coerente con il materiale murario; il gradiente di luce sulle pareti conferma una rappresentazione ottica plausibile e non artificiale.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 5,
+      "rationale": "L'illuminazione, le ombre e i riflessi mantengono coerenza con la scena originale; la composizione architettonica e l'atmosfera interna risultano realistiche e professionalmente affidabili.",
+      "failure_flag": false
+    }
+  ],
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "La resa complessiva è coerente con il compito ma mostra criticità visibili. La struttura resta sufficientemente stabile. La componente cromatica e la credibilità archviz richiedono revisione.",
+  "main_strengths": [
+    "Preservazione volumetrica complessiva adeguata"
+  ],
+  "main_weaknesses": [
+    "Coerenza cromatica non pienamente plausibile"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Output stabile ma con limiti cromatici rilevanti in contesto archviz.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "near_target",
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita."
+}

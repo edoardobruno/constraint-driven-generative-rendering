@@ -1,0 +1,11 @@
+available_count,coverage_scope,group_name,invalid_count,present_count,processed_count,repair_attempted_count,repair_success_count,repair_success_ratio,selected_count,selected_ratio_on_available,semantic_drift_suspected_count,subset_note,valid_count,valid_ratio_on_selected
+40,global,all,0,40,40,0,0,,40,1.0,0,Run subset manual_subset: 40 item selezionati su 40 disponibili. Motivo: selezione manuale per cartelle per analisi qualitativa.,40,1.0
+6,run_family,06_sd15_CN,0,6,6,0,0,,6,1.0,0,Run subset manual_subset: 40 item selezionati su 40 disponibili. Motivo: selezione manuale per cartelle per analisi qualitativa.,6,1.0
+6,run_family,06_sd15_ui_loop_CN,0,6,6,0,0,,6,1.0,0,Run subset manual_subset: 40 item selezionati su 40 disponibili. Motivo: selezione manuale per cartelle per analisi qualitativa.,6,1.0
+6,run_family,06b_sd15_CN_lora,0,6,6,0,0,,6,1.0,0,Run subset manual_subset: 40 item selezionati su 40 disponibili. Motivo: selezione manuale per cartelle per analisi qualitativa.,6,1.0
+6,run_family,07_sdxl_CN,0,6,6,0,0,,6,1.0,0,Run subset manual_subset: 40 item selezionati su 40 disponibili. Motivo: selezione manuale per cartelle per analisi qualitativa.,6,1.0
+6,run_family,07_sdxl_ui_loop_CN,0,6,6,0,0,,6,1.0,0,Run subset manual_subset: 40 item selezionati su 40 disponibili. Motivo: selezione manuale per cartelle per analisi qualitativa.,6,1.0
+6,run_family,07b_sdxl_CN_lora,0,6,6,0,0,,6,1.0,0,Run subset manual_subset: 40 item selezionati su 40 disponibili. Motivo: selezione manuale per cartelle per analisi qualitativa.,6,1.0
+4,run_family,runs_openai,0,4,4,0,0,,4,1.0,0,Run subset manual_subset: 40 item selezionati su 40 disponibili. Motivo: selezione manuale per cartelle per analisi qualitativa.,4,1.0
+36,source_type,open_run,0,36,36,0,0,,36,1.0,0,Run subset manual_subset: 40 item selezionati su 40 disponibili. Motivo: selezione manuale per cartelle per analisi qualitativa.,36,1.0
+4,source_type,openai_run,0,4,4,0,0,,4,1.0,0,Run subset manual_subset: 40 item selezionati su 40 disponibili. Motivo: selezione manuale per cartelle per analisi qualitativa.,4,1.0

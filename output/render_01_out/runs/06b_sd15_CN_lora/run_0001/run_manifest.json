@@ -1,0 +1,1049 @@
+{
+  "created_at": "2026-03-23T11:43:49",
+  "runtime_mode": "colab",
+  "project_root": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen",
+  "dataset_sample_dir": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/dataset_v1/render_01__cam_01__material_walls_v1__layer",
+  "rgb_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/dataset_v1/render_01__cam_01__material_walls_v1__layer/rgb.png",
+  "mask_edit_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/dataset_v1/render_01__cam_01__material_walls_v1__layer/mask_edit.png",
+  "hf_cache_dir": "/content/hf_cache",
+  "orig_size": {
+    "w": 512,
+    "h": 341
+  },
+  "work_size": {
+    "w": 512,
+    "h": 344
+  },
+  "device": "cuda",
+  "dtype": "torch.float32",
+  "models": {
+    "sd15_base": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "sd15_inpaint": "stable-diffusion-v1-5/stable-diffusion-inpainting",
+    "controlnet_depth": "lllyasviel/control_v11f1p_sd15_depth",
+    "controlnet_tile": "lllyasviel/control_v11f1e_sd15_tile",
+    "controlnet_seg": "lllyasviel/control_v11p_sd15_seg",
+    "controlnet_edge": "lllyasviel/control_v11p_sd15_mlsd",
+    "controlnet_normal": "lllyasviel/control_v11p_sd15_normalbae",
+    "lora_dir_rel": "output/lora/lora_inpaint_sd15_wall_color300",
+    "lora_weight_name": "lora_step001500.safetensors",
+    "color_dictionary_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/src/colors_dictionary/colors_dictionary_300.json"
+  },
+  "controlnet_enabled": {
+    "depth": true,
+    "tile": false,
+    "seg": true,
+    "edge": true,
+    "normal": false
+  },
+  "controlnet_scales": {
+    "depth": 0.3,
+    "tile": 0.05,
+    "seg": 0.2,
+    "edge": 0.2,
+    "normal": 0.2
+  },
+  "depth_source_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/input/render_01_in/render_01_exr/render_01.VRayZDepth.0000.exr",
+  "seg_source_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/dataset_v1/render_01__cam_01__material_walls_v1__layer/mask_segmentation_ade20k.png",
+  "edge_source_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_border/VRayCryptomatte_layer_name_edge.png",
+  "normal_source_path": null,
+  "safety_checker_disabled": true,
+  "prompt": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red. Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+  "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+  "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+  "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red. Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+  "prompt_mode_effective": "structured_then_natural",
+  "prompt_alignment_found": true,
+  "negative_prompt": "object insertion, low quality, blurry, distorted geometry, warped perspective, extra furniture, missing furniture, unrealistic lighting, color bleeding outside masked walls, overexposed, underexposed, artifacts, text, watermark",
+  "lora": {
+    "enabled": true,
+    "active_in_runtime": true,
+    "scale": 0.9,
+    "trigger_token": "pwarchviz",
+    "weights_dir_rel": "output/lora/lora_inpaint_sd15_wall_color300",
+    "weights_name": "lora_step001500.safetensors",
+    "weights_dir_resolved": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sd15_wall_color300",
+    "format_policy": {
+      "standard": "standard_diffusers_multi_component",
+      "legacy_fallback": "legacy_pt_unet_only"
+    },
+    "components_standard_expected": [
+      "unet",
+      "text_encoder"
+    ],
+    "components_legacy_expected": [
+      "unet"
+    ],
+    "runtime_load_reports": [
+      {
+        "requested": true,
+        "applied": true,
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sd15_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder"
+        ],
+        "meta": {
+          "lora_rank": 16,
+          "lora_alpha": 16,
+          "lora_target_modules_unet": [
+            "to_q",
+            "to_k",
+            "to_v",
+            "to_out.0"
+          ],
+          "lora_target_modules_text_encoder": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "out_proj"
+          ],
+          "lora_target_modules": [
+            "to_q",
+            "to_k",
+            "to_v",
+            "to_out.0"
+          ],
+          "checkpoint_format": "standard_diffusers_multi_component",
+          "lora_format_mode": "standard_diffusers_multi_component",
+          "trained_components": [
+            "unet",
+            "text_encoder"
+          ],
+          "init_lora_weights": "gaussian",
+          "primary_lora_format": "diffusers",
+          "primary_checkpoint_name": "lora_step001500.safetensors",
+          "legacy_checkpoint_name": "",
+          "legacy_fallback_mode": "",
+          "legacy_components_included": [],
+          "legacy_is_partial_vs_standard": false,
+          "legacy_equivalent_to_standard": null,
+          "base_model_id": "runwayml/stable-diffusion-inpainting",
+          "train_width": 512,
+          "train_height": 344,
+          "step": 1500
+        }
+      },
+      {
+        "requested": true,
+        "applied": true,
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sd15_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder"
+        ],
+        "meta": {
+          "lora_rank": 16,
+          "lora_alpha": 16,
+          "lora_target_modules_unet": [
+            "to_q",
+            "to_k",
+            "to_v",
+            "to_out.0"
+          ],
+          "lora_target_modules_text_encoder": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "out_proj"
+          ],
+          "lora_target_modules": [
+            "to_q",
+            "to_k",
+            "to_v",
+            "to_out.0"
+          ],
+          "checkpoint_format": "standard_diffusers_multi_component",
+          "lora_format_mode": "standard_diffusers_multi_component",
+          "trained_components": [
+            "unet",
+            "text_encoder"
+          ],
+          "init_lora_weights": "gaussian",
+          "primary_lora_format": "diffusers",
+          "primary_checkpoint_name": "lora_step001500.safetensors",
+          "legacy_checkpoint_name": "",
+          "legacy_fallback_mode": "",
+          "legacy_components_included": [],
+          "legacy_is_partial_vs_standard": false,
+          "legacy_equivalent_to_standard": null,
+          "base_model_id": "runwayml/stable-diffusion-inpainting",
+          "train_width": 512,
+          "train_height": 344,
+          "step": 1500
+        }
+      },
+      {
+        "requested": true,
+        "applied": true,
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sd15_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder"
+        ],
+        "meta": {
+          "lora_rank": 16,
+          "lora_alpha": 16,
+          "lora_target_modules_unet": [
+            "to_q",
+            "to_k",
+            "to_v",
+            "to_out.0"
+          ],
+          "lora_target_modules_text_encoder": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "out_proj"
+          ],
+          "lora_target_modules": [
+            "to_q",
+            "to_k",
+            "to_v",
+            "to_out.0"
+          ],
+          "checkpoint_format": "standard_diffusers_multi_component",
+          "lora_format_mode": "standard_diffusers_multi_component",
+          "trained_components": [
+            "unet",
+            "text_encoder"
+          ],
+          "init_lora_weights": "gaussian",
+          "primary_lora_format": "diffusers",
+          "primary_checkpoint_name": "lora_step001500.safetensors",
+          "legacy_checkpoint_name": "",
+          "legacy_fallback_mode": "",
+          "legacy_components_included": [],
+          "legacy_is_partial_vs_standard": false,
+          "legacy_equivalent_to_standard": null,
+          "base_model_id": "runwayml/stable-diffusion-inpainting",
+          "train_width": 512,
+          "train_height": 344,
+          "step": 1500
+        }
+      },
+      {
+        "requested": true,
+        "applied": true,
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sd15_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder"
+        ],
+        "meta": {
+          "lora_rank": 16,
+          "lora_alpha": 16,
+          "lora_target_modules_unet": [
+            "to_q",
+            "to_k",
+            "to_v",
+            "to_out.0"
+          ],
+          "lora_target_modules_text_encoder": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "out_proj"
+          ],
+          "lora_target_modules": [
+            "to_q",
+            "to_k",
+            "to_v",
+            "to_out.0"
+          ],
+          "checkpoint_format": "standard_diffusers_multi_component",
+          "lora_format_mode": "standard_diffusers_multi_component",
+          "trained_components": [
+            "unet",
+            "text_encoder"
+          ],
+          "init_lora_weights": "gaussian",
+          "primary_lora_format": "diffusers",
+          "primary_checkpoint_name": "lora_step001500.safetensors",
+          "legacy_checkpoint_name": "",
+          "legacy_fallback_mode": "",
+          "legacy_components_included": [],
+          "legacy_is_partial_vs_standard": false,
+          "legacy_equivalent_to_standard": null,
+          "base_model_id": "runwayml/stable-diffusion-inpainting",
+          "train_width": 512,
+          "train_height": 344,
+          "step": 1500
+        }
+      },
+      {
+        "requested": true,
+        "applied": true,
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sd15_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder"
+        ],
+        "meta": {
+          "lora_rank": 16,
+          "lora_alpha": 16,
+          "lora_target_modules_unet": [
+            "to_q",
+            "to_k",
+            "to_v",
+            "to_out.0"
+          ],
+          "lora_target_modules_text_encoder": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "out_proj"
+          ],
+          "lora_target_modules": [
+            "to_q",
+            "to_k",
+            "to_v",
+            "to_out.0"
+          ],
+          "checkpoint_format": "standard_diffusers_multi_component",
+          "lora_format_mode": "standard_diffusers_multi_component",
+          "trained_components": [
+            "unet",
+            "text_encoder"
+          ],
+          "init_lora_weights": "gaussian",
+          "primary_lora_format": "diffusers",
+          "primary_checkpoint_name": "lora_step001500.safetensors",
+          "legacy_checkpoint_name": "",
+          "legacy_fallback_mode": "",
+          "legacy_components_included": [],
+          "legacy_is_partial_vs_standard": false,
+          "legacy_equivalent_to_standard": null,
+          "base_model_id": "runwayml/stable-diffusion-inpainting",
+          "train_width": 512,
+          "train_height": 344,
+          "step": 1500
+        }
+      },
+      {
+        "requested": true,
+        "applied": true,
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sd15_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder"
+        ],
+        "meta": {
+          "lora_rank": 16,
+          "lora_alpha": 16,
+          "lora_target_modules_unet": [
+            "to_q",
+            "to_k",
+            "to_v",
+            "to_out.0"
+          ],
+          "lora_target_modules_text_encoder": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "out_proj"
+          ],
+          "lora_target_modules": [
+            "to_q",
+            "to_k",
+            "to_v",
+            "to_out.0"
+          ],
+          "checkpoint_format": "standard_diffusers_multi_component",
+          "lora_format_mode": "standard_diffusers_multi_component",
+          "trained_components": [
+            "unet",
+            "text_encoder"
+          ],
+          "init_lora_weights": "gaussian",
+          "primary_lora_format": "diffusers",
+          "primary_checkpoint_name": "lora_step001500.safetensors",
+          "legacy_checkpoint_name": "",
+          "legacy_fallback_mode": "",
+          "legacy_components_included": [],
+          "legacy_is_partial_vs_standard": false,
+          "legacy_equivalent_to_standard": null,
+          "base_model_id": "runwayml/stable-diffusion-inpainting",
+          "train_width": 512,
+          "train_height": 344,
+          "step": 1500
+        }
+      },
+      {
+        "requested": true,
+        "applied": true,
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sd15_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder"
+        ],
+        "meta": {
+          "lora_rank": 16,
+          "lora_alpha": 16,
+          "lora_target_modules_unet": [
+            "to_q",
+            "to_k",
+            "to_v",
+            "to_out.0"
+          ],
+          "lora_target_modules_text_encoder": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "out_proj"
+          ],
+          "lora_target_modules": [
+            "to_q",
+            "to_k",
+            "to_v",
+            "to_out.0"
+          ],
+          "checkpoint_format": "standard_diffusers_multi_component",
+          "lora_format_mode": "standard_diffusers_multi_component",
+          "trained_components": [
+            "unet",
+            "text_encoder"
+          ],
+          "init_lora_weights": "gaussian",
+          "primary_lora_format": "diffusers",
+          "primary_checkpoint_name": "lora_step001500.safetensors",
+          "legacy_checkpoint_name": "",
+          "legacy_fallback_mode": "",
+          "legacy_components_included": [],
+          "legacy_is_partial_vs_standard": false,
+          "legacy_equivalent_to_standard": null,
+          "base_model_id": "runwayml/stable-diffusion-inpainting",
+          "train_width": 512,
+          "train_height": 344,
+          "step": 1500
+        }
+      },
+      {
+        "requested": true,
+        "applied": true,
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sd15_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder"
+        ],
+        "meta": {
+          "lora_rank": 16,
+          "lora_alpha": 16,
+          "lora_target_modules_unet": [
+            "to_q",
+            "to_k",
+            "to_v",
+            "to_out.0"
+          ],
+          "lora_target_modules_text_encoder": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "out_proj"
+          ],
+          "lora_target_modules": [
+            "to_q",
+            "to_k",
+            "to_v",
+            "to_out.0"
+          ],
+          "checkpoint_format": "standard_diffusers_multi_component",
+          "lora_format_mode": "standard_diffusers_multi_component",
+          "trained_components": [
+            "unet",
+            "text_encoder"
+          ],
+          "init_lora_weights": "gaussian",
+          "primary_lora_format": "diffusers",
+          "primary_checkpoint_name": "lora_step001500.safetensors",
+          "legacy_checkpoint_name": "",
+          "legacy_fallback_mode": "",
+          "legacy_components_included": [],
+          "legacy_is_partial_vs_standard": false,
+          "legacy_equivalent_to_standard": null,
+          "base_model_id": "runwayml/stable-diffusion-inpainting",
+          "train_width": 512,
+          "train_height": 344,
+          "step": 1500
+        }
+      },
+      {
+        "requested": true,
+        "applied": true,
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sd15_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder"
+        ],
+        "meta": {
+          "lora_rank": 16,
+          "lora_alpha": 16,
+          "lora_target_modules_unet": [
+            "to_q",
+            "to_k",
+            "to_v",
+            "to_out.0"
+          ],
+          "lora_target_modules_text_encoder": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "out_proj"
+          ],
+          "lora_target_modules": [
+            "to_q",
+            "to_k",
+            "to_v",
+            "to_out.0"
+          ],
+          "checkpoint_format": "standard_diffusers_multi_component",
+          "lora_format_mode": "standard_diffusers_multi_component",
+          "trained_components": [
+            "unet",
+            "text_encoder"
+          ],
+          "init_lora_weights": "gaussian",
+          "primary_lora_format": "diffusers",
+          "primary_checkpoint_name": "lora_step001500.safetensors",
+          "legacy_checkpoint_name": "",
+          "legacy_fallback_mode": "",
+          "legacy_components_included": [],
+          "legacy_is_partial_vs_standard": false,
+          "legacy_equivalent_to_standard": null,
+          "base_model_id": "runwayml/stable-diffusion-inpainting",
+          "train_width": 512,
+          "train_height": 344,
+          "step": 1500
+        }
+      },
+      {
+        "requested": true,
+        "applied": true,
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sd15_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder"
+        ],
+        "meta": {
+          "lora_rank": 16,
+          "lora_alpha": 16,
+          "lora_target_modules_unet": [
+            "to_q",
+            "to_k",
+            "to_v",
+            "to_out.0"
+          ],
+          "lora_target_modules_text_encoder": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "out_proj"
+          ],
+          "lora_target_modules": [
+            "to_q",
+            "to_k",
+            "to_v",
+            "to_out.0"
+          ],
+          "checkpoint_format": "standard_diffusers_multi_component",
+          "lora_format_mode": "standard_diffusers_multi_component",
+          "trained_components": [
+            "unet",
+            "text_encoder"
+          ],
+          "init_lora_weights": "gaussian",
+          "primary_lora_format": "diffusers",
+          "primary_checkpoint_name": "lora_step001500.safetensors",
+          "legacy_checkpoint_name": "",
+          "legacy_fallback_mode": "",
+          "legacy_components_included": [],
+          "legacy_is_partial_vs_standard": false,
+          "legacy_equivalent_to_standard": null,
+          "base_model_id": "runwayml/stable-diffusion-inpainting",
+          "train_width": 512,
+          "train_height": 344,
+          "step": 1500
+        }
+      },
+      {
+        "requested": true,
+        "applied": true,
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sd15_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder"
+        ],
+        "meta": {
+          "lora_rank": 16,
+          "lora_alpha": 16,
+          "lora_target_modules_unet": [
+            "to_q",
+            "to_k",
+            "to_v",
+            "to_out.0"
+          ],
+          "lora_target_modules_text_encoder": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "out_proj"
+          ],
+          "lora_target_modules": [
+            "to_q",
+            "to_k",
+            "to_v",
+            "to_out.0"
+          ],
+          "checkpoint_format": "standard_diffusers_multi_component",
+          "lora_format_mode": "standard_diffusers_multi_component",
+          "trained_components": [
+            "unet",
+            "text_encoder"
+          ],
+          "init_lora_weights": "gaussian",
+          "primary_lora_format": "diffusers",
+          "primary_checkpoint_name": "lora_step001500.safetensors",
+          "legacy_checkpoint_name": "",
+          "legacy_fallback_mode": "",
+          "legacy_components_included": [],
+          "legacy_is_partial_vs_standard": false,
+          "legacy_equivalent_to_standard": null,
+          "base_model_id": "runwayml/stable-diffusion-inpainting",
+          "train_width": 512,
+          "train_height": 344,
+          "step": 1500
+        }
+      },
+      {
+        "requested": true,
+        "applied": true,
+        "lora_format_mode": "legacy_peft_state_dict_fallback_multi_component",
+        "lora_load_mode_used": "legacy_peft_state_dict_fallback",
+        "lora_load_path_used": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/lora/lora_inpaint_sd15_wall_color300/lora_step001500.safetensors",
+        "lora_components_expected": [
+          "unet",
+          "text_encoder"
+        ],
+        "lora_components_loaded": [
+          "unet",
+          "text_encoder"
+        ],
+        "lora_components_declared_in_meta": [
+          "unet",
+          "text_encoder"
+        ],
+        "meta": {
+          "lora_rank": 16,
+          "lora_alpha": 16,
+          "lora_target_modules_unet": [
+            "to_q",
+            "to_k",
+            "to_v",
+            "to_out.0"
+          ],
+          "lora_target_modules_text_encoder": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "out_proj"
+          ],
+          "lora_target_modules": [
+            "to_q",
+            "to_k",
+            "to_v",
+            "to_out.0"
+          ],
+          "checkpoint_format": "standard_diffusers_multi_component",
+          "lora_format_mode": "standard_diffusers_multi_component",
+          "trained_components": [
+            "unet",
+            "text_encoder"
+          ],
+          "init_lora_weights": "gaussian",
+          "primary_lora_format": "diffusers",
+          "primary_checkpoint_name": "lora_step001500.safetensors",
+          "legacy_checkpoint_name": "",
+          "legacy_fallback_mode": "",
+          "legacy_components_included": [],
+          "legacy_is_partial_vs_standard": false,
+          "legacy_equivalent_to_standard": null,
+          "base_model_id": "runwayml/stable-diffusion-inpainting",
+          "train_width": 512,
+          "train_height": 344,
+          "step": 1500
+        }
+      }
+    ]
+  },
+  "mask_diagnostics": {
+    "binarize_threshold": 80,
+    "coverage_min": 0.001,
+    "coverage_max": 0.95,
+    "edit_work_mask_coverage": 0.25159543059593026,
+    "mask_dilate_px": 0,
+    "mask_feather_px": 0,
+    "hard_mask_latents": false,
+    "hard_mask_threshold": 0.5
+  },
+  "runtime_diagnostics": [
+    {
+      "phase": "prompt_only",
+      "condition": "c01",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/06b_sd15_CN_lora/run_0001/prompt_only/po_000_condc01_seed42_s0.15_g6.00_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red. Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    },
+    {
+      "phase": "prompt_only",
+      "condition": "c02",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/06b_sd15_CN_lora/run_0001/prompt_only/po_001_condc02_seed42_s0.20_g6.50_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red. Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    },
+    {
+      "phase": "prompt_only",
+      "condition": "c03",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/06b_sd15_CN_lora/run_0001/prompt_only/po_002_condc03_seed42_s0.25_g7.00_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red. Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    },
+    {
+      "phase": "prompt_only",
+      "condition": "c01_croma",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/06b_sd15_CN_lora/run_0001/prompt_only/po_003_condc01_croma_seed42_s0.30_g7.50_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red. Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    },
+    {
+      "phase": "prompt_only",
+      "condition": "c02_croma",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/06b_sd15_CN_lora/run_0001/prompt_only/po_004_condc02_croma_seed42_s0.35_g8.00_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red. Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    },
+    {
+      "phase": "prompt_only",
+      "condition": "c03_croma",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/06b_sd15_CN_lora/run_0001/prompt_only/po_005_condc03_croma_seed42_s0.40_g8.50_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red. Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    },
+    {
+      "phase": "masked_inpaint",
+      "condition": "c01",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/06b_sd15_CN_lora/run_0001/masked_inpaint/mi_000_condc01_seed42_s0.85_g9.00_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red. Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    },
+    {
+      "phase": "masked_inpaint",
+      "condition": "c02",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/06b_sd15_CN_lora/run_0001/masked_inpaint/mi_001_condc02_seed42_s0.90_g9.50_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red. Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    },
+    {
+      "phase": "masked_inpaint",
+      "condition": "c03",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/06b_sd15_CN_lora/run_0001/masked_inpaint/mi_002_condc03_seed42_s0.95_g10.00_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red. Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    },
+    {
+      "phase": "masked_inpaint",
+      "condition": "c01_croma",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/06b_sd15_CN_lora/run_0001/masked_inpaint/mi_003_condc01_croma_seed42_s0.85_g9.00_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red. Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    },
+    {
+      "phase": "masked_inpaint",
+      "condition": "c02_croma",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/06b_sd15_CN_lora/run_0001/masked_inpaint/mi_004_condc02_croma_seed42_s0.90_g9.50_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red. Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    },
+    {
+      "phase": "masked_inpaint",
+      "condition": "c03_croma",
+      "seed": 42,
+      "output_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/06b_sd15_CN_lora/run_0001/masked_inpaint/mi_005_condc03_croma_seed42_s0.95_g10.00_n45.png",
+      "prompt_raw": "Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_structured_lora": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red",
+      "prompt_effective_final": "pwarchviz, interior_render, edit_wall, repaint, wall_color_crimson_red. Repaint only wall surfaces to solid matte crimson red Use a deep saturated crimson tone. Keep lighting, and camera unchanged. Photorealistic interior photo, Archiviz.",
+      "prompt_mode_effective": "structured_then_natural",
+      "prompt_alignment_found": true
+    }
+  ],
+  "protocol": {
+    "num_images_per_condition": 1,
+    "seed_start": 42,
+    "use_same_seeds_across_conditions": true,
+    "condition_selection": {
+      "num_active_conditions": 6
+    },
+    "conditions": [
+      {
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c01",
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.15,
+        "prompt_only_guidance_scale": 6.0,
+        "masked_inpaint_strength": 0.85,
+        "masked_inpaint_guidance_scale": 9.0,
+        "inpaint_masked_content": "original",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 6
+      },
+      {
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c02",
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.2,
+        "prompt_only_guidance_scale": 6.5,
+        "masked_inpaint_strength": 0.9,
+        "masked_inpaint_guidance_scale": 9.5,
+        "inpaint_masked_content": "original",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 6
+      },
+      {
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c03",
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.25,
+        "prompt_only_guidance_scale": 7.0,
+        "masked_inpaint_strength": 0.95,
+        "masked_inpaint_guidance_scale": 10.0,
+        "inpaint_masked_content": "original",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 6
+      },
+      {
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c01_croma",
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.3,
+        "prompt_only_guidance_scale": 7.5,
+        "masked_inpaint_strength": 0.85,
+        "masked_inpaint_guidance_scale": 9.0,
+        "inpaint_masked_content": "original_croma",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 6
+      },
+      {
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c02_croma",
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.35,
+        "prompt_only_guidance_scale": 8.0,
+        "masked_inpaint_strength": 0.9,
+        "masked_inpaint_guidance_scale": 9.5,
+        "inpaint_masked_content": "original_croma",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 6
+      },
+      {
+        "prompt_target_rgb": [
+          180,
+          30,
+          30
+        ],
+        "prompt_target_source": "prompt",
+        "name": "c03_croma",
+        "num_inference_steps": 45,
+        "scheduler_name": "ddim",
+        "prompt_only_strength": 0.4,
+        "prompt_only_guidance_scale": 8.5,
+        "masked_inpaint_strength": 0.95,
+        "masked_inpaint_guidance_scale": 10.0,
+        "inpaint_masked_content": "original_croma",
+        "mask_blur_px": 0,
+        "inpaint_padding_px": 6
+      }
+    ]
+  }
+}

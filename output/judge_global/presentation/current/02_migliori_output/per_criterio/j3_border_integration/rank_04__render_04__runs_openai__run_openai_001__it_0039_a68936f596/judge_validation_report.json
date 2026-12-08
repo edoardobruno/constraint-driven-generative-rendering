@@ -1,0 +1,58 @@
+{
+  "item_id": "render_04|render_04__cam_01__material_walls_v1__layer|openai_run|runs_openai|run_openai_001|output/render_04_out/runs_openai/run_openai_001/gpt-image-1.5_output.png",
+  "short_item_id": "it_0039_a68936f596",
+  "target_output_version": "judge_output_v2",
+  "qwen3vl_generation_profile": "sampled_qwen_recommended",
+  "mask_inclusion_mode": "auto",
+  "mask_reference_used": true,
+  "mask_reference_reason": "mask_loaded",
+  "mask_reference_path": "output/render_04_out/dataset_v1/mask_edit.png",
+  "qwen3vl_inference_path_used": "official_one_pass",
+  "qwen3vl_inference_diagnostics": {
+    "qwen3vl_inference_path_used": "official_one_pass",
+    "qwen3vl_inference_path_priority": [
+      "official_one_pass",
+      "compatibility_two_stage_fallback"
+    ],
+    "primary_inference_attempted": true,
+    "primary_inference_error": null,
+    "fallback_reason": null,
+    "fallback_exception_type": null,
+    "message_normalization_applied": false,
+    "message_normalization_notes": [],
+    "generation_kwargs_adjustment": "presence_penalty_removed_after_runtime_error"
+  },
+  "qwen3vl_repair_inference_path_used": null,
+  "qwen3vl_repair_inference_diagnostics": {},
+  "direct_parse_mode": "parsed_direct",
+  "direct_parse_error": null,
+  "direct_extra_text_detected": false,
+  "repair_parse_mode": null,
+  "repair_parse_error": null,
+  "direct_validation": {
+    "detected_version": "judge_output_v2",
+    "is_valid": true,
+    "errors": [],
+    "meta": {
+      "criteria_input_type": "list",
+      "criteria_conversion_notes": [
+        "criteria_input_list"
+      ],
+      "criteria_input_count": 6,
+      "criteria_normalized_count": 6,
+      "expected_criteria_count": 6,
+      "enum_normalization_applied": false,
+      "enum_normalization_changes": []
+    }
+  },
+  "second_validation": {
+    "detected_version": null,
+    "is_valid": null,
+    "errors": [],
+    "meta": {}
+  },
+  "effective_detected_version": "judge_output_v2",
+  "final_parse_status": "fully_valid_direct",
+  "final_schema_status": "schema_valid",
+  "is_json_valid": true
+}

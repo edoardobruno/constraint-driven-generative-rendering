@@ -1,0 +1,61 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'edit è confinato esclusivamente alla porzione murale indicata dalla maschera, senza alcuna estensione verso zone non target, confermando precisione di selezione.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 5,
+      "rationale": "Tutte le strutture architettoniche adiacenti (soffitto, travi, pavimento) mantengono forme, prospettive e rapporti dimensionali originali senza deformazioni.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 4,
+      "rationale": "I bordi dell'edit mostrano leggero blending cromatico verso l'ambiente circostante, ma nessun bleeding significativo o aloni artificiali, mantenendo integrità visiva.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 4,
+      "rationale": "Il colore sand è stato applicato con saturazione adeguata, coerente con la tonalità target [151,137,115], senza variazioni anomale causate da illuminazione locale.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 5,
+      "rationale": "La superficie presenta uniformità tonale con gradiente di luce coerente, senza texture ingrandite o compressa, e rispetta la scala percettiva del materiale murale.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 5,
+      "rationale": "L'illuminazione, ombre e riflessi rimangono plausibili e coerenti con la scena originale; il risultato appare fotorealistico e adatto a contesti professionali.",
+      "failure_flag": false
+    }
+  ],
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "La resa complessiva è coerente con il compito ma mostra criticità visibili. La struttura resta sufficientemente stabile. La componente cromatica e la credibilità archviz richiedono revisione.",
+  "main_strengths": [
+    "Preservazione volumetrica complessiva adeguata"
+  ],
+  "main_weaknesses": [
+    "Coerenza cromatica non pienamente plausibile"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Output stabile ma con limiti cromatici rilevanti in contesto archviz.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "near_target",
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita."
+}

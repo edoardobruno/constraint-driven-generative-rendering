@@ -1,0 +1,62 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'area editata coincide perfettamente con la maschera binaria fornita, senza estensioni o omissioni visibili. Le pareti target sono completamente inclusi e non coinvolgono elementi estranei.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 5,
+      "rationale": "Tutte le strutture architettoniche esterne alla regione editata rimangono inalterate. Le travi, colonne, pavimenti e mobili mantengono le loro proporzioni e posizione relativa senza deformazioni globali.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 2,
+      "rationale": "I bordi dell'editing mostrano sbordamenti cromatici evidenti verso le pareti adiacenti, con transizioni non definite e aloni di colore che compromettono l'integrazione. Nessun gradiente di luce coerente sulle pareti modificate.",
+      "failure_flag": true
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 3,
+      "rationale": "Il colore rosso ciliegia è stato applicato correttamente nella regione target, ma presenta una leggera deviazione tonale rispetto al valore RGB [180,30,30], probabilmente dovuta a saturazione locale. Non ci sono artefatti di tintatura piatta o colori fuori target.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 2,
+      "rationale": "La texture della parete modifica appare uniformemente smussata e priva di microstruttura, con assenza di grana o dettaglio superficiale coerente con materiali reali. Il rendering perde la percezione di superficie materica.",
+      "failure_flag": true
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 2,
+      "rationale": "La scena perde credibilità per la mancanza di coerenza ottica: luce e ombre non si allineano con il nuovo colore, i riflessi sono assenti o incoerenti. La coerenza archviz è compromessa dall'editing superficiale non plausibile.",
+      "failure_flag": true
+    }
+  ],
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita.",
+  "overall_band": "not_professionally_credible",
+  "executive_summary": "L'editing ha applicato il colore richiesto ma introduce artefatti significativi: aloni cromatici ai bordi, perdita di microstruttura e incoerenza ottica con l'illuminazione ambientale. La credibilità archviz è compromessa. Non soddisfa i requisiti di plausibilità superficiale o integrazione cromatica.",
+  "main_strengths": [
+    "Localizzazione precisa dell'editing rispetto alla maschera"
+  ],
+  "main_weaknesses": [
+    "Aloni cromatici e perdita di microstruttura sulla parete editata",
+    "Incoerenza ottica e riflessi mancanti"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Editing cromatico con artefatti visibili in contesto archviz.",
+  "recommended_use": "discard",
+  "texture_preservation_status": "flattened",
+  "lighting_consistency_status": "inconsistent",
+  "attribute_fidelity_status": "near_target"
+}

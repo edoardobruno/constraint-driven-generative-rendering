@@ -1,0 +1,63 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'edit è confinato esclusivamente alle pareti verticali indicate dalla maschera, senza estensione su soffitto, pavimento o elementi strutturali circostanti.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 5,
+      "rationale": "Tutti gli elementi architettonici fuori dalla regione editabile rimangono inalterati, inclusi travi, pavimento, mobili e illuminazione ambientale.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 3,
+      "rationale": "Sono visibili aloni cromatici sulle giunzioni tra parete editata e soffitto, e tra parete e travi, indicando blending non ottimale.",
+      "failure_flag": true
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 3,
+      "rationale": "Il colore rosso acceso non corrisponde esattamente al target RGB [180,30,30], mostrando una leggera deviazione verso tonalità più calde e saturate.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 4,
+      "rationale": "La texture della parete mantiene la sua uniformità senza deformazioni, ma manca di variazioni tonali coerenti che simulino gradienti di luce.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 3,
+      "rationale": "La luce e le ombre sono coerenti globalmente, ma il rendering appare sminuito per l'assenza di dettagli microstrutturali e la presenza di aloni ai bordi.",
+      "failure_flag": false
+    }
+  ],
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita.",
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "L'editing è accuratamente delimitato e rispetta la geometria globale, ma presenta aloni cromatici sui bordi architettonici e una deviazione cromatica lieve rispetto al target. La plausibilità superficiale è buona, ma la credibilità archviz è ridotta da artefatti di compositing.",
+  "main_strengths": [
+    "Localizzazione precisa dell'edit",
+    "Preservazione strutturale integra"
+  ],
+  "main_weaknesses": [
+    "Aloni cromatici sui bordi",
+    "Deviazione cromatica non plausibile"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Editing ben localizzato ma con artefatti di blending visibili.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "near_target"
+}

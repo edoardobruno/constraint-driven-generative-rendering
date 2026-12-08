@@ -1,0 +1,63 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'editing è confinato esattamente alla parete sinistra, senza estensione verso le zone circostanti o sovrapposizioni non intenzionali.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 4,
+      "rationale": "La struttura architettonica rimane inalterata, inclusi soffitto, travi e pavimento, senza deformazioni proporzionali o disallineamenti globali.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 2,
+      "rationale": "Sono visibili sbordamenti cromatici e blending imperfetto lungo il bordo inferiore della parete, che compromettono l'integrazione con il resto dell'ambiente.",
+      "failure_flag": true
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 3,
+      "rationale": "Il colore rosso ciliegia è stato applicato correttamente sulla superficie, ma presenta sfumature non uniformi rispetto al target RGB [180,30,30], con variazioni dovute a illuminazione locale non plausibilmente coerenti.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 4,
+      "rationale": "La texture muraria è stata sostituita con un colore puro, ma senza perdita di gradiente luminoso coerente; la microstruttura è mantenuta attraverso variazioni tonali naturali legate alla luce ambientale.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 3,
+      "rationale": "L'immagine mantiene una resa fotorealistica globale, ma l'editing marginale e i bleeding cromatici riducono la credibilità professionale del risultato finale.",
+      "failure_flag": false
+    }
+  ],
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita.",
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "L'editing è accuratamente localizzato ma presenta sbordamenti cromatici significativi ai bordi, che ne compromettono l'integrazione. La struttura architettonica è preservata, ma la correttezza cromatica e la plausibilità superficiale mostrano variazioni non completamente risolte. La credibilità complessiva è soddisfacente ma limitata dalla qualità dell'integrazione locale.",
+  "main_strengths": [
+    "Preservazione strutturale completa e proporzionale",
+    "Gradiente luminoso coerente sulle superfici editate"
+  ],
+  "main_weaknesses": [
+    "Sbordamenti cromatici ai bordi architettonici",
+    "Deviazioni cromatiche non plausibilmente correlate all'illuminazione"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Editing localizzato ma con artefatti di compositing ai bordi.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "near_target"
+}

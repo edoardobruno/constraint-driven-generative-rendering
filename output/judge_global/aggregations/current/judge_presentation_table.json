@@ -1,0 +1,93 @@
+[
+  {
+    "group": "06_sd15_CN",
+    "valid_on_selected": "36/36",
+    "valid_items_count": 36,
+    "selected_items_count": 36,
+    "support_sorting_metric_experimental": 3.6203703703703702,
+    "mean_j1_to_j6_support": 3.6203703703703702,
+    "mean_J6": 2.9722222222222223,
+    "overall_band_dominant": "acceptable_with_issues",
+    "recommended_use_dominant": "needs_manual_review",
+    "support_metric_note": "support_sorting_metric_experimental e una metrica secondaria ordinabile. Non rappresenta uno score composito ufficiale rubric-based.",
+    "legacy_support_metric_alias_note": "mean_j1_to_j6_support e mantenuto come alias legacy per compatibilita."
+  },
+  {
+    "group": "06_sd15_ui_loop_CN",
+    "valid_on_selected": "36/36",
+    "valid_items_count": 36,
+    "selected_items_count": 36,
+    "support_sorting_metric_experimental": 3.763888888888889,
+    "mean_j1_to_j6_support": 3.763888888888889,
+    "mean_J6": 3.1666666666666665,
+    "overall_band_dominant": "acceptable_with_issues",
+    "recommended_use_dominant": "needs_manual_review",
+    "support_metric_note": "support_sorting_metric_experimental e una metrica secondaria ordinabile. Non rappresenta uno score composito ufficiale rubric-based.",
+    "legacy_support_metric_alias_note": "mean_j1_to_j6_support e mantenuto come alias legacy per compatibilita."
+  },
+  {
+    "group": "06b_sd15_CN_lora",
+    "valid_on_selected": "36/36",
+    "valid_items_count": 36,
+    "selected_items_count": 36,
+    "support_sorting_metric_experimental": 3.662037037037037,
+    "mean_j1_to_j6_support": 3.662037037037037,
+    "mean_J6": 3.111111111111111,
+    "overall_band_dominant": "acceptable_with_issues",
+    "recommended_use_dominant": "needs_manual_review",
+    "support_metric_note": "support_sorting_metric_experimental e una metrica secondaria ordinabile. Non rappresenta uno score composito ufficiale rubric-based.",
+    "legacy_support_metric_alias_note": "mean_j1_to_j6_support e mantenuto come alias legacy per compatibilita."
+  },
+  {
+    "group": "07_sdxl_CN",
+    "valid_on_selected": "36/36",
+    "valid_items_count": 36,
+    "selected_items_count": 36,
+    "support_sorting_metric_experimental": 3.587962962962963,
+    "mean_j1_to_j6_support": 3.587962962962963,
+    "mean_J6": 2.9722222222222223,
+    "overall_band_dominant": "acceptable_with_issues",
+    "recommended_use_dominant": "needs_manual_review",
+    "support_metric_note": "support_sorting_metric_experimental e una metrica secondaria ordinabile. Non rappresenta uno score composito ufficiale rubric-based.",
+    "legacy_support_metric_alias_note": "mean_j1_to_j6_support e mantenuto come alias legacy per compatibilita."
+  },
+  {
+    "group": "07_sdxl_ui_loop_CN",
+    "valid_on_selected": "36/36",
+    "valid_items_count": 36,
+    "selected_items_count": 36,
+    "support_sorting_metric_experimental": 3.5740740740740744,
+    "mean_j1_to_j6_support": 3.5740740740740744,
+    "mean_J6": 3.0,
+    "overall_band_dominant": "acceptable_with_issues",
+    "recommended_use_dominant": "needs_manual_review",
+    "support_metric_note": "support_sorting_metric_experimental e una metrica secondaria ordinabile. Non rappresenta uno score composito ufficiale rubric-based.",
+    "legacy_support_metric_alias_note": "mean_j1_to_j6_support e mantenuto come alias legacy per compatibilita."
+  },
+  {
+    "group": "07b_sdxl_CN_lora",
+    "valid_on_selected": "36/36",
+    "valid_items_count": 36,
+    "selected_items_count": 36,
+    "support_sorting_metric_experimental": 3.736111111111111,
+    "mean_j1_to_j6_support": 3.736111111111111,
+    "mean_J6": 3.1666666666666665,
+    "overall_band_dominant": "acceptable_with_issues",
+    "recommended_use_dominant": "needs_manual_review",
+    "support_metric_note": "support_sorting_metric_experimental e una metrica secondaria ordinabile. Non rappresenta uno score composito ufficiale rubric-based.",
+    "legacy_support_metric_alias_note": "mean_j1_to_j6_support e mantenuto come alias legacy per compatibilita."
+  },
+  {
+    "group": "runs_openai",
+    "valid_on_selected": "24/24",
+    "valid_items_count": 24,
+    "selected_items_count": 24,
+    "support_sorting_metric_experimental": 3.875,
+    "mean_j1_to_j6_support": 3.875,
+    "mean_J6": 3.25,
+    "overall_band_dominant": "acceptable_with_issues",
+    "recommended_use_dominant": "needs_manual_review",
+    "support_metric_note": "support_sorting_metric_experimental e una metrica secondaria ordinabile. Non rappresenta uno score composito ufficiale rubric-based.",
+    "legacy_support_metric_alias_note": "mean_j1_to_j6_support e mantenuto come alias legacy per compatibilita."
+  }
+]

@@ -1,0 +1,185 @@
+{
+  "dataset_unit_name": "render_01__cam_01__material_walls_v1__layer",
+  "generated_image_name": "mi_004_condc02_croma_seed42_s0.90_g9.50_n45.png",
+  "metric_regions_dir_name": "render_01_v1",
+  "scene_id": "render_01",
+  "camera_id": "cam_01",
+  "task_id": "material_walls_v1",
+  "mode": "layer",
+  "width": 512,
+  "height": 341,
+  "inputs": {
+    "INPUT_DATASET_UNIT_DIR": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/dataset_v1",
+    "INPUT_METRIC_REGIONS_DIR": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_regions_v1/render_01_v1",
+    "INPUT_RGB_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/dataset_v1/rgb.png",
+    "INPUT_MASK_EDIT_METRIC_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_regions_v1/render_01_v1/mask_edit_metric.png",
+    "INPUT_METRIC_VALIDATION_JSON_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_regions_v1/render_01_v1/metric_regions_validation.json",
+    "INPUT_GENERATED_IMAGE_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/06_sd15_CN/run_0001/masked_inpaint/mi_004_condc02_croma_seed42_s0.90_g9.50_n45.png",
+    "RUN_MANIFEST_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/06_sd15_CN/run_0001/run_manifest.json"
+  },
+  "outputs": {
+    "OUTPUT_DIR": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_surface_texture_v1/runs/06_sd15_CN/run_0001/masked_inpaint/render_01_v1/mi_004_condc02_croma_seed42_s0.90_g9.50_n45",
+    "OUTPUT_TEXTURE_METRICS_JSON_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_surface_texture_v1/runs/06_sd15_CN/run_0001/masked_inpaint/render_01_v1/mi_004_condc02_croma_seed42_s0.90_g9.50_n45/surface_texture_metrics.json",
+    "OUTPUT_TEXTURE_PREVIEW_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_surface_texture_v1/runs/06_sd15_CN/run_0001/masked_inpaint/render_01_v1/mi_004_condc02_croma_seed42_s0.90_g9.50_n45/texture_preview.png",
+    "OUTPUT_TEXTURE_HIGHPASS_ORIGINAL_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_surface_texture_v1/runs/06_sd15_CN/run_0001/masked_inpaint/render_01_v1/mi_004_condc02_croma_seed42_s0.90_g9.50_n45/texture_highpass_original.png",
+    "OUTPUT_TEXTURE_HIGHPASS_GENERATED_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_surface_texture_v1/runs/06_sd15_CN/run_0001/masked_inpaint/render_01_v1/mi_004_condc02_croma_seed42_s0.90_g9.50_n45/texture_highpass_generated.png",
+    "OUTPUT_TEXTURE_DIFFERENCE_MAP_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_surface_texture_v1/runs/06_sd15_CN/run_0001/masked_inpaint/render_01_v1/mi_004_condc02_croma_seed42_s0.90_g9.50_n45/texture_difference_map.png"
+  },
+  "parameters": {
+    "MASK_BIN_THRESHOLD": 56,
+    "ALLOW_RESIZE_IF_NEEDED": false,
+    "AUTO_RESIZE_API_SOURCES_ON_DIMENSION_MISMATCH": true,
+    "RESIZE_MODE": "area",
+    "TEXTURE_GRAY_MODE": "luminance_bt709",
+    "ENABLE_LOCAL_NORMALIZATION": false,
+    "LOCAL_NORMALIZATION_BLUR_KERNEL": 15,
+    "LOCAL_NORMALIZATION_EPSILON": 1e-06,
+    "HIGHPASS_METHOD": "blur_subtract",
+    "HIGHPASS_BLUR_KERNEL": 9,
+    "HIGHPASS_LAPLACIAN_KSIZE": 3,
+    "GRADIENT_OPERATOR": "sobel",
+    "GRADIENT_SOBEL_KSIZE": 3,
+    "STATUS_THRESHOLDS": {
+      "preserved_ratio_min": 0.85,
+      "preserved_ratio_max": 1.15,
+      "amplified_ratio_min": 1.25,
+      "attenuated_ratio_max": 0.75,
+      "preserved_highpass_rmse_max": 18.0,
+      "preserved_highpass_correlation_min": 0.65,
+      "unstable_highpass_correlation_max": 0.35
+    },
+    "SAVE_TEXTURE_PREVIEW": true,
+    "SAVE_TEXTURE_HIGHPASS_ORIGINAL": true,
+    "SAVE_TEXTURE_HIGHPASS_GENERATED": true,
+    "SAVE_TEXTURE_DIFFERENCE_MAP": true,
+    "resize_applied": false
+  },
+  "region_contract_from_13a": {
+    "validation_passed": true,
+    "final_stats": {
+      "width": 512,
+      "height": 341,
+      "total_pixels": 174592,
+      "edit_pixels": 41246,
+      "border_pixels": 3366,
+      "protect_pixels": 129980,
+      "edit_ratio": 0.23624221041055718,
+      "border_ratio": 0.019279233870967742,
+      "protect_ratio": 0.7444785557184751,
+      "overlap_edit_border_pixels": 0,
+      "overlap_edit_protect_pixels": 0,
+      "overlap_border_protect_pixels": 0,
+      "uncovered_pixels": 0
+    },
+    "png_export_consistency": true
+  },
+  "roi_info": {
+    "roi_name": "mask_edit_metric",
+    "roi_pixels_from_mask": 41246,
+    "roi_pixels_from_13a_final_stats_edit_pixels": 41246,
+    "edit_pixel_count_match": true,
+    "texture_reference": "original_relative",
+    "texture_gray_mode": "luminance_bt709",
+    "local_normalization_enabled": false
+  },
+  "texture_energy_metrics": {
+    "laplacian_variance_original": 707.6683959960938,
+    "laplacian_variance_generated": 3200.924072265625,
+    "laplacian_variance_ratio": 4.5231977157325165,
+    "laplacian_variance_ratio_status": "defined",
+    "laplacian_variance_delta": 2493.2556762695312
+  },
+  "gradient_metrics": {
+    "gradient_mean_original": 13.562759399414062,
+    "gradient_mean_generated": 22.12026596069336,
+    "gradient_mean_ratio": 1.6309561579075862,
+    "gradient_mean_ratio_status": "defined",
+    "gradient_std_original": 25.140636444091797,
+    "gradient_std_generated": 41.558406829833984,
+    "gradient_std_ratio": 1.6530371823423136,
+    "gradient_std_ratio_status": "defined"
+  },
+  "highpass_similarity_metrics": {
+    "highpass_mae": 2.9423758451236774,
+    "highpass_rmse": 5.984773157199068,
+    "highpass_correlation": 0.3453587034532807,
+    "highpass_correlation_status": "defined",
+    "highpass_correlation_samples": 41246
+  },
+  "diagnostic_texture_interpretation": {
+    "texture_preservation_status": "unstable_or_low_similarity",
+    "status_reason": "High-pass correlation is below unstable threshold.",
+    "thresholds_used": {
+      "preserved_ratio_min": 0.85,
+      "preserved_ratio_max": 1.15,
+      "amplified_ratio_min": 1.25,
+      "attenuated_ratio_max": 0.75,
+      "preserved_highpass_rmse_max": 18.0,
+      "preserved_highpass_correlation_min": 0.65,
+      "unstable_highpass_correlation_max": 0.35
+    }
+  },
+  "method_notes": {
+    "m6_definition": "M6 evaluates microstructural surface consistency in edit ROI relative to the original ROI.",
+    "roi_source_note": "ROI is mask_edit_metric exported by 13a.",
+    "target_reference_note": "M6 is original-relative and not target-relative.",
+    "texture_preprocessing_note": "Texture metrics are computed on grayscale/luminance representation with optional local normalization.",
+    "highpass_note": "High-pass representation is computed by configured method and compared in ROI."
+  },
+  "run_context": {
+    "generated_image_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/06_sd15_CN/run_0001/masked_inpaint/mi_004_condc02_croma_seed42_s0.90_g9.50_n45.png",
+    "source_kind": "runs",
+    "is_local_runs_source": true,
+    "run_root_dir": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/06_sd15_CN/run_0001",
+    "run_manifest_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/06_sd15_CN/run_0001/run_manifest.json",
+    "run_manifest_found": true,
+    "run_manifest_filename": "run_manifest.json",
+    "use_run_manifest_for_metadata": true,
+    "run_manifest_loaded": true,
+    "run_manifest_read_error": "",
+    "manifest_created_at": "2026-03-23T11:35:21",
+    "manifest_runtime_mode": "colab",
+    "manifest_conditions_count": 6
+  },
+  "canonical_metadata": {
+    "dataset_unit_name": "render_01__cam_01__material_walls_v1__layer",
+    "generated_image_name": "mi_004_condc02_croma_seed42_s0.90_g9.50_n45.png",
+    "scene_id": "render_01",
+    "camera_id": "cam_01",
+    "task_id": "material_walls_v1",
+    "mode": "layer",
+    "source_group": "runs",
+    "source_group_raw": "runs",
+    "source_family": "06_sd15_CN",
+    "source_run_id": "run_0001",
+    "source_run_mode": "masked_inpaint",
+    "source_turn_mode": "",
+    "source_identity_path": "runs/06_sd15_CN/run_0001/masked_inpaint",
+    "source_relative_generated_path": "runs/06_sd15_CN/run_0001/masked_inpaint/mi_004_condc02_croma_seed42_s0.90_g9.50_n45.png",
+    "model_name": "06_sd15_CN",
+    "variant_name": "run_0001",
+    "condition_name": "condc02",
+    "prompt_type": "masked_inpaint",
+    "seed": "42",
+    "run_manifest_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/06_sd15_CN/run_0001/run_manifest.json",
+    "source_metadata_path": "",
+    "target_condition_id": "",
+    "target_condition_match_mode": "unique_protocol_target",
+    "target_resolution_source_kind": "runs",
+    "source_generated_image_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/06_sd15_CN/run_0001/masked_inpaint/mi_004_condc02_croma_seed42_s0.90_g9.50_n45.png"
+  },
+  "validation_passed": true,
+  "validation_messages": [
+    "13a contract validation: OK.",
+    "Dimension check original/generated/edit mask: OK."
+  ],
+  "warnings": [],
+  "saved_files": [
+    "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_surface_texture_v1/runs/06_sd15_CN/run_0001/masked_inpaint/render_01_v1/mi_004_condc02_croma_seed42_s0.90_g9.50_n45/texture_preview.png",
+    "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_surface_texture_v1/runs/06_sd15_CN/run_0001/masked_inpaint/render_01_v1/mi_004_condc02_croma_seed42_s0.90_g9.50_n45/texture_highpass_original.png",
+    "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_surface_texture_v1/runs/06_sd15_CN/run_0001/masked_inpaint/render_01_v1/mi_004_condc02_croma_seed42_s0.90_g9.50_n45/texture_highpass_generated.png",
+    "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_surface_texture_v1/runs/06_sd15_CN/run_0001/masked_inpaint/render_01_v1/mi_004_condc02_croma_seed42_s0.90_g9.50_n45/texture_difference_map.png",
+    "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_surface_texture_v1/runs/06_sd15_CN/run_0001/masked_inpaint/render_01_v1/mi_004_condc02_croma_seed42_s0.90_g9.50_n45/surface_texture_metrics.json"
+  ],
+  "generated_at": "2026-04-02T12:51:44"
+}

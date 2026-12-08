@@ -1,0 +1,40 @@
+{
+  "sample_id": "render_01__cam_01__material_walls_v1__layer",
+  "scene_id": "render_01",
+  "camera_id": "cam_01",
+  "task_id": "material_walls_v1",
+  "mode": "layer",
+  "paths": {
+    "rgb_input_path": "input/render_01_in/render_01_png/render_01.RGB_color.0000.png",
+    "cryptomatte_source_dir": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_layer_name",
+    "dataset_out_dir": "output/render_01_out/dataset_v1"
+  },
+  "params": {
+    "mask_bin_thresh": 56,
+    "border_soft_low_thresh": 48,
+    "border_soft_high_thresh": 56,
+    "border_soft_blur_kernel": 1,
+    "border_min_contour_length": 0.0,
+    "border_approx_epsilon": 0.0,
+    "border_min_component_pixels": 3,
+    "border_inner_px": 0,
+    "border_outer_px": 0,
+    "use_explicit_protect_list": false,
+    "overlay_edit_alpha": 0.35,
+    "overlay_border_alpha": 0.55
+  },
+  "inputs": {
+    "edit_mask_files": [
+      "wall.png"
+    ],
+    "protect_mask_files": []
+  },
+  "outputs": {
+    "rgb": "rgb.png",
+    "mask_edit": "mask_edit.png",
+    "mask_protect": "mask_protect.png",
+    "mask_border": "mask_border.png",
+    "overlay_edit": "overlay_edit.png",
+    "overlay_border": "overlay_border.png"
+  }
+}

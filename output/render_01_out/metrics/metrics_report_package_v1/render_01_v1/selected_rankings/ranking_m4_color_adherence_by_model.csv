@@ -1,0 +1,11 @@
+family_id,family_name,group_kind,primary_metric,direction,count_cases,count_valid,count_null,valid_ratio,metric_mean,metric_median,metric_std,metric_min,metric_max,display_model_label,rank,model_name
+M4,Color adherence,display_model_label,distance_lab_generated_to_target,asc,1,1,0,1.0,24.127370834350582,24.127370834350582,,24.127370834350582,24.127370834350582,gpt-image-1-mini,1,gpt-image-1-mini
+M4,Color adherence,display_model_label,distance_lab_generated_to_target,asc,6,6,0,1.0,32.75119717915853,31.503990173339844,3.0466648508831207,30.188770294189453,37.92374038696289,07b_sdxl_CN_lora,2,07b_sdxl_CN_lora
+M4,Color adherence,display_model_label,distance_lab_generated_to_target,asc,1,1,0,1.0,35.03438949584961,35.03438949584961,,35.03438949584961,35.03438949584961,gpt-image-1.5,3,gpt-image-1.5
+M4,Color adherence,display_model_label,distance_lab_generated_to_target,asc,6,6,0,1.0,37.61296081542969,37.69621467590332,1.2652912065076736,35.715694427490234,38.9697494506836,06b_sd15_CN_lora,4,06b_sd15_CN_lora
+M4,Color adherence,display_model_label,distance_lab_generated_to_target,asc,2,2,0,1.0,39.261722564697266,39.261722564697266,1.5650790495548104,38.15504455566406,40.36840057373047,gpt-image-1,5,gpt-image-1
+M4,Color adherence,display_model_label,distance_lab_generated_to_target,asc,6,6,0,1.0,41.0291223526001,41.475425720214844,8.956860048854816,31.23761940002441,49.89847183227539,06_sd15_ui_loop_CN,6,06_sd15_ui_loop_CN
+M4,Color adherence,display_model_label,distance_lab_generated_to_target,asc,2,2,0,1.0,42.38136100769043,42.38136100769043,2.0631941074917224,40.922462463378906,43.84025955200195,single_turn_001,7,single_turn_001
+M4,Color adherence,display_model_label,distance_lab_generated_to_target,asc,6,6,0,1.0,44.06680425008138,44.100589752197266,5.763843793178349,38.09170150756836,50.01268005371094,06_sd15_CN,8,06_sd15_CN
+M4,Color adherence,display_model_label,distance_lab_generated_to_target,asc,6,6,0,1.0,44.35907491048177,44.44279479980469,8.854470773491352,35.97596740722656,52.57530975341797,07_sdxl_ui_loop_CN,9,07_sdxl_ui_loop_CN
+M4,Color adherence,display_model_label,distance_lab_generated_to_target,asc,6,6,0,1.0,46.996445973714195,47.18983840942383,11.1291809856414,36.35979461669922,57.22039794921875,07_sdxl_CN,10,07_sdxl_CN

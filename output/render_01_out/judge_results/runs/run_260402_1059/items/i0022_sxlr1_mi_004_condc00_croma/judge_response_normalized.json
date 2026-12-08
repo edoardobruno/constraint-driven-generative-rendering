@@ -1,0 +1,61 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'editing è confinato esclusivamente alla parete sinistra, come indicato dalla maschera, senza alcuna estensione verso elementi estranei o sfondo.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 5,
+      "rationale": "Tutti gli elementi strutturali, incluse travi, pavimento e mobili, mantengono proporzioni e posizione originali senza deformazioni globali.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 2,
+      "rationale": "Sono presenti sbordamenti cromatici netti sui bordi architettonici, con blending errato che compromette l'integrazione del colore con il soffitto e la cornice della porta.",
+      "failure_flag": true
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 3,
+      "rationale": "Il colore rosso crudo è applicato correttamente sul muro target, ma presenta sfumature irregolari rispetto alla tonalità target [180,30,30], con variazioni dovute a riflessi non plausibili.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 3,
+      "rationale": "La superficie parete mostra una texture uniforme senza ingrandimento o distorsione, ma il gradiente di luce non è coerente con l'illuminazione ambientale, suggerendo post-processing non ottimizzato.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 3,
+      "rationale": "L'immagine rimane plausibilmente fotorealistica nella maggior parte della scena, ma la mancanza di integrazione cromatica ai bordi e l'illuminazione inconsistente riducono la credibilità complessiva.",
+      "failure_flag": false
+    }
+  ],
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita.",
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "L'editing è accuratamente localizzato e strutturalmente stabile, ma la coerenza cromatica ai bordi è compromessa da bleeding visibile e riflessi non plausibili. La credibilità archviz è soddisfacente ma limitata da questi difetti superficiali.",
+  "main_strengths": [
+    "Localizzazione precisa e preservazione della struttura globale"
+  ],
+  "main_weaknesses": [
+    "Bleeding cromatico ai bordi e riflessi non plausibili"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Editing localizzato con artefatti di compositing ai bordi.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "partially_shifted",
+  "attribute_fidelity_status": "near_target"
+}

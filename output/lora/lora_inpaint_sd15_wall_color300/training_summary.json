@@ -1,0 +1,27 @@
+{
+  "final_step": 2500,
+  "final_checkpoint": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen_update/output/lora/lora_inpaint_sd15_wall_color300/lora_step002500.safetensors",
+  "dataset_dir": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen_update/input/dataset_lora_vray_wall_color300",
+  "output_dir": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen_update/output/lora/lora_inpaint_sd15_wall_color300",
+  "base_model_id": "runwayml/stable-diffusion-inpainting",
+  "train_width": 512,
+  "train_height": 344,
+  "device": "cuda",
+  "mixed_precision": "no",
+  "prediction_type": "epsilon",
+  "prediction_type_override": "",
+  "dataset_report": {
+    "num_samples": 1595
+  },
+  "min_logged_loss": 0.0031273906673595776,
+  "max_logged_loss": 0.01725431705941446,
+  "last_logged_loss": 0.00738443824564456,
+  "mean_logged_loss": 0.008304693161290198,
+  "num_loss_points": 50,
+  "num_grad_norm_points": 50,
+  "num_checkpoints_saved": 12,
+  "training_log_csv_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen_update/output/lora/lora_inpaint_sd15_wall_color300/training_log.csv",
+  "training_log_jsonl_path": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen_update/output/lora/lora_inpaint_sd15_wall_color300/training_log.jsonl",
+  "run_tag": "sd15_lora_train",
+  "model_family": "sd15"
+}

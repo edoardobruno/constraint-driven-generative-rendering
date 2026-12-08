@@ -1,0 +1,79 @@
+{
+  "generated_at": "2026-04-02T19:14:31",
+  "project_root": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen",
+  "source_context": {
+    "source_mode": "global_15e",
+    "global_aggregation_root": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\judge_global\\aggregations\\current",
+    "per_scene_roots": [],
+    "global_items_csv": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\judge_global\\aggregations\\current\\judge_items_aggregated.csv",
+    "global_best_model_csv": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\judge_global\\aggregations\\current\\judge_best_model_ranking.csv"
+  },
+  "criteria": [
+    "J1",
+    "J2",
+    "J3",
+    "J4",
+    "J5",
+    "J6"
+  ],
+  "scene_coverage": {
+    "expected_scenes": [
+      "render_01",
+      "render_02",
+      "render_03",
+      "render_04",
+      "render_05",
+      "render_06"
+    ],
+    "present_scenes": [
+      "render_01",
+      "render_02",
+      "render_03",
+      "render_04",
+      "render_05",
+      "render_06"
+    ],
+    "missing_scenes": [],
+    "extra_scenes": [],
+    "expected_count": 6,
+    "present_count": 6
+  },
+  "scene_item_counts": {
+    "all_items": {
+      "render_01": 40,
+      "render_02": 40,
+      "render_03": 40,
+      "render_04": 40,
+      "render_05": 40,
+      "render_06": 40
+    },
+    "valid_items": {
+      "render_01": 40,
+      "render_02": 40,
+      "render_03": 40,
+      "render_04": 40,
+      "render_05": 40,
+      "render_06": 40
+    }
+  },
+  "counts": {
+    "items_loaded": 240,
+    "items_valid": 240,
+    "variants_total": 8,
+    "variants_top": 8,
+    "overall_items_exported": 16,
+    "criterion_items_exported": 30,
+    "warnings": 0
+  },
+  "best_variant": {
+    "variant_key": "runs_openai|run_openai_002|openai_run|exact_prefix",
+    "variant_label": "runs_openai | run_openai_002 | openai_run",
+    "quality_index_mean": 3.6712962962962963,
+    "support_mean": 3.972222222222222,
+    "failure_rate_mean": 0.08333333333333333,
+    "valid_items_count": 6,
+    "scenes_covered_count": 6,
+    "rank_global_quality_15e": 1,
+    "quality_index_experimental_15e": 3.641203703703704
+  }
+}

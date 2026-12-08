@@ -1,0 +1,31 @@
+{
+  "script_name": "12a_gemini_image_edit_compare.py",
+  "experiment_name": "wall_repaint_semantic_edit",
+  "model_name": "gemini-3-pro-image-preview",
+  "success": true,
+  "timestamp_unix": 1775126278.530001,
+  "elapsed_seconds": 21.346466779708862,
+  "api_key_file_path": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\src\\tokens\\api_gemini.txt",
+  "input_rgb_path": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_01_out\\dataset_v1\\rgb.png",
+  "input_mask_path": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_01_out\\dataset_v1\\mask_edit.png",
+  "input_rgb_exists": true,
+  "input_mask_exists": true,
+  "input_rgb_mime_type": "image/png",
+  "edit_prompt": "Edit only the wall surfaces.\nRepaint the walls in solid matte crimson red.\nDo not modify furniture, floor, ceiling, windows, lighting, shadows,\nreflections, camera framing, or geometry.\nPreserve the exact composition of the original interior render.\nPhotorealistic architectural visualization.",
+  "response_modalities": [
+    "TEXT",
+    "IMAGE"
+  ],
+  "use_image_config": false,
+  "aspect_ratio": null,
+  "image_size": null,
+  "output_image_paths": [
+    "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_01_out\\runs_gemini\\single_turn_002\\gemini-3-pro-image-preview\\edited_image_01.png"
+  ],
+  "output_text_path": null,
+  "notes": [
+    "The local project mask is recorded only as metadata.",
+    "No binary mask is sent to Gemini in this official workflow.",
+    "The request uses semantic image editing with one input image and one instruction prompt."
+  ]
+}

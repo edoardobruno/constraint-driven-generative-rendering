@@ -1,0 +1,62 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'editing è confinato esattamente alle pareti indicate nella maschera binaria, senza estensione verso zone non target. Le strutture architettoniche circostanti rimangono intatte.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 5,
+      "rationale": "Tutte le strutture architettoniche, colonne, soffitti e elementi di arredo mantengono le loro proporzioni e posizione relativa rispetto alla scena originale.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 3,
+      "rationale": "Sul bordo inferiore della parete editata si osserva un lieve sbordamento cromatico verso il pavimento, indicativo di blending non perfetto. Nessun bleeding visibile su travi o soffitto.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 4,
+      "rationale": "Il colore sand è stato applicato con saturazione adeguata, mantenendo una tonalità calda coerente con l'illuminazione ambientale. Le variazioni tonali locali sono plausibili e non suggeriscono flat tint.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 5,
+      "rationale": "La superficie murale mostra un gradiente di luce coerente con l'illuminazione scenica e una microstruttura uniforme che mantiene la percezione di materiale solido e non ingrandito o compresso.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 4,
+      "rationale": "L'illuminazione, le ombre e i riflessi sulle superfici metalliche sono coerenti e realistici. La composizione generale appare credibile, sebbene un leggero artefatto cromatico ai bordi riduca la perfezione.",
+      "failure_flag": false
+    }
+  ],
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "La resa complessiva è coerente con il compito ma presenta un leggero sbordamento cromatico ai bordi, che compromette l'integrazione locale. La struttura architettonica è perfettamente preservata. Il colore sand è correttamente applicato con tonalità plausibili. L'illuminazione e le ombre sono coerenti e professionali.",
+  "main_strengths": [
+    "Preservazione strutturale impeccabile",
+    "Cromatica e microstruttura realistica"
+  ],
+  "main_weaknesses": [
+    "Leggero bleeding cromatico ai bordi"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Output stabile ma con artefatti minimi di compositing ai bordi.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "on_target",
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita."
+}

@@ -1,0 +1,242 @@
+{
+  "dataset_unit_name": "render_01__cam_01__material_walls_v1__layer",
+  "generated_image_name": "gpt-image-1.5_output.png",
+  "metric_regions_dir_name": "render_01_v1",
+  "scene_id": "render_01",
+  "camera_id": "cam_01",
+  "task_id": "material_walls_v1",
+  "mode": "layer",
+  "width": 512,
+  "height": 341,
+  "roi_pixels": 41246,
+  "inputs": {
+    "INPUT_DATASET_UNIT_DIR": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/dataset_v1",
+    "INPUT_METRIC_REGIONS_DIR": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_regions_v1/render_01_v1",
+    "INPUT_RGB_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/dataset_v1/rgb.png",
+    "INPUT_MASK_EDIT_METRIC_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_regions_v1/render_01_v1/mask_edit_metric.png",
+    "INPUT_METRIC_VALIDATION_JSON_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_regions_v1/render_01_v1/metric_regions_validation.json",
+    "INPUT_GENERATED_IMAGE_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs_openai/run_openai_001/gpt-image-1.5_output.png",
+    "INPUT_COLOR_DICTIONARY_JSON_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/src/colors_dictionary/colors_dictionary_300.json",
+    "RUN_MANIFEST_PATH": ""
+  },
+  "outputs": {
+    "OUTPUT_DIR": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_color_adherence_v1/runs_openai/run_openai_001/render_01_v1/gpt-image-1.5_output",
+    "OUTPUT_COLOR_METRICS_JSON_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_color_adherence_v1/runs_openai/run_openai_001/render_01_v1/gpt-image-1.5_output/color_adherence_metrics.json",
+    "OUTPUT_COLOR_SWATCH_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_color_adherence_v1/runs_openai/run_openai_001/render_01_v1/gpt-image-1.5_output/color_swatch.png",
+    "OUTPUT_COLOR_PREVIEW_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_color_adherence_v1/runs_openai/run_openai_001/render_01_v1/gpt-image-1.5_output/color_adherence_preview.png"
+  },
+  "parameters": {
+    "MASK_BIN_THRESHOLD": 56,
+    "ALLOW_RESIZE_IF_NEEDED": false,
+    "AUTO_RESIZE_API_SOURCES_ON_DIMENSION_MISMATCH": true,
+    "RESIZE_MODE": "area",
+    "USE_COLOR_DICTIONARY": true,
+    "FAIL_IF_TARGET_NOT_RESOLVED_AUTOMATICALLY": true,
+    "USE_RUN_MANIFEST_FOR_TARGET": true,
+    "USE_RUN_MANIFEST_FOR_METADATA": true,
+    "COLOR_DISTANCE_TOLERANCE_RGB": 25.0,
+    "COLOR_DISTANCE_TOLERANCE_LAB": 12.0,
+    "SAVE_COLOR_SWATCH": true,
+    "SAVE_COLOR_PREVIEW": true,
+    "resize_applied": false
+  },
+  "region_contract_from_13a": {
+    "validation_passed": true,
+    "final_stats": {
+      "width": 512,
+      "height": 341,
+      "total_pixels": 174592,
+      "edit_pixels": 41246,
+      "border_pixels": 3366,
+      "protect_pixels": 129980,
+      "edit_ratio": 0.23624221041055718,
+      "border_ratio": 0.019279233870967742,
+      "protect_ratio": 0.7444785557184751,
+      "overlap_edit_border_pixels": 0,
+      "overlap_edit_protect_pixels": 0,
+      "overlap_border_protect_pixels": 0,
+      "uncovered_pixels": 0
+    },
+    "png_export_consistency": true
+  },
+  "roi_validation": {
+    "edit_pixels_from_mask": 41246,
+    "edit_pixels_from_13a_final_stats": 41246,
+    "edit_pixel_count_match": true
+  },
+  "target_color": {
+    "name": "crimson red",
+    "source": "metadata_prompt_dictionary",
+    "target_source": "metadata_prompt_dictionary",
+    "rgb": [
+      180,
+      30,
+      30
+    ],
+    "lab": [
+      39.080810546875,
+      57.359375,
+      39.953125
+    ],
+    "run_manifest_path": "",
+    "source_metadata_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs_openai/run_openai_001/gpt-image-1.5_metadata.json",
+    "condition_id": "",
+    "condition_match_mode": "metadata_prompt_match"
+  },
+  "target_resolution_context": {
+    "source_kind": "runs_openai",
+    "run_manifest_path": "",
+    "run_manifest_found": false,
+    "run_manifest_loaded": false,
+    "resolved_condition_id": "",
+    "resolved_condition_match_mode": "",
+    "use_run_manifest_for_target": true,
+    "generated_image_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs_openai/run_openai_001/gpt-image-1.5_output.png",
+    "is_local_runs_source": false,
+    "run_root_dir": "",
+    "run_manifest_read_error": ""
+  },
+  "roi_original": {
+    "mean_rgb": [
+      134.7796173095703,
+      113.90071868896484,
+      94.07646942138672
+    ],
+    "median_rgb": [
+      138.0,
+      118.0,
+      98.0
+    ],
+    "mean_lab": [
+      49.262996673583984,
+      5.110195636749268,
+      14.156545639038086
+    ],
+    "median_lab": [
+      50.836181640625,
+      4.984375,
+      14.15625
+    ]
+  },
+  "roi_generated": {
+    "mean_rgb": [
+      109.56352233886719,
+      42.49888610839844,
+      27.533166885375977
+    ],
+    "median_rgb": [
+      104.0,
+      20.0,
+      12.0
+    ],
+    "std_rgb": [
+      29.423742294311523,
+      43.044708251953125,
+      38.2095832824707
+    ],
+    "mean_lab": [
+      27.537675857543945,
+      27.69329833984375,
+      25.321361541748047
+    ],
+    "median_lab": [
+      22.845458984375,
+      32.5,
+      26.25
+    ],
+    "std_lab": [
+      14.231029510498047,
+      10.547375679016113,
+      5.4974212646484375
+    ]
+  },
+  "distance_metrics": {
+    "distance_rgb_original_target": 114.84776306152344,
+    "distance_rgb_generated_target": 71.57936096191406,
+    "improvement_rgb_absolute": 43.268402099609375,
+    "improvement_rgb_percent": 37.67457105492832,
+    "improvement_rgb_percent_detail": {
+      "value": 37.67457105492832,
+      "status": "defined",
+      "numerator": 43.268402099609375,
+      "denominator": 114.84776306152344
+    },
+    "distance_lab_original_target": 59.15333557128906,
+    "distance_lab_generated_target": 35.03438949584961,
+    "improvement_lab_absolute": 24.118946075439453,
+    "improvement_lab_percent": 40.77360277743312,
+    "improvement_lab_percent_detail": {
+      "value": 40.77360277743312,
+      "status": "defined",
+      "numerator": 24.118946075439453,
+      "denominator": 59.15333557128906
+    }
+  },
+  "uniformity_metrics": {
+    "uniformity_rgb_norm": 64.64190673828125,
+    "uniformity_lab_norm": 18.546993255615234,
+    "uniformity_rgb_index": 0.015234170512247123,
+    "uniformity_lab_index": 0.051158763239084436
+  },
+  "target_closeness": {
+    "rgb": {
+      "threshold": 25.0,
+      "within_pixels": 0,
+      "total_pixels": 41246,
+      "percent": 0.0
+    },
+    "lab": {
+      "threshold": 12.0,
+      "within_pixels": 0,
+      "total_pixels": 41246,
+      "percent": 0.0
+    }
+  },
+  "method_notes": {
+    "lab_distance_method": "euclidean_distance_on_opencv_lab_float",
+    "lab_distance_note": "Lab distance is a simplified perceptual approximation. Advanced DeltaE variants are not used in this script.",
+    "roi_source_note": "ROI is mask_edit_metric exported by 13a.",
+    "target_definition_note": "Target color uses ordered robust sources: run_manifest for local runs, then source metadata prompt plus color dictionary for API-oriented outputs. Manual target overrides are disabled."
+  },
+  "canonical_metadata": {
+    "dataset_unit_name": "render_01__cam_01__material_walls_v1__layer",
+    "generated_image_name": "gpt-image-1.5_output.png",
+    "scene_id": "render_01",
+    "camera_id": "cam_01",
+    "task_id": "material_walls_v1",
+    "mode": "layer",
+    "source_group": "runs_openai",
+    "source_group_raw": "runs_openai",
+    "source_family": "",
+    "source_run_id": "run_openai_001",
+    "source_run_mode": "",
+    "source_turn_mode": "",
+    "source_identity_path": "runs_openai/run_openai_001",
+    "source_relative_generated_path": "runs_openai/run_openai_001/gpt-image-1.5_output.png",
+    "model_name": "",
+    "variant_name": "run_openai_001",
+    "condition_name": "",
+    "prompt_type": "",
+    "seed": "",
+    "run_manifest_path": "",
+    "source_metadata_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs_openai/run_openai_001/gpt-image-1.5_metadata.json",
+    "target_condition_id": "",
+    "target_condition_match_mode": "metadata_prompt_match",
+    "target_resolution_source_kind": "runs_openai",
+    "source_generated_image_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs_openai/run_openai_001/gpt-image-1.5_output.png"
+  },
+  "warnings": [
+    "Generated image is not under local runs hierarchy; run manifest target lookup skipped."
+  ],
+  "validation_passed": true,
+  "validation_messages": [
+    "13a contract validation: OK.",
+    "Dimension check original/generated/edit mask: OK."
+  ],
+  "saved_files": [
+    "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_color_adherence_v1/runs_openai/run_openai_001/render_01_v1/gpt-image-1.5_output/color_swatch.png",
+    "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_color_adherence_v1/runs_openai/run_openai_001/render_01_v1/gpt-image-1.5_output/color_adherence_preview.png",
+    "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_color_adherence_v1/runs_openai/run_openai_001/render_01_v1/gpt-image-1.5_output/color_adherence_metrics.json"
+  ],
+  "generated_at": "2026-04-02T12:51:39"
+}

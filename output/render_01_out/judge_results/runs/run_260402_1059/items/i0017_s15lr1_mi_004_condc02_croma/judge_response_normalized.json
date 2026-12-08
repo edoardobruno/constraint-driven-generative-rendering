@@ -1,0 +1,63 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'editing è confinato alla parete sinistra del soggiorno, identificata correttamente dalla maschera binaria; nessuna estensione verso elementi strutturali o ambientali fuori zona.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 5,
+      "rationale": "Tutti gli elementi strutturali, mobili e architettonici fuori dall'area editata mantengono integrità geometrica e posizionamento relativo senza deformazioni o displacements.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 2,
+      "rationale": "Sono evidenti sbordamenti cromatici (bleeding) verso il soffitto e il pavimento in prossimità dei bordi della parete editata, violando la continuità locale richiesta per un'edit fotografico realistico.",
+      "failure_flag": true
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 3,
+      "rationale": "Il colore rosso scarlatto è stato applicato correttamente sulla parete target, ma presenta una leggera saturazione uniforme che non rispecchia la variazione tonale naturale della superficie muraria originale.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 3,
+      "rationale": "La texture muraria non è stata distorta, ma il gradiente di luce sul muro non è coerente con la fonte luminosa ambientale, suggerendo una modifica superficiale non integrata nel rendering fisico.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 3,
+      "rationale": "L'immagine mantiene credibilità complessiva grazie alla preservazione della composizione e della profondità, ma l'editing manca di integrazione ottica e di coerenza luminica, compromettendo la qualità professionale.",
+      "failure_flag": false
+    }
+  ],
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita.",
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "L'editing è correttamente localizzato e strutturalmente integro, ma presenta evidenti sbordamenti cromatici ai bordi e una mancanza di coerenza luminica sulla superficie editata. La fedeltà cromatica è parziale, mentre la credibilità archviz complessiva rimane accettabile ma non eccellente.",
+  "main_strengths": [
+    "Localizzazione dell'edit perfettamente rispettata",
+    "Preservazione strutturale completa dell'ambiente"
+  ],
+  "main_weaknesses": [
+    "Bleeding significativo ai bordi architettonici",
+    "Gradiente di luce non coerente con illuminazione ambientale"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Editing accurato ma con artefatti di compositing visibili ai bordi.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "partially_shifted",
+  "attribute_fidelity_status": "near_target"
+}

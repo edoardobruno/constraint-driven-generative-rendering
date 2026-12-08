@@ -1,0 +1,51 @@
+scene_id,family_id,family_name,primary_metric,direction,model_name,display_model_label,count_cases,count_valid,count_null,valid_ratio,mean,median,std,min,max
+render_01,M1,ROI edit magnitude,edit_changed_ratio,desc,06_sd15_CN,06_sd15_CN,6,6,0,1.0,0.9826569041035942,0.9882049168401814,0.016223944690868186,0.957377685108627,0.9961450807348602
+render_01,M1,ROI edit magnitude,edit_changed_ratio,desc,06_sd15_ui_loop_CN,06_sd15_ui_loop_CN,6,6,0,1.0,0.9567877289108545,0.9602264462006109,0.04699137241396213,0.9069727973619486,0.9996120835957428
+render_01,M1,ROI edit magnitude,edit_changed_ratio,desc,06b_sd15_CN_lora,06b_sd15_CN_lora,6,6,0,1.0,0.9999353472657551,0.9999393880616303,4.514131485468135e-05,0.9998787761235028,0.9999757552245064
+render_01,M1,ROI edit magnitude,edit_changed_ratio,desc,07_sdxl_CN,07_sdxl_CN,6,6,0,1.0,0.6000541466645816,0.6034767007708375,0.38847611587252767,0.2383746302671196,0.9560684672450768
+render_01,M1,ROI edit magnitude,edit_changed_ratio,desc,07_sdxl_ui_loop_CN,07_sdxl_ui_loop_CN,6,6,0,1.0,0.7270119122660638,0.7366047616736808,0.2990899862325843,0.4347330650243818,0.9998302865730012
+render_01,M1,ROI edit magnitude,edit_changed_ratio,desc,07b_sdxl_CN_lora,07b_sdxl_CN_lora,6,6,0,1.0,0.9999717144286314,0.9999999999997576,5.8221124163424995e-05,0.999854531348252,0.9999999999997576
+render_01,M1,ROI edit magnitude,edit_changed_ratio,desc,gpt-image-1,gpt-image-1,2,2,0,1.0,0.9999757552245068,0.9999757552245068,3.428728997654656e-05,0.9999515104492558,0.9999999999997576
+render_01,M1,ROI edit magnitude,edit_changed_ratio,desc,gpt-image-1-mini,gpt-image-1-mini,1,1,0,1.0,0.9999757552245064,0.9999757552245064,,0.9999757552245064,0.9999757552245064
+render_01,M1,ROI edit magnitude,edit_changed_ratio,desc,gpt-image-1.5,gpt-image-1.5,1,1,0,1.0,0.998957474663968,0.998957474663968,,0.998957474663968,0.998957474663968
+render_01,M1,ROI edit magnitude,edit_changed_ratio,desc,single_turn_001,single_turn_001,2,2,0,1.0,0.999987877612132,0.999987877612132,1.714364498846954e-05,0.9999757552245064,0.9999999999997576
+render_01,M2,Protected region preservation,protect_changed_ratio,asc,06_sd15_CN,06_sd15_CN,6,6,0,1.0,0.0,0.0,0.0,0.0,0.0
+render_01,M2,Protected region preservation,protect_changed_ratio,asc,06_sd15_ui_loop_CN,06_sd15_ui_loop_CN,6,6,0,1.0,0.0,0.0,0.0,0.0,0.0
+render_01,M2,Protected region preservation,protect_changed_ratio,asc,06b_sd15_CN_lora,06b_sd15_CN_lora,6,6,0,1.0,0.0,0.0,0.0,0.0,0.0
+render_01,M2,Protected region preservation,protect_changed_ratio,asc,07_sdxl_CN,07_sdxl_CN,6,6,0,1.0,0.0,0.0,0.0,0.0,0.0
+render_01,M2,Protected region preservation,protect_changed_ratio,asc,07_sdxl_ui_loop_CN,07_sdxl_ui_loop_CN,6,6,0,1.0,0.0,0.0,0.0,0.0,0.0
+render_01,M2,Protected region preservation,protect_changed_ratio,asc,07b_sdxl_CN_lora,07b_sdxl_CN_lora,6,6,0,1.0,0.0005449556342000418,0.00063471303277415,0.00030814009439134423,9.23218956762508e-05,0.0008616710263116
+render_01,M2,Protected region preservation,protect_changed_ratio,asc,gpt-image-1,gpt-image-1,2,2,0,1.0,0.8294660717032751,0.8294660717032751,0.16902452447656827,0.7099476842590622,0.9489844591474882
+render_01,M2,Protected region preservation,protect_changed_ratio,asc,gpt-image-1-mini,gpt-image-1-mini,1,1,0,1.0,0.9268118172025752,0.9268118172025752,,0.9268118172025752,0.9268118172025752
+render_01,M2,Protected region preservation,protect_changed_ratio,asc,gpt-image-1.5,gpt-image-1.5,1,1,0,1.0,0.8324203723649152,0.8324203723649152,,0.8324203723649152,0.8324203723649152
+render_01,M2,Protected region preservation,protect_changed_ratio,asc,single_turn_001,single_turn_001,2,2,0,1.0,0.04911140175411215,0.04911140175411215,0.00997173972853394,0.0420603169718385,0.0561624865363858
+render_01,M3,Border leakage,border_changed_ratio,asc,06_sd15_CN,06_sd15_CN,6,6,0,1.0,0.8580411962739412,0.8576945929861625,0.03510496288663773,0.8235294117622592,0.8933452168719747
+render_01,M3,Border leakage,border_changed_ratio,asc,06_sd15_ui_loop_CN,06_sd15_ui_loop_CN,6,6,0,1.0,0.8567042978782234,0.8618538324395073,0.05618498444357937,0.7953060011859914,0.9087938205558266
+render_01,M3,Border leakage,border_changed_ratio,asc,06b_sd15_CN_lora,06b_sd15_CN_lora,6,6,0,1.0,0.9062190532751847,0.905674390965818,0.0017891209808838216,0.9043374925701,0.9090909090882084
+render_01,M3,Border leakage,border_changed_ratio,asc,07_sdxl_CN,07_sdxl_CN,6,6,0,1.0,0.5570409982158139,0.5586749851439137,0.18360080915706323,0.3841354723696252,0.7275698158029484
+render_01,M3,Border leakage,border_changed_ratio,asc,07_sdxl_ui_loop_CN,07_sdxl_ui_loop_CN,6,6,0,1.0,0.7643592790628905,0.7663398692787691,0.15553819416074222,0.6176470588216945,0.9073083778939176
+render_01,M3,Border leakage,border_changed_ratio,asc,07b_sdxl_CN_lora,07b_sdxl_CN_lora,6,6,0,1.0,0.9508813626432436,0.9677658942336074,0.03801789222293349,0.8850267379652851,0.980986333924596
+render_01,M3,Border leakage,border_changed_ratio,asc,gpt-image-1,gpt-image-1,2,2,0,1.0,0.993909685083203,0.993909685083203,0.008613005950256093,0.9878193701693768,0.9999999999970292
+render_01,M3,Border leakage,border_changed_ratio,asc,gpt-image-1-mini,gpt-image-1-mini,1,1,0,1.0,0.9999999999970292,0.9999999999970292,,0.9999999999970292,0.9999999999970292
+render_01,M3,Border leakage,border_changed_ratio,asc,gpt-image-1.5,gpt-image-1.5,1,1,0,1.0,0.987522281636995,0.987522281636995,,0.987522281636995,0.987522281636995
+render_01,M3,Border leakage,border_changed_ratio,asc,single_turn_001,single_turn_001,2,2,0,1.0,0.9774212715360149,0.9774212715360149,0.02226777148115014,0.9616755793197812,0.9931669637522486
+render_01,M4,Color adherence,distance_lab_generated_to_target,asc,06_sd15_CN,06_sd15_CN,6,6,0,1.0,44.06680425008138,44.100589752197266,5.763843793178349,38.09170150756836,50.01268005371094
+render_01,M4,Color adherence,distance_lab_generated_to_target,asc,06_sd15_ui_loop_CN,06_sd15_ui_loop_CN,6,6,0,1.0,41.0291223526001,41.475425720214844,8.956860048854816,31.23761940002441,49.89847183227539
+render_01,M4,Color adherence,distance_lab_generated_to_target,asc,06b_sd15_CN_lora,06b_sd15_CN_lora,6,6,0,1.0,37.61296081542969,37.69621467590332,1.2652912065076736,35.715694427490234,38.9697494506836
+render_01,M4,Color adherence,distance_lab_generated_to_target,asc,07_sdxl_CN,07_sdxl_CN,6,6,0,1.0,46.996445973714195,47.18983840942383,11.1291809856414,36.35979461669922,57.22039794921875
+render_01,M4,Color adherence,distance_lab_generated_to_target,asc,07_sdxl_ui_loop_CN,07_sdxl_ui_loop_CN,6,6,0,1.0,44.35907491048177,44.44279479980469,8.854470773491352,35.97596740722656,52.57530975341797
+render_01,M4,Color adherence,distance_lab_generated_to_target,asc,07b_sdxl_CN_lora,07b_sdxl_CN_lora,6,6,0,1.0,32.75119717915853,31.503990173339844,3.0466648508831207,30.188770294189453,37.92374038696289
+render_01,M4,Color adherence,distance_lab_generated_to_target,asc,gpt-image-1,gpt-image-1,2,2,0,1.0,39.261722564697266,39.261722564697266,1.5650790495548104,38.15504455566406,40.36840057373047
+render_01,M4,Color adherence,distance_lab_generated_to_target,asc,gpt-image-1-mini,gpt-image-1-mini,1,1,0,1.0,24.127370834350582,24.127370834350582,,24.127370834350582,24.127370834350582
+render_01,M4,Color adherence,distance_lab_generated_to_target,asc,gpt-image-1.5,gpt-image-1.5,1,1,0,1.0,35.03438949584961,35.03438949584961,,35.03438949584961,35.03438949584961
+render_01,M4,Color adherence,distance_lab_generated_to_target,asc,single_turn_001,single_turn_001,2,2,0,1.0,42.38136100769043,42.38136100769043,2.0631941074917224,40.922462463378906,43.84025955200195
+render_01,M6,Surface texture consistency relative to original,highpass_rmse,asc,06_sd15_CN,06_sd15_CN,6,6,0,1.0,5.893843574719088,5.9159498681772975,0.18461000400889305,5.619410177221209,6.116471932917689
+render_01,M6,Surface texture consistency relative to original,highpass_rmse,asc,06_sd15_ui_loop_CN,06_sd15_ui_loop_CN,6,6,0,1.0,4.712690873923982,4.6864621165148215,0.4058116377840389,4.264935701425134,5.210592407508197
+render_01,M6,Surface texture consistency relative to original,highpass_rmse,asc,06b_sd15_CN_lora,06b_sd15_CN_lora,6,6,0,1.0,4.185624136189564,4.199502529894136,0.1925127791681318,3.889980229812758,4.395474044304681
+render_01,M6,Surface texture consistency relative to original,highpass_rmse,asc,07_sdxl_CN,07_sdxl_CN,6,6,0,1.0,2.6282832940553313,2.622459230100244,0.1169774762066294,2.5078769100669422,2.756184685329857
+render_01,M6,Surface texture consistency relative to original,highpass_rmse,asc,07_sdxl_ui_loop_CN,07_sdxl_ui_loop_CN,6,6,0,1.0,3.974730491827122,3.9753601296558507,0.16898354176754757,3.8044008376286698,4.134831755763488
+render_01,M6,Surface texture consistency relative to original,highpass_rmse,asc,07b_sdxl_CN_lora,07b_sdxl_CN_lora,6,6,0,1.0,5.133281335517865,5.439757692832737,0.864468214531564,3.729611398652824,5.933414154969195
+render_01,M6,Surface texture consistency relative to original,highpass_rmse,asc,gpt-image-1,gpt-image-1,2,2,0,1.0,10.415199634879599,10.415199634879599,0.879850024679306,9.793051716001711,11.037347553757488
+render_01,M6,Surface texture consistency relative to original,highpass_rmse,asc,gpt-image-1-mini,gpt-image-1-mini,1,1,0,1.0,8.022797447492524,8.022797447492524,,8.022797447492524,8.022797447492524
+render_01,M6,Surface texture consistency relative to original,highpass_rmse,asc,gpt-image-1.5,gpt-image-1.5,1,1,0,1.0,11.213182773690724,11.213182773690724,,11.213182773690724,11.213182773690724
+render_01,M6,Surface texture consistency relative to original,highpass_rmse,asc,single_turn_001,single_turn_001,2,2,0,1.0,5.592613882005894,5.592613882005894,0.36316213137445924,5.335819476240854,5.849408287770934

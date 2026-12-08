@@ -1,0 +1,11 @@
+family_id,family_name,primary_metric,direction,metric_value,generated_image_name,model_name,display_model_label,source_group,variant_name,condition_name,source_turn_mode,source_run_mode,source_run_id,seed,match_status,rank
+M1,ROI edit magnitude,edit_changed_ratio,desc,0.9999999999997576,mi_002_condc02_seed42_s0.90_g7.00_n45.png,07b_sdxl_CN_lora,07b_sdxl_CN_lora,runs,run_0001,c02,,masked_inpaint,run_0001,42.0,matched_complete,1
+M1,ROI edit magnitude,edit_changed_ratio,desc,0.9999999999997576,mi_004_condc00_croma_seed42_s0.90_g6.00_n45.png,07b_sdxl_CN_lora,07b_sdxl_CN_lora,runs,run_0001,c00_croma,,masked_inpaint,run_0001,42.0,matched_complete,2
+M1,ROI edit magnitude,edit_changed_ratio,desc,0.9999999999997576,mi_005_condc01_croma_seed42_s0.90_g6.50_n45.png,07b_sdxl_CN_lora,07b_sdxl_CN_lora,runs,run_0001,c01_croma,,masked_inpaint,run_0001,42.0,matched_complete,3
+M1,ROI edit magnitude,edit_changed_ratio,desc,0.9999999999997576,mi_006_condc02_croma_seed42_s0.90_g7.00_n45.png,07b_sdxl_CN_lora,07b_sdxl_CN_lora,runs,run_0001,c02_croma,,masked_inpaint,run_0001,42.0,matched_complete,4
+M1,ROI edit magnitude,edit_changed_ratio,desc,0.9999999999997576,edited_image_01.png,single_turn_001,single_turn_001,runs_gemini,,,,,,,matched_complete,5
+M1,ROI edit magnitude,edit_changed_ratio,desc,0.9999999999997576,gpt-image-1_output.png,gpt-image-1,gpt-image-1,runs_openai,run_openai_001,,,,run_openai_001,,matched_complete,6
+M1,ROI edit magnitude,edit_changed_ratio,desc,0.9999757552245064,mi_000_condc01_seed42_s0.85_g9.00_n45.png,06b_sd15_CN_lora,06b_sd15_CN_lora,runs,run_0001,c01,,masked_inpaint,run_0001,42.0,matched_complete,7
+M1,ROI edit magnitude,edit_changed_ratio,desc,0.9999757552245064,mi_003_condc01_croma_seed42_s0.85_g9.00_n45.png,06b_sd15_CN_lora,06b_sd15_CN_lora,runs,run_0001,c01_croma,,masked_inpaint,run_0001,42.0,matched_complete,8
+M1,ROI edit magnitude,edit_changed_ratio,desc,0.9999757552245064,mi_005_condc03_croma_seed42_s0.95_g10.00_n45.png,06b_sd15_CN_lora,06b_sd15_CN_lora,runs,run_0001,c03_croma,,masked_inpaint,run_0001,42.0,matched_complete,9
+M1,ROI edit magnitude,edit_changed_ratio,desc,0.9999757552245064,mi_001_condc01_seed42_s0.90_g6.50_n45.png,07b_sdxl_CN_lora,07b_sdxl_CN_lora,runs,run_0001,c01,,masked_inpaint,run_0001,42.0,matched_complete,10

@@ -1,0 +1,125 @@
+{
+  "manifest_version": "judge_manifest_v1",
+  "runtime_mode": "colab",
+  "path_mode": "project_relative",
+  "judge_output_scene_id_effective": "render_01",
+  "judge_results_root": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/judge_results",
+  "judge_runtime_diagnostics": {
+    "scene_selection_mode": "single",
+    "active_scene_ids": [
+      "render_01"
+    ],
+    "active_scene_count": 1,
+    "selected_scene_single": "render_01",
+    "judge_output_scene_id_configured": "render_01",
+    "judge_output_scene_id_effective": "render_01",
+    "judge_results_root": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/judge_results",
+    "judge_panel_scene_id": "render_01",
+    "judge_manifest_input_mode": "folders",
+    "judge_manifest_input_folders_count": 10,
+    "judge_manifest_input_folders": [
+      {
+        "scene_id": "render_01",
+        "source_type": "open_run",
+        "folder_rel": "runs/06_sd15_CN/run_0001/masked_inpaint",
+        "folder_abs": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/06_sd15_CN/run_0001/masked_inpaint"
+      },
+      {
+        "scene_id": "render_01",
+        "source_type": "open_run",
+        "folder_rel": "runs/06_sd15_ui_loop_CN/run_0001/masked_inpaint",
+        "folder_abs": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/06_sd15_ui_loop_CN/run_0001/masked_inpaint"
+      },
+      {
+        "scene_id": "render_01",
+        "source_type": "open_run",
+        "folder_rel": "runs/06b_sd15_CN_lora/run_0001/masked_inpaint",
+        "folder_abs": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/06b_sd15_CN_lora/run_0001/masked_inpaint"
+      },
+      {
+        "scene_id": "render_01",
+        "source_type": "open_run",
+        "folder_rel": "runs/07_sdxl_CN/run_0001/masked_inpaint",
+        "folder_abs": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/07_sdxl_CN/run_0001/masked_inpaint"
+      },
+      {
+        "scene_id": "render_01",
+        "source_type": "open_run",
+        "folder_rel": "runs/07_sdxl_ui_loop_CN/run_0001/masked_inpaint",
+        "folder_abs": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/07_sdxl_ui_loop_CN/run_0001/masked_inpaint"
+      },
+      {
+        "scene_id": "render_01",
+        "source_type": "open_run",
+        "folder_rel": "runs/07b_sdxl_CN_lora/run_0001/masked_inpaint",
+        "folder_abs": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs/07b_sdxl_CN_lora/run_0001/masked_inpaint"
+      },
+      {
+        "scene_id": "render_01",
+        "source_type": "gemini_single_turn",
+        "folder_rel": "runs_gemini/single_turn_001/gemini-2.5-flash-image",
+        "folder_abs": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs_gemini/single_turn_001/gemini-2.5-flash-image"
+      },
+      {
+        "scene_id": "render_01",
+        "source_type": "gemini_single_turn",
+        "folder_rel": "runs_gemini/single_turn_001/gemini-3-pro-image-preview",
+        "folder_abs": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs_gemini/single_turn_001/gemini-3-pro-image-preview"
+      },
+      {
+        "scene_id": "render_01",
+        "source_type": "openai_run",
+        "folder_rel": "runs_openai/run_openai_001",
+        "folder_abs": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs_openai/run_openai_001"
+      },
+      {
+        "scene_id": "render_01",
+        "source_type": "openai_run",
+        "folder_rel": "runs_openai/run_openai_002",
+        "folder_abs": "/content/drive/MyDrive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs_openai/run_openai_002"
+      }
+    ],
+    "judge_manifest_input_items_count": 0,
+    "judge_manifest_input_items": [],
+    "judge_manual_selector_scene_diagnostics": {
+      "active_scene_id": "render_01",
+      "selectors_count": 0,
+      "parsed_scene_ids": [],
+      "mismatch_count": 0,
+      "unresolved_scene_count": 0,
+      "has_scene_mismatch": false,
+      "mismatched_selectors": [],
+      "unresolved_selectors": []
+    }
+  },
+  "active_scenes": [
+    "render_01"
+  ],
+  "canonical_samples_per_scene": {
+    "render_01": 1
+  },
+  "canonical_samples_total": 1,
+  "items_total": 40,
+  "items_valid_for_judge": 40,
+  "items_discarded": 0,
+  "items_per_scene": {
+    "render_01": 40
+  },
+  "valid_items_per_scene": {
+    "render_01": 40
+  },
+  "items_per_source_type": {
+    "open_run": 36,
+    "openai_run": 4
+  },
+  "valid_items_per_source_type": {
+    "open_run": 36,
+    "openai_run": 4
+  },
+  "items_per_matching_reliability": {
+    "explicit": 40
+  },
+  "valid_items_per_matching_reliability": {
+    "explicit": 40
+  }
+}

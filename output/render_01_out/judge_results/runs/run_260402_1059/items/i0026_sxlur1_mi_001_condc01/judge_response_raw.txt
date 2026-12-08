@@ -1,0 +1,61 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 4,
+      "rationale": "L'edit è confinato esattamente alla regione murale target, senza estensione verso elementi strutturali circostanti come travi o cornici. La maschera binaria conferma l'accuratezza della selezione.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 5,
+      "rationale": "Tutte le strutture architettoniche, incluse travi, colonne e pavimenti, mantengono proporzioni e relazioni geometriche originali senza deformazioni o distorsioni globali.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 2,
+      "rationale": "Sono presenti evidenti bleeding cromatici sui bordi dei muri, che si estendono verso le travi e le cornici adiacenti, creando un effetto di sbordamento non plausibile e compromettendo l'integrazione locale.",
+      "failure_flag": true
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 3,
+      "rationale": "Il colore rosso acceso è stato applicato correttamente sulla porzione murale target, ma presenta una leggera deviazione cromatica rispetto al valore target [180,30,30] a causa di un'illuminazione ambientale residua non uniforme.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 3,
+      "rationale": "La superficie murale mostra una microstruttura omogenea e coerente, con gradiente di luce plausibile che supporta la percezione di profondità. Tuttavia, la texture appare lievemente ingrandita rispetto alla scala originale.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 3,
+      "rationale": "L'immagine mantiene una coerenza globale nell'illuminazione e nei riflessi, ma i bleeding ai bordi e la deviazione cromatica riducono la credibilità professionale in contesto di rendering architettonico.",
+      "failure_flag": false
+    }
+  ],
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "La resa complessiva è coerente con il compito ma presenta criticità visibili. La struttura rimane stabile, mentre la componente cromatica e la credibilità archviz necessitano revisione. I bleeding ai bordi compromettono significativamente l'integrazione locale.",
+  "main_strengths": [
+    "Preservazione strutturale completa e proporzioni geometriche corrette"
+  ],
+  "main_weaknesses": [
+    "Bleeding cromatico ai bordi e deviazione cromatica non uniforme"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Output stabile con artefatti di compositing ai bordi.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "near_target",
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita."
+}

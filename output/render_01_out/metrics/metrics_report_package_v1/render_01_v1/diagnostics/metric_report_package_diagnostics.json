@@ -1,0 +1,241 @@
+{
+  "generated_at": "2026-04-02T12:52:28",
+  "status": "completed",
+  "resolved_paths": {
+    "dataset_unit_dir": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/dataset_v1",
+    "scene_output_dir": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out",
+    "aggregated_root_dir": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_aggregated_v1/render_01_v1",
+    "aggregated_csv_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_aggregated_v1/render_01_v1/scene_metrics_aggregated.csv",
+    "aggregated_json_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_aggregated_v1/render_01_v1/scene_metrics_aggregated.json",
+    "visual_report_root_dir": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_visual_report_v1/render_01_v1",
+    "output_dir": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_report_package_v1/render_01_v1"
+  },
+  "scan_visual_reporting": {
+    "visual_root_exists": true,
+    "files_total": 99,
+    "relative_files": [
+      "charts/chart_coverage_complete_vs_partial.png",
+      "charts/chart_coverage_model_by_source_group_matrix.png",
+      "charts/chart_coverage_model_name_counts.png",
+      "charts/chart_coverage_source_group_counts.png",
+      "charts/chart_m1_roi_edit_magnitude_distribution_boxplot.png",
+      "charts/chart_m1_roi_edit_magnitude_global_histogram.png",
+      "charts/chart_m1_roi_edit_magnitude_top_models_bar.png",
+      "charts/chart_m2_protected_region_preservation_distribution_boxplot.png",
+      "charts/chart_m2_protected_region_preservation_global_histogram.png",
+      "charts/chart_m2_protected_region_preservation_top_models_bar.png",
+      "charts/chart_m3_border_leakage_distribution_boxplot.png",
+      "charts/chart_m3_border_leakage_global_histogram.png",
+      "charts/chart_m3_border_leakage_top_models_bar.png",
+      "charts/chart_m4_color_adherence_distribution_boxplot.png",
+      "charts/chart_m4_color_adherence_global_histogram.png",
+      "charts/chart_m4_color_adherence_top_models_bar.png",
+      "charts/chart_m6_surface_texture_consistency_relative_to_original_distribution_boxplot.png",
+      "charts/chart_m6_surface_texture_consistency_relative_to_original_global_histogram.png",
+      "charts/chart_m6_surface_texture_consistency_relative_to_original_highpass_correlation_secondary_histogram.png",
+      "charts/chart_m6_surface_texture_consistency_relative_to_original_top_models_bar.png",
+      "diagnostics/table_match_status_counts.csv",
+      "diagnostics/table_match_status_counts.json",
+      "diagnostics/visual_reporting_diagnostics.json",
+      "panels/panel_m1_roi_activation.png",
+      "panels/panel_m2_protected_preservation.png",
+      "panels/panel_m3_border_leakage.png",
+      "panels/panel_m4_color_adherence.png",
+      "panels/panel_m6_surface_texture.png",
+      "panels/panel_overview_scene_01.png",
+      "tables/rankings/ranking_m1_roi_edit_magnitude_by_combo.csv",
+      "tables/rankings/ranking_m1_roi_edit_magnitude_by_combo.json",
+      "tables/rankings/ranking_m1_roi_edit_magnitude_by_combo_top_10.csv",
+      "tables/rankings/ranking_m1_roi_edit_magnitude_by_combo_top_10.json",
+      "tables/rankings/ranking_m1_roi_edit_magnitude_by_image.csv",
+      "tables/rankings/ranking_m1_roi_edit_magnitude_by_image.json",
+      "tables/rankings/ranking_m1_roi_edit_magnitude_by_image_top_10.csv",
+      "tables/rankings/ranking_m1_roi_edit_magnitude_by_image_top_10.json",
+      "tables/rankings/ranking_m1_roi_edit_magnitude_by_model.csv",
+      "tables/rankings/ranking_m1_roi_edit_magnitude_by_model.json",
+      "tables/rankings/ranking_m1_roi_edit_magnitude_by_model_top_10.csv",
+      "tables/rankings/ranking_m1_roi_edit_magnitude_by_model_top_10.json",
+      "tables/rankings/ranking_m2_protected_region_preservation_by_combo.csv",
+      "tables/rankings/ranking_m2_protected_region_preservation_by_combo.json",
+      "tables/rankings/ranking_m2_protected_region_preservation_by_combo_top_10.csv",
+      "tables/rankings/ranking_m2_protected_region_preservation_by_combo_top_10.json",
+      "tables/rankings/ranking_m2_protected_region_preservation_by_image.csv",
+      "tables/rankings/ranking_m2_protected_region_preservation_by_image.json",
+      "tables/rankings/ranking_m2_protected_region_preservation_by_image_top_10.csv",
+      "tables/rankings/ranking_m2_protected_region_preservation_by_image_top_10.json",
+      "tables/rankings/ranking_m2_protected_region_preservation_by_model.csv",
+      "tables/rankings/ranking_m2_protected_region_preservation_by_model.json",
+      "tables/rankings/ranking_m2_protected_region_preservation_by_model_top_10.csv",
+      "tables/rankings/ranking_m2_protected_region_preservation_by_model_top_10.json",
+      "tables/rankings/ranking_m3_border_leakage_by_combo.csv",
+      "tables/rankings/ranking_m3_border_leakage_by_combo.json",
+      "tables/rankings/ranking_m3_border_leakage_by_combo_top_10.csv",
+      "tables/rankings/ranking_m3_border_leakage_by_combo_top_10.json",
+      "tables/rankings/ranking_m3_border_leakage_by_image.csv",
+      "tables/rankings/ranking_m3_border_leakage_by_image.json",
+      "tables/rankings/ranking_m3_border_leakage_by_image_top_10.csv",
+      "tables/rankings/ranking_m3_border_leakage_by_image_top_10.json",
+      "tables/rankings/ranking_m3_border_leakage_by_model.csv",
+      "tables/rankings/ranking_m3_border_leakage_by_model.json",
+      "tables/rankings/ranking_m3_border_leakage_by_model_top_10.csv",
+      "tables/rankings/ranking_m3_border_leakage_by_model_top_10.json",
+      "tables/rankings/ranking_m4_color_adherence_by_combo.csv",
+      "tables/rankings/ranking_m4_color_adherence_by_combo.json",
+      "tables/rankings/ranking_m4_color_adherence_by_combo_top_10.csv",
+      "tables/rankings/ranking_m4_color_adherence_by_combo_top_10.json",
+      "tables/rankings/ranking_m4_color_adherence_by_image.csv",
+      "tables/rankings/ranking_m4_color_adherence_by_image.json",
+      "tables/rankings/ranking_m4_color_adherence_by_image_top_10.csv",
+      "tables/rankings/ranking_m4_color_adherence_by_image_top_10.json",
+      "tables/rankings/ranking_m4_color_adherence_by_model.csv",
+      "tables/rankings/ranking_m4_color_adherence_by_model.json",
+      "tables/rankings/ranking_m4_color_adherence_by_model_top_10.csv",
+      "tables/rankings/ranking_m4_color_adherence_by_model_top_10.json",
+      "tables/rankings/ranking_m6_surface_texture_consistency_relative_to_original_by_combo.csv",
+      "tables/rankings/ranking_m6_surface_texture_consistency_relative_to_original_by_combo.json",
+      "tables/rankings/ranking_m6_surface_texture_consistency_relative_to_original_by_combo_top_10.csv",
+      "tables/rankings/ranking_m6_surface_texture_consistency_relative_to_original_by_combo_top_10.json",
+      "tables/rankings/ranking_m6_surface_texture_consistency_relative_to_original_by_image.csv",
+      "tables/rankings/ranking_m6_surface_texture_consistency_relative_to_original_by_image.json",
+      "tables/rankings/ranking_m6_surface_texture_consistency_relative_to_original_by_image_top_10.csv",
+      "tables/rankings/ranking_m6_surface_texture_consistency_relative_to_original_by_image_top_10.json",
+      "tables/rankings/ranking_m6_surface_texture_consistency_relative_to_original_by_model.csv",
+      "tables/rankings/ranking_m6_surface_texture_consistency_relative_to_original_by_model.json",
+      "tables/rankings/ranking_m6_surface_texture_consistency_relative_to_original_by_model_top_10.csv",
+      "tables/rankings/ranking_m6_surface_texture_consistency_relative_to_original_by_model_top_10.json",
+      "tables/summaries/summary_by_family.csv",
+      "tables/summaries/summary_by_family.json",
+      "tables/summaries/summary_by_model.csv",
+      "tables/summaries/summary_by_model.json",
+      "tables/summaries/summary_by_source_group.csv",
+      "tables/summaries/summary_by_source_group.json",
+      "tables/summaries/summary_global_scene.csv",
+      "tables/summaries/summary_global_scene.json",
+      "tables/summaries/summary_m6_primary_secondary_by_model.csv",
+      "tables/summaries/summary_m6_primary_secondary_by_model.json"
+    ]
+  },
+  "selection_warnings": [],
+  "selected_files_count": 21,
+  "selected_files_roles": [
+    {
+      "category": "selected_tables",
+      "role": "aggregated_csv",
+      "package_relative_path": "selected_tables/scene_metrics_aggregated.csv"
+    },
+    {
+      "category": "selected_tables",
+      "role": "aggregated_json",
+      "package_relative_path": "selected_tables/scene_metrics_aggregated.json"
+    },
+    {
+      "category": "selected_tables",
+      "role": "summary_global_scene_csv",
+      "package_relative_path": "selected_tables/summary_global_scene.csv"
+    },
+    {
+      "category": "selected_tables",
+      "role": "summary_global_scene_json",
+      "package_relative_path": "selected_tables/summary_global_scene.json"
+    },
+    {
+      "category": "selected_tables",
+      "role": "summary_by_model_csv",
+      "package_relative_path": "selected_tables/summary_by_model.csv"
+    },
+    {
+      "category": "selected_tables",
+      "role": "summary_by_model_json",
+      "package_relative_path": "selected_tables/summary_by_model.json"
+    },
+    {
+      "category": "selected_tables",
+      "role": "summary_m6_primary_secondary_by_model_csv",
+      "package_relative_path": "selected_tables/summary_m6_primary_secondary_by_model.csv"
+    },
+    {
+      "category": "selected_tables",
+      "role": "summary_m6_primary_secondary_by_model_json",
+      "package_relative_path": "selected_tables/summary_m6_primary_secondary_by_model.json"
+    },
+    {
+      "category": "selected_rankings",
+      "role": "ranking_m4_primary_csv",
+      "package_relative_path": "selected_rankings/ranking_m4_color_adherence_by_model.csv"
+    },
+    {
+      "category": "selected_rankings",
+      "role": "ranking_m4_primary_json",
+      "package_relative_path": "selected_rankings/ranking_m4_color_adherence_by_model.json"
+    },
+    {
+      "category": "selected_rankings",
+      "role": "ranking_m6_primary_csv",
+      "package_relative_path": "selected_rankings/ranking_m6_surface_texture_consistency_relative_to_original_by_model.csv"
+    },
+    {
+      "category": "selected_rankings",
+      "role": "ranking_m6_primary_json",
+      "package_relative_path": "selected_rankings/ranking_m6_surface_texture_consistency_relative_to_original_by_model.json"
+    },
+    {
+      "category": "selected_charts",
+      "role": "chart_m4_primary",
+      "package_relative_path": "selected_charts/chart_m4_color_adherence_top_models_bar.png"
+    },
+    {
+      "category": "selected_charts",
+      "role": "chart_m6_primary",
+      "package_relative_path": "selected_charts/chart_m6_surface_texture_consistency_relative_to_original_top_models_bar.png"
+    },
+    {
+      "category": "selected_charts",
+      "role": "chart_m6_secondary",
+      "package_relative_path": "selected_charts/chart_m6_surface_texture_consistency_relative_to_original_highpass_correlation_secondary_histogram.png"
+    },
+    {
+      "category": "selected_panels",
+      "role": "panel_overview",
+      "package_relative_path": "selected_panels/panel_overview_scene_01.png"
+    },
+    {
+      "category": "selected_panels",
+      "role": "panel_m4",
+      "package_relative_path": "selected_panels/panel_m4_color_adherence.png"
+    },
+    {
+      "category": "selected_panels",
+      "role": "panel_m6",
+      "package_relative_path": "selected_panels/panel_m6_surface_texture.png"
+    },
+    {
+      "category": "diagnostics",
+      "role": "visual_reporting_diagnostics_json",
+      "package_relative_path": "diagnostics/visual_reporting_diagnostics.json"
+    },
+    {
+      "category": "diagnostics",
+      "role": "match_status_counts_csv",
+      "package_relative_path": "diagnostics/table_match_status_counts.csv"
+    },
+    {
+      "category": "diagnostics",
+      "role": "match_status_counts_json",
+      "package_relative_path": "diagnostics/table_match_status_counts.json"
+    }
+  ],
+  "family_balance_checks": {
+    "expected_m4_assets_found": [
+      "ranking",
+      "chart",
+      "panel"
+    ],
+    "expected_m4_assets_missing": [],
+    "expected_m6_assets_found": [
+      "ranking",
+      "chart",
+      "panel"
+    ],
+    "expected_m6_assets_missing": []
+  }
+}

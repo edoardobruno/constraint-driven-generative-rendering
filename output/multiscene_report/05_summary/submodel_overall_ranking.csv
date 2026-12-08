@@ -1,0 +1,12 @@
+submodel_key,group,display_label,composite_score,metrics_available,scene_coverage_min,scene_coverage_ratio,rank_overall
+gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,0.7830845056596403,5,6,1.0,1
+06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,0.7164410497511717,5,6,1.0,2
+gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,0.707476087847801,5,6,1.0,3
+07_sdxl_ui_loop_CN,SDXL,SDXL Loop,0.7066342872791386,5,6,1.0,4
+07b_sdxl_CN_lora,SDXL,SDXL LoRA,0.6419915923244417,5,6,1.0,5
+06_sd15_CN,SD1.5,SD1.5 CN,0.6145834002587198,5,6,1.0,6
+07_sdxl_CN,SDXL,SDXL CN,0.6,5,6,1.0,7
+06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,0.5923733301689704,5,6,1.0,8
+gpt-image-1.5,OpenAI,GPT-img-1.5,0.42765120613825297,5,6,1.0,9
+gpt-image-1-mini,OpenAI,GPT-img-mini,0.34596341997874935,5,6,1.0,10
+gpt-image-1,OpenAI,GPT-img-1,0.289358080827979,5,6,1.0,11

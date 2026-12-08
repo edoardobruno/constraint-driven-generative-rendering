@@ -1,0 +1,255 @@
+{
+  "dataset_unit_name": "render_01__cam_01__material_walls_v1__layer",
+  "generated_image_name": "edited_image_01.png",
+  "metric_regions_dir_name": "render_01_v1",
+  "scene_id": "render_01",
+  "camera_id": "cam_01",
+  "task_id": "material_walls_v1",
+  "mode": "layer",
+  "width": 512,
+  "height": 341,
+  "total_pixels": 174592,
+  "inputs": {
+    "INPUT_DATASET_UNIT_DIR": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/dataset_v1",
+    "INPUT_METRIC_REGIONS_DIR": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_regions_v1/render_01_v1",
+    "INPUT_RGB_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/dataset_v1/rgb.png",
+    "INPUT_MASK_EDIT_METRIC_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_regions_v1/render_01_v1/mask_edit_metric.png",
+    "INPUT_MASK_BORDER_METRIC_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_regions_v1/render_01_v1/mask_border_metric.png",
+    "INPUT_MASK_PROTECT_METRIC_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_regions_v1/render_01_v1/mask_protect_metric.png",
+    "INPUT_METRIC_VALIDATION_JSON_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_regions_v1/render_01_v1/metric_regions_validation.json",
+    "INPUT_GENERATED_IMAGE_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs_gemini/single_turn_001/gemini-3-pro-image-preview/edited_image_01.png",
+    "RUN_MANIFEST_PATH": ""
+  },
+  "outputs": {
+    "OUTPUT_DIR": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_single_v1/runs_gemini/single_turn_001/gemini-3-pro-image-preview/render_01_v1/edited_image_01",
+    "OUTPUT_METRICS_JSON_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_single_v1/runs_gemini/single_turn_001/gemini-3-pro-image-preview/render_01_v1/edited_image_01/region_metrics_single.json",
+    "OUTPUT_DIFFMAP_EDIT_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_single_v1/runs_gemini/single_turn_001/gemini-3-pro-image-preview/render_01_v1/edited_image_01/diffmap_edit.png",
+    "OUTPUT_DIFFMAP_BORDER_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_single_v1/runs_gemini/single_turn_001/gemini-3-pro-image-preview/render_01_v1/edited_image_01/diffmap_border.png",
+    "OUTPUT_DIFFMAP_PROTECT_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_single_v1/runs_gemini/single_turn_001/gemini-3-pro-image-preview/render_01_v1/edited_image_01/diffmap_protect.png",
+    "OUTPUT_DIFFMAP_GLOBAL_HEAT_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_single_v1/runs_gemini/single_turn_001/gemini-3-pro-image-preview/render_01_v1/edited_image_01/diffmap_global_heat.png",
+    "OUTPUT_PREVIEW_PATH": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_single_v1/runs_gemini/single_turn_001/gemini-3-pro-image-preview/render_01_v1/edited_image_01/preview_metrics_single.png"
+  },
+  "parameters": {
+    "MASK_BIN_THRESHOLD": 56,
+    "PIXEL_CHANGE_THRESHOLD": 12.0,
+    "ALLOW_RESIZE_IF_NEEDED": false,
+    "AUTO_RESIZE_API_SOURCES_ON_DIMENSION_MISMATCH": true,
+    "RESIZE_MODE": "area",
+    "FAIL_IF_REGION_VALIDATION_FAILED": true,
+    "FAIL_IF_PNG_JSON_COUNTS_MISMATCH": true,
+    "SAVE_DIFFMAPS": true,
+    "SAVE_GLOBAL_DIFF_HEATMAP": true,
+    "SAVE_PREVIEW": true,
+    "EPSILON_RATIO": 1e-08,
+    "resize_applied": true
+  },
+  "region_contract_from_13a": {
+    "validation_passed": true,
+    "final_stats": {
+      "width": 512,
+      "height": 341,
+      "total_pixels": 174592,
+      "edit_pixels": 41246,
+      "border_pixels": 3366,
+      "protect_pixels": 129980,
+      "edit_ratio": 0.23624221041055718,
+      "border_ratio": 0.019279233870967742,
+      "protect_ratio": 0.7444785557184751,
+      "overlap_edit_border_pixels": 0,
+      "overlap_edit_protect_pixels": 0,
+      "overlap_border_protect_pixels": 0,
+      "uncovered_pixels": 0
+    },
+    "png_export_consistency": true,
+    "exported_files": [
+      "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_regions_v1/render_01_v1/mask_edit_metric.png",
+      "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_regions_v1/render_01_v1/mask_border_metric.png",
+      "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_regions_v1/render_01_v1/mask_protect_metric.png",
+      "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_regions_v1/render_01_v1/overlay_all_regions.png",
+      "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_regions_v1/render_01_v1/metric_regions_validation.json"
+    ]
+  },
+  "region_count_stats_from_png": {
+    "edit_pixels": 41246,
+    "border_pixels": 3366,
+    "protect_pixels": 129980,
+    "overlap_edit_border_pixels": 0,
+    "overlap_edit_protect_pixels": 0,
+    "overlap_border_protect_pixels": 0,
+    "uncovered_pixels": 0
+  },
+  "png_json_count_consistency": {
+    "passed": true,
+    "details": {
+      "tolerance_pixels": 0,
+      "per_key": {
+        "edit_pixels": {
+          "observed_png": 41246,
+          "expected_json": 41246,
+          "absolute_delta": 0,
+          "within_tolerance": true
+        },
+        "border_pixels": {
+          "observed_png": 3366,
+          "expected_json": 3366,
+          "absolute_delta": 0,
+          "within_tolerance": true
+        },
+        "protect_pixels": {
+          "observed_png": 129980,
+          "expected_json": 129980,
+          "absolute_delta": 0,
+          "within_tolerance": true
+        },
+        "overlap_edit_border_pixels": {
+          "observed_png": 0,
+          "expected_json": 0,
+          "absolute_delta": 0,
+          "within_tolerance": true
+        },
+        "overlap_edit_protect_pixels": {
+          "observed_png": 0,
+          "expected_json": 0,
+          "absolute_delta": 0,
+          "within_tolerance": true
+        },
+        "overlap_border_protect_pixels": {
+          "observed_png": 0,
+          "expected_json": 0,
+          "absolute_delta": 0,
+          "within_tolerance": true
+        },
+        "uncovered_pixels": {
+          "observed_png": 0,
+          "expected_json": 0,
+          "absolute_delta": 0,
+          "within_tolerance": true
+        }
+      }
+    }
+  },
+  "edit_metrics": {
+    "edit_mae": 57.54399490356445,
+    "edit_mse": 3672.126220703125,
+    "edit_rmse": 60.59807109721501,
+    "edit_pixels": 41246,
+    "edit_changed_pixels": 41246,
+    "edit_changed_percent": 99.99999999997577,
+    "edit_mean_abs_diff_r": 35.56674575805664,
+    "edit_mean_abs_diff_g": 77.56201934814453,
+    "edit_mean_abs_diff_b": 59.50322341918945
+  },
+  "border_metrics": {
+    "border_mae": 38.21776580810547,
+    "border_mse": 1853.784912109375,
+    "border_rmse": 43.05560256353841,
+    "border_pixels": 3366,
+    "border_changed_pixels": 3343,
+    "border_changed_percent": 99.31669637522485,
+    "border_mean_abs_diff_r": 25.903446197509766,
+    "border_mean_abs_diff_g": 49.52050018310547,
+    "border_mean_abs_diff_b": 39.22935104370117
+  },
+  "protect_metrics": {
+    "protect_mae": 3.4792404174804688,
+    "protect_mse": 23.40161895751953,
+    "protect_rmse": 4.837521985223378,
+    "protect_pixels": 129980,
+    "protect_changed_pixels": 5467,
+    "protect_changed_percent": 4.2060316971838585,
+    "protect_mean_abs_diff_r": 3.3819587230682373,
+    "protect_mean_abs_diff_g": 3.959801435470581,
+    "protect_mean_abs_diff_b": 3.095960855484009
+  },
+  "aggregate_support_metrics": {
+    "edit_to_protect_changed_pixels_ratio": 7.5445399670751785,
+    "edit_to_border_changed_pixels_ratio": 12.338019742746036,
+    "edit_to_protect_changed_ratio_ratio": 23.7753795500235,
+    "edit_to_border_changed_ratio_ratio": 1.00688004786395,
+    "edit_to_protect_changed_pixels_ratio_detail": {
+      "value": 7.5445399670751785,
+      "status": "defined",
+      "numerator": 41246.0,
+      "denominator": 5467.0
+    },
+    "edit_to_border_changed_pixels_ratio_detail": {
+      "value": 12.338019742746036,
+      "status": "defined",
+      "numerator": 41246.0,
+      "denominator": 3343.0
+    },
+    "edit_to_protect_changed_ratio_ratio_detail": {
+      "value": 23.7753795500235,
+      "status": "defined",
+      "numerator": 0.9999999999997576,
+      "denominator": 0.04206031697183859
+    },
+    "edit_to_border_changed_ratio_ratio_detail": {
+      "value": 1.00688004786395,
+      "status": "defined",
+      "numerator": 0.9999999999997576,
+      "denominator": 0.9931669637522484
+    }
+  },
+  "run_context": {
+    "generated_image_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs_gemini/single_turn_001/gemini-3-pro-image-preview/edited_image_01.png",
+    "source_kind": "runs_gemini",
+    "is_local_runs_source": false,
+    "run_root_dir": "",
+    "run_manifest_path": "",
+    "run_manifest_found": false,
+    "run_manifest_filename": "run_manifest.json",
+    "use_run_manifest_for_metadata": true,
+    "run_manifest_loaded": false,
+    "run_manifest_read_error": "",
+    "manifest_created_at": "",
+    "manifest_runtime_mode": "",
+    "manifest_conditions_count": 0
+  },
+  "canonical_metadata": {
+    "dataset_unit_name": "render_01__cam_01__material_walls_v1__layer",
+    "generated_image_name": "edited_image_01.png",
+    "scene_id": "render_01",
+    "camera_id": "cam_01",
+    "task_id": "material_walls_v1",
+    "mode": "layer",
+    "source_group": "runs_gemini",
+    "source_group_raw": "runs_gemini",
+    "source_family": "",
+    "source_run_id": "",
+    "source_run_mode": "",
+    "source_turn_mode": "",
+    "source_identity_path": "runs_gemini/single_turn_001/gemini-3-pro-image-preview",
+    "source_relative_generated_path": "runs_gemini/single_turn_001/gemini-3-pro-image-preview/edited_image_01.png",
+    "model_name": "single_turn_001",
+    "variant_name": "",
+    "condition_name": "",
+    "prompt_type": "",
+    "seed": "",
+    "run_manifest_path": "",
+    "source_metadata_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs_gemini/single_turn_001/gemini-3-pro-image-preview/run_metadata.json",
+    "target_condition_id": "",
+    "target_condition_match_mode": "metadata_prompt_match",
+    "target_resolution_source_kind": "runs_gemini",
+    "source_generated_image_path": "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/runs_gemini/single_turn_001/gemini-3-pro-image-preview/edited_image_01.png"
+  },
+  "warnings": [
+    "Resize applicato automaticamente per sorgente API con dimensioni non allineate."
+  ],
+  "validation_passed": true,
+  "validation_messages": [
+    "Dimension mismatch generated image: generated=(842, 1264), expected=(341, 512)",
+    "Resize generated image applied.",
+    "Dimension check RGB/generated/masks: OK.",
+    "Coerenza PNG metrici vs final_stats: OK."
+  ],
+  "saved_files": [
+    "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_single_v1/runs_gemini/single_turn_001/gemini-3-pro-image-preview/render_01_v1/edited_image_01/diffmap_edit.png",
+    "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_single_v1/runs_gemini/single_turn_001/gemini-3-pro-image-preview/render_01_v1/edited_image_01/diffmap_border.png",
+    "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_single_v1/runs_gemini/single_turn_001/gemini-3-pro-image-preview/render_01_v1/edited_image_01/diffmap_protect.png",
+    "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_single_v1/runs_gemini/single_turn_001/gemini-3-pro-image-preview/render_01_v1/edited_image_01/diffmap_global_heat.png",
+    "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_single_v1/runs_gemini/single_turn_001/gemini-3-pro-image-preview/render_01_v1/edited_image_01/preview_metrics_single.png",
+    "G:/Il mio Drive/master_bicocca/project_work/pw_render_aigen/output/render_01_out/metrics/metrics_single_v1/runs_gemini/single_turn_001/gemini-3-pro-image-preview/render_01_v1/edited_image_01/region_metrics_single.json"
+  ],
+  "generated_at": "2026-04-02T12:51:29"
+}

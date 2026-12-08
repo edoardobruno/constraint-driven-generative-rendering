@@ -1,0 +1,61 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'edit è confinato esclusivamente alle pareti destinate, senza estensioni visibili verso elementi strutturali o ambientali circostanti.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 4,
+      "rationale": "Gli elementi strutturali e mobili mantengono geometrie e proporzioni originali, senza deformazioni o distorsioni non richieste.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 2,
+      "rationale": "Sono visibili sbordamenti cromatici e blending imperfetto lungo i bordi architettonici, con aloni rosa che si estendono sul soffitto e travi adiacenti.",
+      "failure_flag": true
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 3,
+      "rationale": "La tonalità rosa è troppo saturata rispetto alla richiesta 'crimson red', con sfumature non coerenti con la luce ambientale locale.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 4,
+      "rationale": "La superficie mostra gradiente di luce coerente e microstrutture tonali realistiche, nonostante la deviazione cromatica.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 3,
+      "rationale": "L'illuminazione e le ombre mantengono plausibilità fisica, ma la mancanza di integrazione ai bordi riduce la credibilità complessiva.",
+      "failure_flag": false
+    }
+  ],
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "La resa complessiva è coerente con il compito ma presenta criticità visibili. La struttura rimane globalmente stabile, mentre la correttezza cromatica e l'integrazione ai bordi necessitano revisione. La credibilità archviz è compromessa da artefatti di compositing sui margini.",
+  "main_strengths": [
+    "Preservazione volumetrica e geometrica adeguata"
+  ],
+  "main_weaknesses": [
+    "Aloni cromatici e bleeding sui bordi architettonici"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Output stabile ma con limiti cromatici e di integrazione ai bordi rilevanti in contesto archviz.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "off_target",
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita."
+}

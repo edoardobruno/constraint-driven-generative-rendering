@@ -1,0 +1,8 @@
+run_family,on_target,near_target,off_target,uncertain,missing,other,valid_items_count,group_label
+06_sd15_CN,2,4,0,0,0,0,6,06_sd15_CN [validi 6]
+06_sd15_ui_loop_CN,0,6,0,0,0,0,6,06_sd15_ui_loop_CN [validi 6]
+06b_sd15_CN_lora,0,6,0,0,0,0,6,06b_sd15_CN_lora [validi 6]
+07_sdxl_CN,0,3,3,0,0,0,6,07_sdxl_CN [validi 6]
+07_sdxl_ui_loop_CN,0,5,1,0,0,0,6,07_sdxl_ui_loop_CN [validi 6]
+07b_sdxl_CN_lora,1,5,0,0,0,0,6,07b_sdxl_CN_lora [validi 6]
+runs_openai,1,3,0,0,0,0,4,runs_openai [validi 4]

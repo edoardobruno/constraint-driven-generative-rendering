@@ -1,0 +1,252 @@
+{
+  "linen ivory": [
+    234,
+    226,
+    210
+  ],
+  "linen beige": [
+    214,
+    198,
+    174
+  ],
+  "linen greige": [
+    188,
+    176,
+    160
+  ],
+  "linen taupe": [
+    166,
+    150,
+    132
+  ],
+  "linen dove grey": [
+    166,
+    166,
+    166
+  ],
+  "linen charcoal": [
+    82,
+    82,
+    82
+  ],
+  "cotton off white": [
+    236,
+    232,
+    224
+  ],
+  "cotton sand": [
+    210,
+    194,
+    164
+  ],
+  "cotton camel": [
+    190,
+    156,
+    112
+  ],
+  "cotton terracotta": [
+    183,
+    108,
+    82
+  ],
+  "cotton olive": [
+    126,
+    136,
+    92
+  ],
+  "cotton sage": [
+    160,
+    176,
+    150
+  ],
+  "cotton dusty blue": [
+    126,
+    146,
+    170
+  ],
+  "cotton navy": [
+    52,
+    66,
+    104
+  ],
+  "cotton burgundy": [
+    120,
+    48,
+    68
+  ],
+  "cotton black": [
+    28,
+    28,
+    30
+  ],
+  "velvet ivory": [
+    230,
+    222,
+    204
+  ],
+  "velvet champagne": [
+    214,
+    188,
+    148
+  ],
+  "velvet blush": [
+    210,
+    158,
+    164
+  ],
+  "velvet rose": [
+    190,
+    122,
+    136
+  ],
+  "velvet rust": [
+    164,
+    88,
+    62
+  ],
+  "velvet emerald": [
+    58,
+    112,
+    88
+  ],
+  "velvet teal": [
+    48,
+    112,
+    120
+  ],
+  "velvet royal blue": [
+    44,
+    72,
+    146
+  ],
+  "velvet midnight": [
+    36,
+    42,
+    74
+  ],
+  "velvet plum": [
+    90,
+    60,
+    100
+  ],
+  "velvet charcoal": [
+    68,
+    68,
+    72
+  ],
+  "velvet black": [
+    24,
+    24,
+    26
+  ],
+  "boucle cream": [
+    236,
+    230,
+    214
+  ],
+  "boucle oatmeal": [
+    220,
+    206,
+    182
+  ],
+  "boucle sand": [
+    206,
+    190,
+    164
+  ],
+  "boucle taupe": [
+    170,
+    154,
+    136
+  ],
+  "boucle warm grey": [
+    170,
+    166,
+    158
+  ],
+  "boucle cool grey": [
+    156,
+    160,
+    166
+  ],
+  "boucle charcoal": [
+    88,
+    88,
+    92
+  ],
+  "chenille ivory": [
+    232,
+    224,
+    210
+  ],
+  "chenille beige": [
+    212,
+    194,
+    168
+  ],
+  "chenille taupe": [
+    164,
+    146,
+    128
+  ],
+  "chenille olive": [
+    116,
+    126,
+    90
+  ],
+  "chenille steel blue": [
+    104,
+    124,
+    150
+  ],
+  "chenille graphite": [
+    86,
+    90,
+    96
+  ],
+  "wool light grey": [
+    198,
+    198,
+    198
+  ],
+  "wool mid grey": [
+    150,
+    150,
+    152
+  ],
+  "wool dark grey": [
+    98,
+    100,
+    104
+  ],
+  "wool mocha": [
+    134,
+    112,
+    92
+  ],
+  "wool chestnut": [
+    120,
+    90,
+    72
+  ],
+  "performance fabric pearl": [
+    226,
+    222,
+    214
+  ],
+  "performance fabric stone": [
+    176,
+    172,
+    164
+  ],
+  "performance fabric smoke": [
+    126,
+    128,
+    132
+  ],
+  "performance fabric ink": [
+    56,
+    60,
+    70
+  ]
+}

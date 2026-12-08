@@ -1,0 +1,61 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'edit è confinato esclusivamente alla parete sinistra del soggiorno, come definito dalla maschera di inpainting; nessuna estensione visibile verso altri piani o elementi architettonici.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 5,
+      "rationale": "Tutti gli elementi strutturali, incluse travi, colonne, pavimenti e mobili, mantengono le loro proporzioni e posizioni relative senza deformazioni globali o distorsioni geometriche.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 2,
+      "rationale": "Sono presenti sbordamenti cromatici evidenti sul bordo inferiore della parete editata, che si estendono verso il pavimento e creano un effetto di bleeding visibile; la transizione non è pulita né integrata con il contesto circostante.",
+      "failure_flag": true
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 3,
+      "rationale": "Il colore rosso crudo è stato applicato correttamente sulla parete target, ma presenta leggera deviazione tonale rispetto al target RGB [180,30,30], con un'acquolina di saturazione più elevata che crea un contrasto non omogeneo con l'illuminazione ambientale.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 3,
+      "rationale": "La superficie appare uniforme e priva di texture microscopica, ma non ci sono segni di ingrandimento o riduzione anomala; tuttavia, la mancanza di grana o pattern coerenzi l'aspetto plastico e non fotorealistico del muro.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 3,
+      "rationale": "L'immagine mantiene un rendering coerente in termini di illuminazione e ombre, ma il colore fortemente saturo sulla parete genera una discontinuità visiva che compromette l'effetto di fotorealtà e la plausibilità complessiva.",
+      "failure_flag": false
+    }
+  ],
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita.",
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "L'edit è localizzato correttamente ma presenta sbordamenti cromatici ai bordi che ne compromettono l'integrazione. La correttezza cromatica è parziale, mentre la credibilità archviz è ridotta a causa dell'assenza di microstrutture realistici e dell'eccesso di saturazione. La struttura architettonica rimane invariata.",
+  "main_strengths": [
+    "Preservazione completa degli elementi strutturali e proporzioni geometriche"
+  ],
+  "main_weaknesses": [
+    "Bleeding cromatico ai bordi e mancanza di texture microstrutturale"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Output stabile ma con artefatti di compositing visibili sui bordi.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "flattened",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "near_target"
+}

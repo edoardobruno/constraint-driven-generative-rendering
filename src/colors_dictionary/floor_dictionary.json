@@ -1,0 +1,252 @@
+{
+  "oak natural": [
+    168,
+    132,
+    92
+  ],
+  "white oak": [
+    186,
+    156,
+    120
+  ],
+  "red oak": [
+    156,
+    108,
+    78
+  ],
+  "walnut natural": [
+    112,
+    78,
+    58
+  ],
+  "dark walnut": [
+    86,
+    58,
+    43
+  ],
+  "maple natural": [
+    201,
+    170,
+    126
+  ],
+  "cherry wood": [
+    163,
+    97,
+    72
+  ],
+  "ash wood": [
+    188,
+    160,
+    128
+  ],
+  "beech wood": [
+    196,
+    150,
+    104
+  ],
+  "birch wood": [
+    214,
+    190,
+    148
+  ],
+  "pine wood": [
+    201,
+    171,
+    110
+  ],
+  "cedar wood": [
+    148,
+    92,
+    64
+  ],
+  "teak wood": [
+    147,
+    110,
+    74
+  ],
+  "mahogany wood": [
+    115,
+    66,
+    54
+  ],
+  "hickory wood": [
+    171,
+    128,
+    92
+  ],
+  "acacia wood": [
+    140,
+    98,
+    70
+  ],
+  "chestnut wood": [
+    127,
+    90,
+    66
+  ],
+  "reclaimed oak": [
+    150,
+    120,
+    92
+  ],
+  "smoked oak": [
+    96,
+    76,
+    60
+  ],
+  "bamboo natural": [
+    194,
+    170,
+    120
+  ],
+  "bamboo carbonized": [
+    140,
+    108,
+    72
+  ],
+  "cork natural": [
+    182,
+    142,
+    98
+  ],
+  "cork dark": [
+    130,
+    98,
+    70
+  ],
+  "parquet herringbone oak": [
+    170,
+    134,
+    94
+  ],
+  "parquet herringbone walnut": [
+    108,
+    76,
+    58
+  ],
+  "parquet chevron oak": [
+    176,
+    140,
+    100
+  ],
+  "parquet chevron smoked oak": [
+    92,
+    72,
+    58
+  ],
+  "laminate oak": [
+    180,
+    146,
+    106
+  ],
+  "laminate walnut": [
+    102,
+    74,
+    58
+  ],
+  "laminate concrete grey": [
+    138,
+    138,
+    138
+  ],
+  "vinyl wood oak": [
+    172,
+    138,
+    102
+  ],
+  "vinyl stone grey": [
+    142,
+    144,
+    146
+  ],
+  "lvt beige stone": [
+    188,
+    170,
+    148
+  ],
+  "terrazzo white": [
+    224,
+    221,
+    214
+  ],
+  "terrazzo grey": [
+    168,
+    168,
+    166
+  ],
+  "polished concrete light": [
+    196,
+    196,
+    194
+  ],
+  "polished concrete dark": [
+    103,
+    103,
+    103
+  ],
+  "microcement warm grey": [
+    160,
+    154,
+    146
+  ],
+  "microcement cool grey": [
+    148,
+    152,
+    158
+  ],
+  "travertine ivory": [
+    222,
+    210,
+    188
+  ],
+  "travertine walnut": [
+    168,
+    144,
+    116
+  ],
+  "marble carrara": [
+    226,
+    226,
+    228
+  ],
+  "marble calacatta": [
+    238,
+    234,
+    224
+  ],
+  "marble nero marquina": [
+    40,
+    40,
+    44
+  ],
+  "slate charcoal": [
+    82,
+    86,
+    92
+  ],
+  "limestone beige": [
+    208,
+    196,
+    174
+  ],
+  "sandstone warm": [
+    198,
+    168,
+    132
+  ],
+  "granite salt pepper": [
+    156,
+    156,
+    158
+  ],
+  "granite black": [
+    48,
+    48,
+    50
+  ],
+  "porcelain tile concrete": [
+    150,
+    150,
+    152
+  ]
+}

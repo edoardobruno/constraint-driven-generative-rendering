@@ -1,0 +1,63 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'edit è confinato esclusivamente nella regione wall specificata dalla maschera binaria, senza alcuna estensione visibile verso elementi estranei come cornici, porte o soffitti.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 5,
+      "rationale": "Tutti gli elementi architettonici fuori dalla regione editata mantengono la loro forma, proporzione e relazione spaziale originale, senza deformazioni o alterazioni strutturali.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 4,
+      "rationale": "I bordi dell'edit mostrano una transizione quasi impercettibile con le superfici adiacenti, con assenza di bleeding o aloni cromatici che compromettano l'integrazione visiva.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 3,
+      "rationale": "La tonalità beige taupe applicata è coerente con il valore RGB target [195,175,155], ma presenta una leggera saturazione anomala rispetto alla luce ambientale che potrebbe essere interpretata come variazione di illuminazione locale piuttosto che errore cromatico.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 5,
+      "rationale": "La superficie mantiene una microstruttura coerente con il materiale murario originale, con gradiente di luce naturale che suggerisce illuminazione ambientale uniforme e assenza di texture ingrandite o degradate.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 4,
+      "rationale": "L'immagine mantiene l'equilibrio cromatico e la coerenza delle ombre e riflessi globali, conferendo un'immagine fotorealistica plausibile anche se con una deviazione marginale nella saturazione cromatica della parete.",
+      "failure_flag": false
+    }
+  ],
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "L'editing è accuratamente localizzato e la struttura architettonica rimane integra. La coerenza cromatica presenta una deviazione marginale interpretabile come variazione locale di illuminazione. La superficie mantiene microstruttura plausibile e la credibilità archviz complessiva è buona ma richiede controllo sull'equilibrio cromatico.",
+  "main_strengths": [
+    "Integrità strutturale e localizzazione precisa dell'edit",
+    "Microstruttura e lighting coerenti con il contesto archviz"
+  ],
+  "main_weaknesses": [
+    "Saturazione cromatica non perfettamente allineata al target RGB",
+    "Leggero bias percepito nel tono della parete"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Editing ben localizzato con integrazione visiva fluida.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "near_target",
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita."
+}

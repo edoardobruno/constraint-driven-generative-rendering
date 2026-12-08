@@ -1,0 +1,11 @@
+family_id,family_name,group_kind,primary_metric,direction,count_cases,count_valid,count_null,valid_ratio,metric_mean,metric_median,metric_std,metric_min,metric_max,source_group,display_model_label,variant_name,condition_name,source_turn_mode,source_run_mode,rank
+M2,Protected region preservation,source_model_variant_condition,protect_changed_ratio,asc,2,2,0,1.0,0.0,0.0,0.0,0.0,0.0,runs,06_sd15_CN,run_0001,condc01,<missing>,masked_inpaint,1
+M2,Protected region preservation,source_model_variant_condition,protect_changed_ratio,asc,2,2,0,1.0,0.0,0.0,0.0,0.0,0.0,runs,06_sd15_CN,run_0001,condc02,<missing>,masked_inpaint,2
+M2,Protected region preservation,source_model_variant_condition,protect_changed_ratio,asc,2,2,0,1.0,0.0,0.0,0.0,0.0,0.0,runs,06_sd15_CN,run_0001,condc03,<missing>,masked_inpaint,3
+M2,Protected region preservation,source_model_variant_condition,protect_changed_ratio,asc,2,2,0,1.0,0.0,0.0,0.0,0.0,0.0,runs,06_sd15_ui_loop_CN,run_0001,condc01,<missing>,masked_inpaint,4
+M2,Protected region preservation,source_model_variant_condition,protect_changed_ratio,asc,2,2,0,1.0,0.0,0.0,0.0,0.0,0.0,runs,06_sd15_ui_loop_CN,run_0001,condc02,<missing>,masked_inpaint,5
+M2,Protected region preservation,source_model_variant_condition,protect_changed_ratio,asc,2,2,0,1.0,0.0,0.0,0.0,0.0,0.0,runs,06_sd15_ui_loop_CN,run_0001,condc03,<missing>,masked_inpaint,6
+M2,Protected region preservation,source_model_variant_condition,protect_changed_ratio,asc,1,1,0,1.0,0.0,0.0,,0.0,0.0,runs,06b_sd15_CN_lora,run_0001,c01,<missing>,masked_inpaint,7
+M2,Protected region preservation,source_model_variant_condition,protect_changed_ratio,asc,1,1,0,1.0,0.0,0.0,,0.0,0.0,runs,06b_sd15_CN_lora,run_0001,c01_croma,<missing>,masked_inpaint,8
+M2,Protected region preservation,source_model_variant_condition,protect_changed_ratio,asc,1,1,0,1.0,0.0,0.0,,0.0,0.0,runs,06b_sd15_CN_lora,run_0001,c02,<missing>,masked_inpaint,9
+M2,Protected region preservation,source_model_variant_condition,protect_changed_ratio,asc,1,1,0,1.0,0.0,0.0,,0.0,0.0,runs,06b_sd15_CN_lora,run_0001,c02_croma,<missing>,masked_inpaint,10

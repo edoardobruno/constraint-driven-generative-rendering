@@ -1,0 +1,94 @@
+{
+  "item_id": "render_01|render_01__cam_01__material_walls_v1__layer|openai_run|runs_openai|run_openai_002|output/render_01_out/runs_openai/run_openai_002/gpt-image-1_output.png",
+  "short_item_id": "it_0040_ca7c8eb3e0",
+  "qwen3vl_generation_profile": "sampled_qwen_recommended",
+  "mask_inclusion_mode": "auto",
+  "mask_reference_used": true,
+  "mask_reference_reason": "mask_loaded",
+  "mask_reference_path": "output/render_01_out/dataset_v1/mask_edit.png",
+  "qwen3vl_inference_path_used": "official_one_pass",
+  "qwen3vl_inference_diagnostics": {
+    "qwen3vl_inference_path_used": "official_one_pass",
+    "qwen3vl_inference_path_priority": [
+      "official_one_pass",
+      "compatibility_two_stage_fallback"
+    ],
+    "primary_inference_attempted": true,
+    "primary_inference_error": null,
+    "fallback_reason": null,
+    "fallback_exception_type": null,
+    "message_normalization_applied": false,
+    "message_normalization_notes": [],
+    "generation_kwargs_adjustment": "presence_penalty_removed_after_runtime_error"
+  },
+  "qwen3vl_repair_inference_path_used": null,
+  "qwen3vl_repair_inference_diagnostics": {},
+  "direct_parse_mode": "parsed_direct",
+  "direct_parse_error": null,
+  "direct_parsed_payload": {
+    "criteria": [
+      {
+        "criterion_id": "J1",
+        "criterion_name": "Localizzazione percettiva dell'edit",
+        "score": 5,
+        "rationale": "L'edit è confinato esclusivamente alle pareti identificate dalla maschera, senza alcuna estensione verso elementi non autorizzati come soffitto o mobili.",
+        "failure_flag": false
+      },
+      {
+        "criterion_id": "J2",
+        "criterion_name": "Preservazione strutturale globale",
+        "score": 5,
+        "rationale": "Tutte le strutture architettoniche, incluse travi, colonne e pavimenti, mantengono le loro proporzioni e geometrie originali senza deformazioni.",
+        "failure_flag": false
+      },
+      {
+        "criterion_id": "J3",
+        "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+        "score": 3,
+        "rationale": "Sono presenti lievi aloni cromatici sui bordi delle pareti, che suggeriscono blending non perfetto, ma non si osserva bleeding strutturale.",
+        "failure_flag": false
+      },
+      {
+        "criterion_id": "J4",
+        "criterion_name": "Correttezza cromatica percettiva",
+        "score": 4,
+        "rationale": "Il colore rosso ciliegia è applicato uniformemente sulle pareti, con leggera deviazione tonale rispetto alla definizione RGB target, ma coerente con l'illuminazione ambientale.",
+        "failure_flag": false
+      },
+      {
+        "criterion_id": "J5",
+        "criterion_name": "Plausibilita superficiale e microstrutturale",
+        "score": 4,
+        "rationale": "La texture muraria presenta un gradiente di luce coerente e variazioni tonali naturali, senza ingrandimento o compressione anomala della microstruttura.",
+        "failure_flag": false
+      },
+      {
+        "criterion_id": "J6",
+        "criterion_name": "Credibilita professionale archviz complessiva",
+        "score": 4,
+        "rationale": "L'immagine mantiene plausibilità fisica con ombre, riflessi e illuminazione coerenti, sebbene l'editing cromatico mostri una lieve discrepanza tonale rispetto all'ambiente.",
+        "failure_flag": false
+      }
+    ],
+    "overall_band": "acceptable_with_issues",
+    "executive_summary": "L'editing del colore delle pareti è correttamente localizzato e rispetta la geometria originale. La coerenza cromatica e la credibilità archviz sono parzialmente compromesse da aloni ai bordi e leggera deviazione tonale. La struttura globale rimane impeccabile.",
+    "main_strengths": [
+      "Preservazione geometrica e composizione architettonica completa",
+      "Gradiente di luce coerente sulla superficie editata"
+    ],
+    "main_weaknesses": [
+      "Aloni cromatici ai bordi delle pareti",
+      "Leggera deviazione cromatica rispetto al target"
+    ],
+    "critical_failures": [],
+    "presentation_reason": "Editing cromatico accurato con integrazione strutturale solida.",
+    "recommended_use": "needs_manual_review",
+    "texture_preservation_status": "preserved",
+    "lighting_consistency_status": "consistent",
+    "attribute_fidelity_status": "near_target",
+    "global_notes": "Campo legacy mantenuto per retrocompatibilita."
+  },
+  "repair_parse_mode": "not_executed",
+  "repair_parse_error": null,
+  "repair_parsed_payload": null
+}

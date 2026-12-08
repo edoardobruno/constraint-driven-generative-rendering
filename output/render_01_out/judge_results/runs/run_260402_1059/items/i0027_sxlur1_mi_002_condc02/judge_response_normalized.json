@@ -1,0 +1,65 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'area editata corrisponde perfettamente alla maschera binaria fornita, senza estensioni o omissioni visibili nelle zone di transizione.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 5,
+      "rationale": "Tutti gli elementi architettonici fuori dalla maschera rimangono inalterati, inclusi soffitto, travi, pavimenti e mobili.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 2,
+      "rationale": "Sono evidenti sbordamenti cromatici sui bordi delle pareti, con blending insufficiente che genera aloni e discontinuità visiva tra parete ed elementi adiacenti.",
+      "failure_flag": true
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 3,
+      "rationale": "Il colore rosso è applicato con saturazione corretta, ma presenta variazioni tonali non uniformi rispetto al target RGB [180,30,30], con leggera tendenza a un rosa-arancio nei punti illuminati.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 3,
+      "rationale": "La superficie mantiene una grana uniforme e coerente con la luce ambientale, senza ingrandimenti o deformazioni di texture, ma manca di profondità tonale naturale per una parete pitturata.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 3,
+      "rationale": "L'illuminazione globale è coerente e i riflessi sugli oggetti mantengono plausibilità, ma l'integrazione cromatica difetta di precisione, compromettendo l'effetto fotografico richiesto.",
+      "failure_flag": false
+    }
+  ],
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita.",
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "L'editing ha collocato correttamente la regione target, ma la integrazione ai bordi è compromessa da aloni cromatici. La fedeltà cromatica è parziale, mentre la microstruttura e la luce mantengono coerenza. La resa archviz è accettabile ma non professionale per uso pubblicitario.",
+  "main_strengths": [
+    "Localizzazione precisa dell'editing",
+    "Preservazione strutturale completa",
+    "Coerenza luminosa globale"
+  ],
+  "main_weaknesses": [
+    "Bleeding cromatico sui bordi",
+    "Deviazione cromatica non plausibile",
+    "Mancanza di gradiente tonale realistico"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Edit preciso ma con aloni sui bordi critici.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "near_target"
+}

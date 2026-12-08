@@ -1,0 +1,2988 @@
+{
+  "schema_version": "cryptomatte_node_name_merge_v2",
+  "created_at": "2026-03-28T19:50:44",
+  "input": {
+    "node_name_dir": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name",
+    "node_name_with_hierarchy_dir": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy"
+  },
+  "output_dir": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge",
+  "stats": {
+    "files_in_total": 370,
+    "files_in_node_name": 185,
+    "files_in_node_name_with_hierarchy": 185,
+    "groups_total": 34,
+    "files_out_written": 34,
+    "files_out_skipped_constant": 0,
+    "skip_constant_masks": false
+  },
+  "grouping_rules": {
+    "node_name": "Remove trailing digits only. Example: sofa014 becomes sofa",
+    "node_name_with_hierarchy": "Split by underscore; normalize each token by removing trailing digits; if all bases match use that base; otherwise choose last base and mark ambiguous",
+    "strip_leading_dots_underscores": true,
+    "regex_trailing_digits": "^(.*?)(\\d+)$",
+    "merge_op": "pixelwise_max"
+  },
+  "ambiguous_hierarchy_cases": [
+    {
+      "group_key": "beams",
+      "notes": [
+        "ambiguous_hierarchy_bases=['beams', 'ceiling']; chosen_last=beams"
+      ],
+      "sources": [
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams000",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams000.png"
+        }
+      ]
+    },
+    {
+      "group_key": "external",
+      "notes": [
+        "ambiguous_hierarchy_bases=['external', 'floor']; chosen_last=external",
+        "ambiguous_hierarchy_bases=['external', 'wall']; chosen_last=external"
+      ],
+      "sources": [
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "floor_external000",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/floor_external000.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "floor_external001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/floor_external001.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "wall_external001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/wall_external001.png"
+        }
+      ]
+    },
+    {
+      "group_key": "frame",
+      "notes": [
+        "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+      ],
+      "sources": [
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame000",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame000.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame001.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame002",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame002.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame003",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame003.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame004",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame004.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame006",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame006.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame007",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame007.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame008",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame008.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame009",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame009.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame010",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame010.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame011",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame011.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame012",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame012.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame013",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame013.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame014",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame014.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame015",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame015.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame016",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame016.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame017",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame017.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame018",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame018.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame019",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame019.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame020",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame020.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame021",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame021.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame022",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame022.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame023",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame023.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame024",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame024.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame025",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame025.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame026",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame026.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame038",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame038.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame039",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame039.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame040",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame040.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame041",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame041.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame042",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame042.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame043",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame043.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame044",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame044.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame045",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame045.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame046",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame046.png"
+        }
+      ]
+    },
+    {
+      "group_key": "pouff",
+      "notes": [
+        "ambiguous_hierarchy_bases=['pouff', 'stool']; chosen_last=pouff"
+      ],
+      "sources": [
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "stool_pouff000_stool_pouff001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/stool_pouff000_stool_pouff001.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "stool_pouff000_stool_pouff002",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/stool_pouff000_stool_pouff002.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "stool_pouff000_stool_pouff003",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/stool_pouff000_stool_pouff003.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "stool_pouff000_stool_pouff004",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/stool_pouff000_stool_pouff004.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "stool_pouff000_stool_pouff005",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/stool_pouff000_stool_pouff005.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "stool_pouff011_stool_pouff006",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/stool_pouff011_stool_pouff006.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "stool_pouff011_stool_pouff007",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/stool_pouff011_stool_pouff007.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "stool_pouff011_stool_pouff008",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/stool_pouff011_stool_pouff008.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "stool_pouff011_stool_pouff009",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/stool_pouff011_stool_pouff009.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "stool_pouff011_stool_pouff010",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/stool_pouff011_stool_pouff010.png"
+        }
+      ]
+    },
+    {
+      "group_key": "rod",
+      "notes": [
+        "ambiguous_hierarchy_bases=['curtain', 'rod']; chosen_last=rod"
+      ],
+      "sources": [
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "curtain_rod001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/curtain_rod001.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "curtain_rod002",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/curtain_rod002.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "curtain_rod003",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/curtain_rod003.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "curtain_rod005",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/curtain_rod005.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "curtain_rod006",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/curtain_rod006.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "curtain_rod007",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/curtain_rod007.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "curtain_rod012",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/curtain_rod012.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "curtain_rod013",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/curtain_rod013.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "curtain_rod014",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/curtain_rod014.png"
+        }
+      ]
+    },
+    {
+      "group_key": "secondary",
+      "notes": [
+        "ambiguous_hierarchy_bases=['beams', 'ceiling', 'secondary']; chosen_last=secondary"
+      ],
+      "sources": [
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_secondary001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_secondary001.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_secondary003",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_secondary003.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_secondary004",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_secondary004.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_secondary006",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_secondary006.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_secondary007",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_secondary007.png"
+        }
+      ]
+    },
+    {
+      "group_key": "skirting",
+      "notes": [
+        "ambiguous_hierarchy_bases=['skirting', 'wall']; chosen_last=skirting"
+      ],
+      "sources": [
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "wall_skirting",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/wall_skirting.png"
+        }
+      ]
+    },
+    {
+      "group_key": "staves",
+      "notes": [
+        "ambiguous_hierarchy_bases=['ceiling', 'staves']; chosen_last=staves"
+      ],
+      "sources": [
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_staves003",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_staves003.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_staves004",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_staves004.png"
+        }
+      ]
+    },
+    {
+      "group_key": "table",
+      "notes": [
+        "ambiguous_hierarchy_bases=['coffee', 'table']; chosen_last=table"
+      ],
+      "sources": [
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "coffee_table003_coffee_table001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/coffee_table003_coffee_table001.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "coffee_table003_coffee_table002",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/coffee_table003_coffee_table002.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "coffee_table003_coffee_table008",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/coffee_table003_coffee_table008.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "coffee_table013_coffee_table009",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/coffee_table013_coffee_table009.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "coffee_table013_coffee_table010",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/coffee_table013_coffee_table010.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "coffee_table013_coffee_table011",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/coffee_table013_coffee_table011.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "coffee_table013_coffee_table012",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/coffee_table013_coffee_table012.png"
+        }
+      ]
+    },
+    {
+      "group_key": "tertiary",
+      "notes": [
+        "ambiguous_hierarchy_bases=['beams', 'ceiling', 'tertiary']; chosen_last=tertiary"
+      ],
+      "sources": [
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_tertiary000",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_tertiary000.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_tertiary001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_tertiary001.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_tertiary002",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_tertiary002.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_tertiary003",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_tertiary003.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_tertiary004",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_tertiary004.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_tertiary005",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_tertiary005.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_tertiary023",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_tertiary023.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_tertiary024",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_tertiary024.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_tertiary025",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_tertiary025.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_tertiary026",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_tertiary026.png"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_tertiary033",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_tertiary033.png"
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "group_key": "armchair",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/armchair.png",
+      "sources": [
+        {
+          "source": "node_name",
+          "stem": "armchair001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/armchair001.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "armchair002",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/armchair002.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "armchair005",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/armchair005.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "armchair006",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/armchair006.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "armchair001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/armchair001.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "armchair002",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/armchair002.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "armchair005",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/armchair005.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "armchair006",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/armchair006.png",
+          "note": null
+        }
+      ],
+      "merged_sources_count": 8
+    },
+    {
+      "group_key": "background",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/background.png",
+      "sources": [
+        {
+          "source": "node_name",
+          "stem": "background",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/background.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "background",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/background.png",
+          "note": null
+        }
+      ],
+      "merged_sources_count": 2
+    },
+    {
+      "group_key": "beams",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/beams.png",
+      "sources": [
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams000",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams000.png",
+          "note": "ambiguous_hierarchy_bases=['beams', 'ceiling']; chosen_last=beams"
+        }
+      ],
+      "merged_sources_count": 1
+    },
+    {
+      "group_key": "cabinet",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/cabinet.png",
+      "sources": [
+        {
+          "source": "node_name",
+          "stem": "cabinet000",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/cabinet000.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "cabinet003",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/cabinet003.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "cabinet004",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/cabinet004.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "cabinet006",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/cabinet006.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "cabinet013",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/cabinet013.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "cabinet001_cabinet000",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/cabinet001_cabinet000.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "cabinet001_cabinet003",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/cabinet001_cabinet003.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "cabinet001_cabinet004",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/cabinet001_cabinet004.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "cabinet001_cabinet006",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/cabinet001_cabinet006.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "cabinet001_cabinet013",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/cabinet001_cabinet013.png",
+          "note": null
+        }
+      ],
+      "merged_sources_count": 10
+    },
+    {
+      "group_key": "ceiling_beams",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/ceiling_beams.png",
+      "sources": [
+        {
+          "source": "node_name",
+          "stem": "ceiling_beams000",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/ceiling_beams000.png",
+          "note": null
+        }
+      ],
+      "merged_sources_count": 1
+    },
+    {
+      "group_key": "ceiling_beams_secondary",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/ceiling_beams_secondary.png",
+      "sources": [
+        {
+          "source": "node_name",
+          "stem": "ceiling_beams_secondary001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/ceiling_beams_secondary001.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "ceiling_beams_secondary003",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/ceiling_beams_secondary003.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "ceiling_beams_secondary004",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/ceiling_beams_secondary004.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "ceiling_beams_secondary006",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/ceiling_beams_secondary006.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "ceiling_beams_secondary007",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/ceiling_beams_secondary007.png",
+          "note": null
+        }
+      ],
+      "merged_sources_count": 5
+    },
+    {
+      "group_key": "ceiling_beams_tertiary",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/ceiling_beams_tertiary.png",
+      "sources": [
+        {
+          "source": "node_name",
+          "stem": "ceiling_beams_tertiary000",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/ceiling_beams_tertiary000.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "ceiling_beams_tertiary001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/ceiling_beams_tertiary001.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "ceiling_beams_tertiary002",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/ceiling_beams_tertiary002.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "ceiling_beams_tertiary003",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/ceiling_beams_tertiary003.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "ceiling_beams_tertiary004",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/ceiling_beams_tertiary004.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "ceiling_beams_tertiary005",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/ceiling_beams_tertiary005.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "ceiling_beams_tertiary023",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/ceiling_beams_tertiary023.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "ceiling_beams_tertiary024",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/ceiling_beams_tertiary024.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "ceiling_beams_tertiary025",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/ceiling_beams_tertiary025.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "ceiling_beams_tertiary026",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/ceiling_beams_tertiary026.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "ceiling_beams_tertiary033",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/ceiling_beams_tertiary033.png",
+          "note": null
+        }
+      ],
+      "merged_sources_count": 11
+    },
+    {
+      "group_key": "ceiling_staves",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/ceiling_staves.png",
+      "sources": [
+        {
+          "source": "node_name",
+          "stem": "ceiling_staves003",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/ceiling_staves003.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "ceiling_staves004",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/ceiling_staves004.png",
+          "note": null
+        }
+      ],
+      "merged_sources_count": 2
+    },
+    {
+      "group_key": "coffee_table",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/coffee_table.png",
+      "sources": [
+        {
+          "source": "node_name",
+          "stem": "coffee_table001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/coffee_table001.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "coffee_table002",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/coffee_table002.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "coffee_table008",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/coffee_table008.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "coffee_table009",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/coffee_table009.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "coffee_table010",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/coffee_table010.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "coffee_table011",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/coffee_table011.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "coffee_table012",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/coffee_table012.png",
+          "note": null
+        }
+      ],
+      "merged_sources_count": 7
+    },
+    {
+      "group_key": "column",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/column.png",
+      "sources": [
+        {
+          "source": "node_name",
+          "stem": "column000",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/column000.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "column001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/column001.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "column000",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/column000.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "column001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/column001.png",
+          "note": null
+        }
+      ],
+      "merged_sources_count": 4
+    },
+    {
+      "group_key": "curtain",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/curtain.png",
+      "sources": [
+        {
+          "source": "node_name",
+          "stem": "curtain005",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/curtain005.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "curtain006",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/curtain006.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "curtain007",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/curtain007.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "curtain008",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/curtain008.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "curtain005",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/curtain005.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "curtain006",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/curtain006.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "curtain007",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/curtain007.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "curtain008",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/curtain008.png",
+          "note": null
+        }
+      ],
+      "merged_sources_count": 8
+    },
+    {
+      "group_key": "curtain_rod",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/curtain_rod.png",
+      "sources": [
+        {
+          "source": "node_name",
+          "stem": "curtain_rod001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/curtain_rod001.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "curtain_rod002",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/curtain_rod002.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "curtain_rod003",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/curtain_rod003.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "curtain_rod005",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/curtain_rod005.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "curtain_rod006",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/curtain_rod006.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "curtain_rod007",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/curtain_rod007.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "curtain_rod012",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/curtain_rod012.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "curtain_rod013",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/curtain_rod013.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "curtain_rod014",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/curtain_rod014.png",
+          "note": null
+        }
+      ],
+      "merged_sources_count": 9
+    },
+    {
+      "group_key": "external",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/external.png",
+      "sources": [
+        {
+          "source": "node_name",
+          "stem": "external019",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/external019.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "external020",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/external020.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "external021",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/external021.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "external022",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/external022.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "external025",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/external025.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "external026",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/external026.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "external032",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/external032.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "external033",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/external033.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "external034",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/external034.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "external019",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/external019.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "external020",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/external020.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "external021",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/external021.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "external022",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/external022.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "external025",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/external025.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "external026",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/external026.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "external032",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/external032.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "external033",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/external033.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "external034",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/external034.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "floor_external000",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/floor_external000.png",
+          "note": "ambiguous_hierarchy_bases=['external', 'floor']; chosen_last=external"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "floor_external001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/floor_external001.png",
+          "note": "ambiguous_hierarchy_bases=['external', 'floor']; chosen_last=external"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "wall_external001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/wall_external001.png",
+          "note": "ambiguous_hierarchy_bases=['external', 'wall']; chosen_last=external"
+        }
+      ],
+      "merged_sources_count": 21
+    },
+    {
+      "group_key": "floor",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/floor.png",
+      "sources": [
+        {
+          "source": "node_name",
+          "stem": "floor000",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/floor000.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "floor001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/floor001.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "floor005",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/floor005.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "floor007",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/floor007.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "floor000",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/floor000.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "floor001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/floor001.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "floor005",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/floor005.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "floor007",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/floor007.png",
+          "note": null
+        }
+      ],
+      "merged_sources_count": 8
+    },
+    {
+      "group_key": "floor_external",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/floor_external.png",
+      "sources": [
+        {
+          "source": "node_name",
+          "stem": "floor_external000",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/floor_external000.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "floor_external001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/floor_external001.png",
+          "note": null
+        }
+      ],
+      "merged_sources_count": 2
+    },
+    {
+      "group_key": "frame",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/frame.png",
+      "sources": [
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame000",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame000.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame001.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame002",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame002.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame003",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame003.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame004",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame004.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame006",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame006.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame007",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame007.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame008",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame008.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame009",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame009.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame010",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame010.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame011",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame011.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame012",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame012.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame013",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame013.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame014",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame014.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame015",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame015.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame016",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame016.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame017",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame017.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame018",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame018.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame019",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame019.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame020",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame020.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame021",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame021.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame022",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame022.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame023",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame023.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame024",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame024.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame025",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame025.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame026",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame026.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame038",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame038.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame039",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame039.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame040",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame040.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame041",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame041.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame042",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame042.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame043",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame043.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame044",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame044.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame045",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame045.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "windoepane_frame046",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/windoepane_frame046.png",
+          "note": "ambiguous_hierarchy_bases=['frame', 'windoepane']; chosen_last=frame"
+        }
+      ],
+      "merged_sources_count": 35
+    },
+    {
+      "group_key": "glass",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/glass.png",
+      "sources": [
+        {
+          "source": "node_name",
+          "stem": "glass000",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/glass000.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "glass001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/glass001.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "glass002",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/glass002.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "glass004",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/glass004.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "glass000",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/glass000.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "glass001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/glass001.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "glass002",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/glass002.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "glass004",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/glass004.png",
+          "note": null
+        }
+      ],
+      "merged_sources_count": 8
+    },
+    {
+      "group_key": "lamp",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/lamp.png",
+      "sources": [
+        {
+          "source": "node_name",
+          "stem": "lamp001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/lamp001.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "lamp002",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/lamp002.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "lamp003",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/lamp003.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "lamp004",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/lamp004.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "lamp005",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/lamp005.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "lamp007",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/lamp007.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "lamp009",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/lamp009.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "lamp010",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/lamp010.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "lamp011",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/lamp011.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "lamp012",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/lamp012.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "lamp013",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/lamp013.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "lamp015",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/lamp015.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "lamp016",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/lamp016.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "lamp019",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/lamp019.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "lamp027",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/lamp027.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "lamp028",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/lamp028.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "lamp029",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/lamp029.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "lamp030",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/lamp030.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "lamp031",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/lamp031.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "lamp000_lamp001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/lamp000_lamp001.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "lamp000_lamp002",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/lamp000_lamp002.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "lamp000_lamp003",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/lamp000_lamp003.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "lamp000_lamp004",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/lamp000_lamp004.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "lamp000_lamp005",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/lamp000_lamp005.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "lamp006_lamp007",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/lamp006_lamp007.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "lamp006_lamp009",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/lamp006_lamp009.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "lamp006_lamp010",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/lamp006_lamp010.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "lamp006_lamp011",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/lamp006_lamp011.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "lamp006_lamp012",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/lamp006_lamp012.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "lamp006_lamp013",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/lamp006_lamp013.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "lamp006_lamp015",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/lamp006_lamp015.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "lamp006_lamp016",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/lamp006_lamp016.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "lamp006_lamp019",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/lamp006_lamp019.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "lamp026_lamp027",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/lamp026_lamp027.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "lamp026_lamp028",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/lamp026_lamp028.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "lamp026_lamp029",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/lamp026_lamp029.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "lamp026_lamp030",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/lamp026_lamp030.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "lamp026_lamp031",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/lamp026_lamp031.png",
+          "note": null
+        }
+      ],
+      "merged_sources_count": 38
+    },
+    {
+      "group_key": "painting",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/painting.png",
+      "sources": [
+        {
+          "source": "node_name",
+          "stem": "painting000",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/painting000.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "painting001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/painting001.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "painting002_painting000",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/painting002_painting000.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "painting002_painting001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/painting002_painting001.png",
+          "note": null
+        }
+      ],
+      "merged_sources_count": 4
+    },
+    {
+      "group_key": "pillow",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/pillow.png",
+      "sources": [
+        {
+          "source": "node_name",
+          "stem": "pillow000",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/pillow000.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "pillow001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/pillow001.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "pillow002",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/pillow002.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "pillow003",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/pillow003.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "pillow004",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/pillow004.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "pillow005",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/pillow005.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "pillow009",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/pillow009.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "pillow010",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/pillow010.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "pillow011",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/pillow011.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "pillow012",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/pillow012.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "pillow013",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/pillow013.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "pillow014",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/pillow014.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "pillow015",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/pillow015.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "pillow016",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/pillow016.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "pillow017",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/pillow017.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "pillow018",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/pillow018.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "pillow019",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/pillow019.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "pillow020",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/pillow020.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "pillow021",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/pillow021.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "pillow000",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/pillow000.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "pillow001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/pillow001.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "pillow002",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/pillow002.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "pillow003",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/pillow003.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "pillow004",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/pillow004.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "pillow005",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/pillow005.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "pillow009",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/pillow009.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "pillow010",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/pillow010.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "pillow011",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/pillow011.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "pillow012",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/pillow012.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "pillow013",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/pillow013.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "pillow014",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/pillow014.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "pillow015",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/pillow015.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "pillow016",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/pillow016.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "pillow017",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/pillow017.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "pillow018",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/pillow018.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "pillow019",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/pillow019.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "pillow020",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/pillow020.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "pillow021",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/pillow021.png",
+          "note": null
+        }
+      ],
+      "merged_sources_count": 38
+    },
+    {
+      "group_key": "pouff",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/pouff.png",
+      "sources": [
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "stool_pouff000_stool_pouff001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/stool_pouff000_stool_pouff001.png",
+          "note": "ambiguous_hierarchy_bases=['pouff', 'stool']; chosen_last=pouff"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "stool_pouff000_stool_pouff002",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/stool_pouff000_stool_pouff002.png",
+          "note": "ambiguous_hierarchy_bases=['pouff', 'stool']; chosen_last=pouff"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "stool_pouff000_stool_pouff003",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/stool_pouff000_stool_pouff003.png",
+          "note": "ambiguous_hierarchy_bases=['pouff', 'stool']; chosen_last=pouff"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "stool_pouff000_stool_pouff004",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/stool_pouff000_stool_pouff004.png",
+          "note": "ambiguous_hierarchy_bases=['pouff', 'stool']; chosen_last=pouff"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "stool_pouff000_stool_pouff005",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/stool_pouff000_stool_pouff005.png",
+          "note": "ambiguous_hierarchy_bases=['pouff', 'stool']; chosen_last=pouff"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "stool_pouff011_stool_pouff006",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/stool_pouff011_stool_pouff006.png",
+          "note": "ambiguous_hierarchy_bases=['pouff', 'stool']; chosen_last=pouff"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "stool_pouff011_stool_pouff007",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/stool_pouff011_stool_pouff007.png",
+          "note": "ambiguous_hierarchy_bases=['pouff', 'stool']; chosen_last=pouff"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "stool_pouff011_stool_pouff008",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/stool_pouff011_stool_pouff008.png",
+          "note": "ambiguous_hierarchy_bases=['pouff', 'stool']; chosen_last=pouff"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "stool_pouff011_stool_pouff009",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/stool_pouff011_stool_pouff009.png",
+          "note": "ambiguous_hierarchy_bases=['pouff', 'stool']; chosen_last=pouff"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "stool_pouff011_stool_pouff010",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/stool_pouff011_stool_pouff010.png",
+          "note": "ambiguous_hierarchy_bases=['pouff', 'stool']; chosen_last=pouff"
+        }
+      ],
+      "merged_sources_count": 10
+    },
+    {
+      "group_key": "railing",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/railing.png",
+      "sources": [
+        {
+          "source": "node_name",
+          "stem": "railing000",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/railing000.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "railing017",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/railing017.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "railing018",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/railing018.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "railing000",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/railing000.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "railing017",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/railing017.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "railing018",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/railing018.png",
+          "note": null
+        }
+      ],
+      "merged_sources_count": 6
+    },
+    {
+      "group_key": "rod",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/rod.png",
+      "sources": [
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "curtain_rod001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/curtain_rod001.png",
+          "note": "ambiguous_hierarchy_bases=['curtain', 'rod']; chosen_last=rod"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "curtain_rod002",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/curtain_rod002.png",
+          "note": "ambiguous_hierarchy_bases=['curtain', 'rod']; chosen_last=rod"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "curtain_rod003",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/curtain_rod003.png",
+          "note": "ambiguous_hierarchy_bases=['curtain', 'rod']; chosen_last=rod"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "curtain_rod005",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/curtain_rod005.png",
+          "note": "ambiguous_hierarchy_bases=['curtain', 'rod']; chosen_last=rod"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "curtain_rod006",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/curtain_rod006.png",
+          "note": "ambiguous_hierarchy_bases=['curtain', 'rod']; chosen_last=rod"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "curtain_rod007",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/curtain_rod007.png",
+          "note": "ambiguous_hierarchy_bases=['curtain', 'rod']; chosen_last=rod"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "curtain_rod012",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/curtain_rod012.png",
+          "note": "ambiguous_hierarchy_bases=['curtain', 'rod']; chosen_last=rod"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "curtain_rod013",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/curtain_rod013.png",
+          "note": "ambiguous_hierarchy_bases=['curtain', 'rod']; chosen_last=rod"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "curtain_rod014",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/curtain_rod014.png",
+          "note": "ambiguous_hierarchy_bases=['curtain', 'rod']; chosen_last=rod"
+        }
+      ],
+      "merged_sources_count": 9
+    },
+    {
+      "group_key": "secondary",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/secondary.png",
+      "sources": [
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_secondary001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_secondary001.png",
+          "note": "ambiguous_hierarchy_bases=['beams', 'ceiling', 'secondary']; chosen_last=secondary"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_secondary003",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_secondary003.png",
+          "note": "ambiguous_hierarchy_bases=['beams', 'ceiling', 'secondary']; chosen_last=secondary"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_secondary004",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_secondary004.png",
+          "note": "ambiguous_hierarchy_bases=['beams', 'ceiling', 'secondary']; chosen_last=secondary"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_secondary006",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_secondary006.png",
+          "note": "ambiguous_hierarchy_bases=['beams', 'ceiling', 'secondary']; chosen_last=secondary"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_secondary007",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_secondary007.png",
+          "note": "ambiguous_hierarchy_bases=['beams', 'ceiling', 'secondary']; chosen_last=secondary"
+        }
+      ],
+      "merged_sources_count": 5
+    },
+    {
+      "group_key": "skirting",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/skirting.png",
+      "sources": [
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "wall_skirting",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/wall_skirting.png",
+          "note": "ambiguous_hierarchy_bases=['skirting', 'wall']; chosen_last=skirting"
+        }
+      ],
+      "merged_sources_count": 1
+    },
+    {
+      "group_key": "sofa",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/sofa.png",
+      "sources": [
+        {
+          "source": "node_name",
+          "stem": "sofa002",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/sofa002.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "sofa005",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/sofa005.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "sofa007",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/sofa007.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "sofa008",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/sofa008.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "sofa009",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/sofa009.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "sofa011",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/sofa011.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "sofa012",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/sofa012.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "sofa013",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/sofa013.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "sofa014",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/sofa014.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "sofa015",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/sofa015.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "sofa018",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/sofa018.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "sofa020",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/sofa020.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "sofa021",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/sofa021.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "sofa022",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/sofa022.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "sofa023",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/sofa023.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "sofa024",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/sofa024.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "sofa025",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/sofa025.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "sofa026",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/sofa026.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "sofa028",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/sofa028.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "sofa029",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/sofa029.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "sofa031",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/sofa031.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "sofa032",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/sofa032.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "sofa033",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/sofa033.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "sofa034",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/sofa034.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "sofa000_sofa002",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/sofa000_sofa002.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "sofa000_sofa005",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/sofa000_sofa005.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "sofa000_sofa007",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/sofa000_sofa007.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "sofa000_sofa008",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/sofa000_sofa008.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "sofa000_sofa009",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/sofa000_sofa009.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "sofa000_sofa011",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/sofa000_sofa011.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "sofa000_sofa012",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/sofa000_sofa012.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "sofa000_sofa013",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/sofa000_sofa013.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "sofa000_sofa014",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/sofa000_sofa014.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "sofa000_sofa015",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/sofa000_sofa015.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "sofa000_sofa018",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/sofa000_sofa018.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "sofa019_sofa020",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/sofa019_sofa020.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "sofa019_sofa021",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/sofa019_sofa021.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "sofa019_sofa022",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/sofa019_sofa022.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "sofa019_sofa023",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/sofa019_sofa023.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "sofa019_sofa024",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/sofa019_sofa024.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "sofa019_sofa025",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/sofa019_sofa025.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "sofa019_sofa026",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/sofa019_sofa026.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "sofa027_sofa028",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/sofa027_sofa028.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "sofa027_sofa029",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/sofa027_sofa029.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "sofa027_sofa031",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/sofa027_sofa031.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "sofa027_sofa032",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/sofa027_sofa032.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "sofa027_sofa033",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/sofa027_sofa033.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "sofa027_sofa034",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/sofa027_sofa034.png",
+          "note": null
+        }
+      ],
+      "merged_sources_count": 48
+    },
+    {
+      "group_key": "staves",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/staves.png",
+      "sources": [
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_staves003",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_staves003.png",
+          "note": "ambiguous_hierarchy_bases=['ceiling', 'staves']; chosen_last=staves"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_staves004",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_staves004.png",
+          "note": "ambiguous_hierarchy_bases=['ceiling', 'staves']; chosen_last=staves"
+        }
+      ],
+      "merged_sources_count": 2
+    },
+    {
+      "group_key": "stool_pouff",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/stool_pouff.png",
+      "sources": [
+        {
+          "source": "node_name",
+          "stem": "stool_pouff001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/stool_pouff001.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "stool_pouff002",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/stool_pouff002.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "stool_pouff003",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/stool_pouff003.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "stool_pouff004",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/stool_pouff004.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "stool_pouff005",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/stool_pouff005.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "stool_pouff006",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/stool_pouff006.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "stool_pouff007",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/stool_pouff007.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "stool_pouff008",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/stool_pouff008.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "stool_pouff009",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/stool_pouff009.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "stool_pouff010",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/stool_pouff010.png",
+          "note": null
+        }
+      ],
+      "merged_sources_count": 10
+    },
+    {
+      "group_key": "table",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/table.png",
+      "sources": [
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "coffee_table003_coffee_table001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/coffee_table003_coffee_table001.png",
+          "note": "ambiguous_hierarchy_bases=['coffee', 'table']; chosen_last=table"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "coffee_table003_coffee_table002",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/coffee_table003_coffee_table002.png",
+          "note": "ambiguous_hierarchy_bases=['coffee', 'table']; chosen_last=table"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "coffee_table003_coffee_table008",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/coffee_table003_coffee_table008.png",
+          "note": "ambiguous_hierarchy_bases=['coffee', 'table']; chosen_last=table"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "coffee_table013_coffee_table009",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/coffee_table013_coffee_table009.png",
+          "note": "ambiguous_hierarchy_bases=['coffee', 'table']; chosen_last=table"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "coffee_table013_coffee_table010",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/coffee_table013_coffee_table010.png",
+          "note": "ambiguous_hierarchy_bases=['coffee', 'table']; chosen_last=table"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "coffee_table013_coffee_table011",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/coffee_table013_coffee_table011.png",
+          "note": "ambiguous_hierarchy_bases=['coffee', 'table']; chosen_last=table"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "coffee_table013_coffee_table012",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/coffee_table013_coffee_table012.png",
+          "note": "ambiguous_hierarchy_bases=['coffee', 'table']; chosen_last=table"
+        }
+      ],
+      "merged_sources_count": 7
+    },
+    {
+      "group_key": "tertiary",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/tertiary.png",
+      "sources": [
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_tertiary000",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_tertiary000.png",
+          "note": "ambiguous_hierarchy_bases=['beams', 'ceiling', 'tertiary']; chosen_last=tertiary"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_tertiary001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_tertiary001.png",
+          "note": "ambiguous_hierarchy_bases=['beams', 'ceiling', 'tertiary']; chosen_last=tertiary"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_tertiary002",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_tertiary002.png",
+          "note": "ambiguous_hierarchy_bases=['beams', 'ceiling', 'tertiary']; chosen_last=tertiary"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_tertiary003",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_tertiary003.png",
+          "note": "ambiguous_hierarchy_bases=['beams', 'ceiling', 'tertiary']; chosen_last=tertiary"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_tertiary004",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_tertiary004.png",
+          "note": "ambiguous_hierarchy_bases=['beams', 'ceiling', 'tertiary']; chosen_last=tertiary"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_tertiary005",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_tertiary005.png",
+          "note": "ambiguous_hierarchy_bases=['beams', 'ceiling', 'tertiary']; chosen_last=tertiary"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_tertiary023",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_tertiary023.png",
+          "note": "ambiguous_hierarchy_bases=['beams', 'ceiling', 'tertiary']; chosen_last=tertiary"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_tertiary024",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_tertiary024.png",
+          "note": "ambiguous_hierarchy_bases=['beams', 'ceiling', 'tertiary']; chosen_last=tertiary"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_tertiary025",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_tertiary025.png",
+          "note": "ambiguous_hierarchy_bases=['beams', 'ceiling', 'tertiary']; chosen_last=tertiary"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_tertiary026",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_tertiary026.png",
+          "note": "ambiguous_hierarchy_bases=['beams', 'ceiling', 'tertiary']; chosen_last=tertiary"
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "ceiling_beams_tertiary033",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/ceiling_beams_tertiary033.png",
+          "note": "ambiguous_hierarchy_bases=['beams', 'ceiling', 'tertiary']; chosen_last=tertiary"
+        }
+      ],
+      "merged_sources_count": 11
+    },
+    {
+      "group_key": "wall",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/wall.png",
+      "sources": [
+        {
+          "source": "node_name",
+          "stem": "wall005",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/wall005.png",
+          "note": null
+        },
+        {
+          "source": "node_name_with_hierarchy",
+          "stem": "wall005",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy/wall005.png",
+          "note": null
+        }
+      ],
+      "merged_sources_count": 2
+    },
+    {
+      "group_key": "wall_external",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/wall_external.png",
+      "sources": [
+        {
+          "source": "node_name",
+          "stem": "wall_external001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/wall_external001.png",
+          "note": null
+        }
+      ],
+      "merged_sources_count": 1
+    },
+    {
+      "group_key": "wall_skirting",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/wall_skirting.png",
+      "sources": [
+        {
+          "source": "node_name",
+          "stem": "wall_skirting",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/wall_skirting.png",
+          "note": null
+        }
+      ],
+      "merged_sources_count": 1
+    },
+    {
+      "group_key": "windoepane_frame",
+      "out_file": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_merge/windoepane_frame.png",
+      "sources": [
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame000",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame000.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame001",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame001.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame002",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame002.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame003",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame003.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame004",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame004.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame006",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame006.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame007",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame007.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame008",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame008.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame009",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame009.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame010",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame010.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame011",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame011.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame012",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame012.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame013",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame013.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame014",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame014.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame015",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame015.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame016",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame016.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame017",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame017.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame018",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame018.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame019",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame019.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame020",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame020.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame021",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame021.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame022",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame022.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame023",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame023.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame024",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame024.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame025",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame025.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame026",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame026.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame038",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame038.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame039",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame039.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame040",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame040.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame041",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame041.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame042",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame042.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame043",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame043.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame044",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame044.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame045",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame045.png",
+          "note": null
+        },
+        {
+          "source": "node_name",
+          "stem": "windoepane_frame046",
+          "path": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name/windoepane_frame046.png",
+          "note": null
+        }
+      ],
+      "merged_sources_count": 35
+    }
+  ]
+}

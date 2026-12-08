@@ -1,0 +1,11 @@
+family_id,family_name,group_kind,primary_metric,direction,count_cases,count_valid,count_null,valid_ratio,metric_mean,metric_median,metric_std,metric_min,metric_max,display_model_label,rank,model_name
+M1,ROI edit magnitude,display_model_label,edit_changed_ratio,desc,2,2,0,1.0,0.999987877612132,0.999987877612132,1.714364498846954e-05,0.9999757552245064,0.9999999999997576,single_turn_001,1,single_turn_001
+M1,ROI edit magnitude,display_model_label,edit_changed_ratio,desc,2,2,0,1.0,0.9999757552245068,0.9999757552245068,3.428728997654656e-05,0.9999515104492558,0.9999999999997576,gpt-image-1,2,gpt-image-1
+M1,ROI edit magnitude,display_model_label,edit_changed_ratio,desc,1,1,0,1.0,0.9999757552245064,0.9999757552245064,,0.9999757552245064,0.9999757552245064,gpt-image-1-mini,3,gpt-image-1-mini
+M1,ROI edit magnitude,display_model_label,edit_changed_ratio,desc,6,6,0,1.0,0.9999717144286314,0.9999999999997576,5.8221124163424995e-05,0.999854531348252,0.9999999999997576,07b_sdxl_CN_lora,4,07b_sdxl_CN_lora
+M1,ROI edit magnitude,display_model_label,edit_changed_ratio,desc,6,6,0,1.0,0.9999353472657551,0.9999393880616303,4.514131485468135e-05,0.9998787761235028,0.9999757552245064,06b_sd15_CN_lora,5,06b_sd15_CN_lora
+M1,ROI edit magnitude,display_model_label,edit_changed_ratio,desc,1,1,0,1.0,0.998957474663968,0.998957474663968,,0.998957474663968,0.998957474663968,gpt-image-1.5,6,gpt-image-1.5
+M1,ROI edit magnitude,display_model_label,edit_changed_ratio,desc,6,6,0,1.0,0.9826569041035942,0.9882049168401814,0.016223944690868186,0.957377685108627,0.9961450807348602,06_sd15_CN,7,06_sd15_CN
+M1,ROI edit magnitude,display_model_label,edit_changed_ratio,desc,6,6,0,1.0,0.9567877289108545,0.9602264462006109,0.04699137241396213,0.9069727973619486,0.9996120835957428,06_sd15_ui_loop_CN,8,06_sd15_ui_loop_CN
+M1,ROI edit magnitude,display_model_label,edit_changed_ratio,desc,6,6,0,1.0,0.7270119122660638,0.7366047616736808,0.2990899862325843,0.4347330650243818,0.9998302865730012,07_sdxl_ui_loop_CN,9,07_sdxl_ui_loop_CN
+M1,ROI edit magnitude,display_model_label,edit_changed_ratio,desc,6,6,0,1.0,0.6000541466645816,0.6034767007708375,0.38847611587252767,0.2383746302671196,0.9560684672450768,07_sdxl_CN,10,07_sdxl_CN

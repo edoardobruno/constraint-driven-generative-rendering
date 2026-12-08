@@ -1,0 +1,8 @@
+run_family,valid_items_count,selected_items_count,J1_failure_true_count,J2_failure_true_count,J3_failure_true_count,J4_failure_true_count,J5_failure_true_count,J6_failure_true_count,group_label
+06_sd15_CN,6,6,0,0,6,0,1,1,06_sd15_CN [validi 6 su selezionati 6]
+06_sd15_ui_loop_CN,6,6,0,0,5,0,0,0,06_sd15_ui_loop_CN [validi 6 su selezionati 6]
+06b_sd15_CN_lora,6,6,0,0,6,0,0,0,06b_sd15_CN_lora [validi 6 su selezionati 6]
+07_sdxl_CN,6,6,0,0,5,3,0,2,07_sdxl_CN [validi 6 su selezionati 6]
+07_sdxl_ui_loop_CN,6,6,0,0,6,0,0,0,07_sdxl_ui_loop_CN [validi 6 su selezionati 6]
+07b_sdxl_CN_lora,6,6,0,0,6,0,0,0,07b_sdxl_CN_lora [validi 6 su selezionati 6]
+runs_openai,4,4,0,0,3,0,0,0,runs_openai [validi 4 su selezionati 4]

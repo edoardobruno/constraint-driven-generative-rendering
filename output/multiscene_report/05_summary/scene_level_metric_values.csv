@@ -1,0 +1,331 @@
+scene_id,submodel_key,group,display_label,metric_id,metric_column,scene_metric_median,scene_metric_mean,scene_metric_std,n_images_scene,representative_row_uid
+render_01,06_sd15_CN,SD1.5,SD1.5 CN,M1,edit_changed_ratio,0.9882049168401814,0.9826569041035942,0.014810367464841141,6,5
+render_01,06_sd15_CN,SD1.5,SD1.5 CN,M2,protect_changed_ratio,0.0,0.0,0.0,6,0
+render_01,06_sd15_CN,SD1.5,SD1.5 CN,M3,border_changed_ratio,0.8576945929861625,0.8580411962739412,0.032046300088988594,6,2
+render_01,06_sd15_CN,SD1.5,SD1.5 CN,M4,distance_lab_generated_to_target,44.100589752197266,44.06680425008138,5.261645439099871,6,2
+render_01,06_sd15_CN,SD1.5,SD1.5 CN,M6,highpass_correlation,0.3625605750600356,0.3668271289236941,0.022441496566827066,6,2
+render_01,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M1,edit_changed_ratio,0.9602264462006109,0.9567877289108543,0.04289705779875507,6,8
+render_01,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M2,protect_changed_ratio,0.0,0.0,0.0,6,6
+render_01,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M3,border_changed_ratio,0.8618538324395073,0.8567042978782234,0.05128963895470879,6,8
+render_01,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M4,distance_lab_generated_to_target,41.475425720214844,41.0291223526001,8.176457155291011,6,8
+render_01,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M6,highpass_correlation,0.5412769606005297,0.5411990616379095,0.010580526712813993,6,7
+render_01,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M1,edit_changed_ratio,0.9999393880616303,0.9999353472657552,4.120819403564112e-05,6,12
+render_01,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M2,protect_changed_ratio,0.0,0.0,0.0,6,12
+render_01,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M3,border_changed_ratio,0.905674390965818,0.9062190532751845,0.0016332365322263777,6,12
+render_01,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M4,distance_lab_generated_to_target,37.69621467590332,37.61296081542969,1.1550475593619658,6,13
+render_01,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M6,highpass_correlation,0.312957185327503,0.31827979194705674,0.03657250750492021,6,14
+render_01,07_sdxl_CN,SDXL,SDXL CN,M1,edit_changed_ratio,0.6034767007708376,0.6000541466645816,0.35462855285895684,6,23
+render_01,07_sdxl_CN,SDXL,SDXL CN,M2,protect_changed_ratio,0.0,0.0,0.0,6,18
+render_01,07_sdxl_CN,SDXL,SDXL CN,M3,border_changed_ratio,0.5586749851439137,0.5570409982158139,0.16760384125254096,6,20
+render_01,07_sdxl_CN,SDXL,SDXL CN,M4,distance_lab_generated_to_target,47.18983840942383,46.996445973714195,10.159505787322287,6,20
+render_01,07_sdxl_CN,SDXL,SDXL CN,M6,highpass_correlation,0.7426512547706845,0.7415055675433475,0.026259354084029282,6,20
+render_01,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M1,edit_changed_ratio,0.7366047616736808,0.7270119122660638,0.27303055363915996,6,27
+render_01,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M2,protect_changed_ratio,0.0,0.0,0.0,6,24
+render_01,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M3,border_changed_ratio,0.7663398692787691,0.7643592790628907,0.14198629582576136,6,26
+render_01,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M4,distance_lab_generated_to_target,44.44279479980469,44.35907491048177,8.082988962352383,6,26
+render_01,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M6,highpass_correlation,0.6514201752035348,0.6507629386111838,0.037710691035308615,6,26
+render_01,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M1,edit_changed_ratio,0.9999999999997577,0.9999717144286314,5.314837171269493e-05,6,32
+render_01,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M2,protect_changed_ratio,0.0006347130327742242,0.0005449556342000915,0.0002812921342832053,6,32
+render_01,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M3,border_changed_ratio,0.9677658942336074,0.9508813626432436,0.034705428598834805,6,32
+render_01,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M4,distance_lab_generated_to_target,31.503990173339844,32.75119717915853,2.78121177331133,6,32
+render_01,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M6,highpass_correlation,0.19414269042478255,0.2532774885557236,0.13431305990575815,6,33
+render_01,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M1,edit_changed_ratio,0.9999757552245065,0.9999757552245065,0.0,1,36
+render_01,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M2,protect_changed_ratio,0.05616248653638589,0.05616248653638589,0.0,1,36
+render_01,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M3,border_changed_ratio,0.9616755793197811,0.9616755793197811,0.0,1,36
+render_01,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M4,distance_lab_generated_to_target,43.84025955200195,43.84025955200195,0.0,1,36
+render_01,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M6,highpass_correlation,0.21137453668191045,0.21137453668191045,0.0,1,36
+render_01,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M1,edit_changed_ratio,0.9999999999997577,0.9999999999997577,0.0,1,37
+render_01,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M2,protect_changed_ratio,0.04206031697183858,0.04206031697183858,0.0,1,37
+render_01,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M3,border_changed_ratio,0.9931669637522486,0.9931669637522486,0.0,1,37
+render_01,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M4,distance_lab_generated_to_target,40.922462463378906,40.922462463378906,0.0,1,37
+render_01,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M6,highpass_correlation,0.31240561978854126,0.31240561978854126,0.0,1,37
+render_01,gpt-image-1,OpenAI,GPT-img-1,M1,edit_changed_ratio,0.9999999999997577,0.9999999999997577,0.0,1,40
+render_01,gpt-image-1,OpenAI,GPT-img-1,M2,protect_changed_ratio,0.9489844591474882,0.9489844591474882,0.0,1,40
+render_01,gpt-image-1,OpenAI,GPT-img-1,M3,border_changed_ratio,0.9999999999970293,0.9999999999970293,0.0,1,40
+render_01,gpt-image-1,OpenAI,GPT-img-1,M4,distance_lab_generated_to_target,40.36840057373047,40.36840057373047,0.0,1,40
+render_01,gpt-image-1,OpenAI,GPT-img-1,M6,highpass_correlation,-0.06123539318193705,-0.06123539318193705,0.0,1,40
+render_01,gpt-image-1-mini,OpenAI,GPT-img-mini,M1,edit_changed_ratio,0.9999757552245065,0.9999757552245065,0.0,1,38
+render_01,gpt-image-1-mini,OpenAI,GPT-img-mini,M2,protect_changed_ratio,0.9268118172025752,0.9268118172025752,0.0,1,38
+render_01,gpt-image-1-mini,OpenAI,GPT-img-mini,M3,border_changed_ratio,0.9999999999970293,0.9999999999970293,0.0,1,38
+render_01,gpt-image-1-mini,OpenAI,GPT-img-mini,M4,distance_lab_generated_to_target,24.127370834350586,24.127370834350586,0.0,1,38
+render_01,gpt-image-1-mini,OpenAI,GPT-img-mini,M6,highpass_correlation,0.035481073329165246,0.035481073329165246,0.0,1,38
+render_01,gpt-image-1.5,OpenAI,GPT-img-1.5,M1,edit_changed_ratio,0.9989574746639679,0.9989574746639679,0.0,1,39
+render_01,gpt-image-1.5,OpenAI,GPT-img-1.5,M2,protect_changed_ratio,0.8324203723649152,0.8324203723649152,0.0,1,39
+render_01,gpt-image-1.5,OpenAI,GPT-img-1.5,M3,border_changed_ratio,0.987522281636995,0.987522281636995,0.0,1,39
+render_01,gpt-image-1.5,OpenAI,GPT-img-1.5,M4,distance_lab_generated_to_target,35.03438949584961,35.03438949584961,0.0,1,39
+render_01,gpt-image-1.5,OpenAI,GPT-img-1.5,M6,highpass_correlation,0.016670881894435545,0.016670881894435545,0.0,1,39
+render_02,06_sd15_CN,SD1.5,SD1.5 CN,M1,edit_changed_ratio,0.9210888449291124,0.9057939852634048,0.05203563818643214,6,44
+render_02,06_sd15_CN,SD1.5,SD1.5 CN,M2,protect_changed_ratio,0.0,0.0,0.0,6,41
+render_02,06_sd15_CN,SD1.5,SD1.5 CN,M3,border_changed_ratio,0.7277059223912341,0.7182890855408331,0.03720954585296879,6,43
+render_02,06_sd15_CN,SD1.5,SD1.5 CN,M4,distance_lab_generated_to_target,23.1270751953125,23.060569763183594,2.9825775838000568,6,43
+render_02,06_sd15_CN,SD1.5,SD1.5 CN,M6,highpass_correlation,0.1354728505774842,0.14155586012124147,0.027445543367938037,6,42
+render_02,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M1,edit_changed_ratio,0.9826696482317169,0.981164530832561,0.017724756400914483,6,49
+render_02,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M2,protect_changed_ratio,0.0,0.0,0.0,6,47
+render_02,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M3,border_changed_ratio,0.7178352620781633,0.7098933514814395,0.11954184022309262,6,49
+render_02,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M4,distance_lab_generated_to_target,26.683216094970703,26.654090881347656,0.165007250969449,6,47
+render_02,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M6,highpass_correlation,0.29846512693669525,0.2961549187677365,0.042518915792687004,6,50
+render_02,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M1,edit_changed_ratio,0.9990539262053848,0.9990539262053847,1.1102230246251565e-16,6,53
+render_02,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M2,protect_changed_ratio,0.0,0.0,0.0,6,53
+render_02,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M3,border_changed_ratio,0.8985704560864631,0.8974358974297884,0.0022463115354082433,6,54
+render_02,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M4,distance_lab_generated_to_target,16.579126358032227,16.777318954467773,1.5927798207726112,6,54
+render_02,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M6,highpass_correlation,0.5210994725065704,0.5207871059602043,0.018570211331256838,6,54
+render_02,07_sdxl_CN,SDXL,SDXL CN,M1,edit_changed_ratio,0.6254837877349053,0.6190762879499276,0.3760017881376642,6,61
+render_02,07_sdxl_CN,SDXL,SDXL CN,M2,protect_changed_ratio,0.0,0.0,0.0,6,59
+render_02,07_sdxl_CN,SDXL,SDXL CN,M3,border_changed_ratio,0.5861130020382157,0.5839573405905335,0.2246981031309916,6,61
+render_02,07_sdxl_CN,SDXL,SDXL CN,M4,distance_lab_generated_to_target,24.582807540893555,24.465832074483234,3.0966372038900185,6,61
+render_02,07_sdxl_CN,SDXL,SDXL CN,M6,highpass_correlation,0.8330073063771304,0.8316925620986769,0.011016944993572234,6,60
+render_02,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M1,edit_changed_ratio,0.7034488690111779,0.6918236289091265,0.29305988601818006,6,68
+render_02,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M2,protect_changed_ratio,0.0,0.0,0.0,6,65
+render_02,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M3,border_changed_ratio,0.650102110274676,0.6497617426776735,0.16145184275436036,6,68
+render_02,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M4,distance_lab_generated_to_target,28.371414184570312,28.313658396402996,2.603463850038632,6,67
+render_02,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M6,highpass_correlation,0.665459663932294,0.6661438110983917,0.07049027924023962,6,67
+render_02,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M1,edit_changed_ratio,0.9999569966448782,0.9996846420678883,0.00043478543872279017,6,73
+render_02,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M2,protect_changed_ratio,0.0010186010799028448,0.000980416439622799,0.00039727170700215526,6,74
+render_02,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M3,border_changed_ratio,0.9955752212321609,0.9769684592626938,0.03211602706538035,6,73
+render_02,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M4,distance_lab_generated_to_target,14.316123008728027,14.332033157348633,1.11705196793791,6,73
+render_02,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M6,highpass_correlation,0.05179745918756209,0.08792930285950495,0.08013074480201968,6,73
+render_02,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M1,edit_changed_ratio,0.9944955706536557,0.9944955706536557,0.0,1,77
+render_02,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M2,protect_changed_ratio,0.2803784613860231,0.2803784613860231,0.0,1,77
+render_02,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M3,border_changed_ratio,0.8189244383878903,0.8189244383878903,0.0,1,77
+render_02,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M4,distance_lab_generated_to_target,9.041467666625977,9.041467666625977,0.0,1,77
+render_02,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M6,highpass_correlation,0.3173453819811545,0.3173453819811545,0.0,1,77
+render_02,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M1,edit_changed_ratio,0.9933774834428541,0.9933774834428541,0.0,1,78
+render_02,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M2,protect_changed_ratio,0.1256563630058871,0.1256563630058871,0.0,1,78
+render_02,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M3,border_changed_ratio,0.7562968005394398,0.7562968005394398,0.0,1,78
+render_02,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M4,distance_lab_generated_to_target,15.460206031799316,15.460206031799316,0.0,1,78
+render_02,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M6,highpass_correlation,-0.12392390353393203,-0.12392390353393203,0.0,1,78
+render_02,gpt-image-1,OpenAI,GPT-img-1,M1,edit_changed_ratio,0.9778102692001567,0.9778102692001567,0.0,1,81
+render_02,gpt-image-1,OpenAI,GPT-img-1,M2,protect_changed_ratio,0.8595816614652462,0.8595816614652462,0.0,1,81
+render_02,gpt-image-1,OpenAI,GPT-img-1,M3,border_changed_ratio,0.9686861810689674,0.9686861810689674,0.0,1,81
+render_02,gpt-image-1,OpenAI,GPT-img-1,M4,distance_lab_generated_to_target,17.212100982666016,17.212100982666016,0.0,1,81
+render_02,gpt-image-1,OpenAI,GPT-img-1,M6,highpass_correlation,0.11652728643337089,0.11652728643337089,0.0,1,81
+render_02,gpt-image-1-mini,OpenAI,GPT-img-mini,M1,edit_changed_ratio,0.9999139932906167,0.9999139932906167,0.0,1,79
+render_02,gpt-image-1-mini,OpenAI,GPT-img-mini,M2,protect_changed_ratio,0.9091618368256236,0.9091618368256236,0.0,1,79
+render_02,gpt-image-1-mini,OpenAI,GPT-img-mini,M3,border_changed_ratio,0.9816201497550605,0.9816201497550605,0.0,1,79
+render_02,gpt-image-1-mini,OpenAI,GPT-img-mini,M4,distance_lab_generated_to_target,27.540748596191406,27.540748596191406,0.0,1,79
+render_02,gpt-image-1-mini,OpenAI,GPT-img-mini,M6,highpass_correlation,-0.15424200466450114,-0.15424200466450114,0.0,1,79
+render_02,gpt-image-1.5,OpenAI,GPT-img-1.5,M1,edit_changed_ratio,0.899114130901437,0.899114130901437,0.0,1,80
+render_02,gpt-image-1.5,OpenAI,GPT-img-1.5,M2,protect_changed_ratio,0.78147446376376,0.78147446376376,0.0,1,80
+render_02,gpt-image-1.5,OpenAI,GPT-img-1.5,M3,border_changed_ratio,0.9244383934586492,0.9244383934586492,0.0,1,80
+render_02,gpt-image-1.5,OpenAI,GPT-img-1.5,M4,distance_lab_generated_to_target,11.815189361572266,11.815189361572266,0.0,1,80
+render_02,gpt-image-1.5,OpenAI,GPT-img-1.5,M6,highpass_correlation,-0.1704506132264722,-0.1704506132264722,0.0,1,80
+render_03,06_sd15_CN,SD1.5,SD1.5 CN,M1,edit_changed_ratio,0.8210192635932443,0.8206738193926432,0.011828775211233695,6,86
+render_03,06_sd15_CN,SD1.5,SD1.5 CN,M2,protect_changed_ratio,0.0,0.0,0.0,6,82
+render_03,06_sd15_CN,SD1.5,SD1.5 CN,M3,border_changed_ratio,0.768334475665633,0.7659355723071765,0.013379956015876125,6,84
+render_03,06_sd15_CN,SD1.5,SD1.5 CN,M4,distance_lab_generated_to_target,16.32332134246826,16.25006612141927,0.8549026569517336,6,84
+render_03,06_sd15_CN,SD1.5,SD1.5 CN,M6,highpass_correlation,0.20798457694357503,0.2129080185774429,0.024876876785604646,6,84
+render_03,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M1,edit_changed_ratio,0.7849305047539807,0.7807242136054855,0.05439578331417866,6,90
+render_03,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M2,protect_changed_ratio,0.0,0.0,0.0,6,88
+render_03,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M3,border_changed_ratio,0.6293694311150467,0.6305688827942749,0.056895848829155535,6,90
+render_03,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M4,distance_lab_generated_to_target,16.429611206054688,16.42185338338216,1.4675443039725788,6,88
+render_03,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M6,highpass_correlation,0.44422840806347647,0.4420494626149724,0.05411719104515815,6,90
+render_03,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M1,edit_changed_ratio,0.9323335771751617,0.932496139151915,0.014565181179265165,6,95
+render_03,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M2,protect_changed_ratio,0.0,0.0,0.0,6,94
+render_03,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M3,border_changed_ratio,0.8319054146647296,0.8294493945596432,0.011191967840354184,6,96
+render_03,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M4,distance_lab_generated_to_target,17.84325122833252,17.719958623250324,0.8560540037434643,6,94
+render_03,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M6,highpass_correlation,0.31975374141235213,0.3203811516101538,0.0067814828685109334,6,99
+render_03,07_sdxl_CN,SDXL,SDXL CN,M1,edit_changed_ratio,0.33376005852190466,0.34188815735957667,0.06429526875228989,6,102
+render_03,07_sdxl_CN,SDXL,SDXL CN,M2,protect_changed_ratio,0.0,0.0,0.0,6,100
+render_03,07_sdxl_CN,SDXL,SDXL CN,M3,border_changed_ratio,0.5885880740212865,0.5881311400482472,0.03212221659348346,6,101
+render_03,07_sdxl_CN,SDXL,SDXL CN,M4,distance_lab_generated_to_target,13.567245483398438,13.555394967397055,1.2748849910405797,6,102
+render_03,07_sdxl_CN,SDXL,SDXL CN,M6,highpass_correlation,0.6780067222621958,0.6777059071584227,0.015653662450762277,6,101
+render_03,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M1,edit_changed_ratio,0.7065349914646347,0.6948711696325756,0.16731302520237679,6,108
+render_03,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M2,protect_changed_ratio,0.0,0.0,0.0,6,106
+render_03,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M3,border_changed_ratio,0.551405071965211,0.5495773360730537,0.1385203459752198,6,108
+render_03,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M4,distance_lab_generated_to_target,11.332484245300293,11.280960400899252,2.011824517950152,6,108
+render_03,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M6,highpass_correlation,0.7479091708804847,0.7479364293559961,0.031635637960001246,6,108
+render_03,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M1,edit_changed_ratio,0.9786027798086093,0.9744168089072082,0.008459985360727906,6,116
+render_03,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M2,protect_changed_ratio,0.0007891259665263294,0.000648429088773573,0.0004115569032863537,6,115
+render_03,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M3,border_changed_ratio,0.724640164493747,0.7062485720789139,0.03370415613715576,6,114
+render_03,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M4,distance_lab_generated_to_target,22.76461887359619,22.144877115885418,1.637090643638465,6,114
+render_03,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M6,highpass_correlation,0.8735673434863831,0.8833431089863476,0.02698063724417678,6,114
+render_03,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M1,edit_changed_ratio,0.9525725432809647,0.9525725432809647,0.0,1,118
+render_03,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M2,protect_changed_ratio,0.44037511011057295,0.44037511011057295,0.0,1,118
+render_03,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M3,border_changed_ratio,0.7724468814229869,0.7724468814229869,0.0,1,118
+render_03,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M4,distance_lab_generated_to_target,17.640052795410156,17.640052795410156,0.0,1,118
+render_03,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M6,highpass_correlation,0.9444570958299587,0.9444570958299587,0.0,1,118
+render_03,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M1,edit_changed_ratio,0.9624481833687362,0.9624481833687362,0.0,1,119
+render_03,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M2,protect_changed_ratio,0.0752483605755068,0.0752483605755068,0.0,1,119
+render_03,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M3,border_changed_ratio,0.751199451676658,0.751199451676658,0.0,1,119
+render_03,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M4,distance_lab_generated_to_target,25.405214309692383,25.405214309692383,0.0,1,119
+render_03,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M6,highpass_correlation,0.9080358601438545,0.9080358601438545,0.0,1,119
+render_03,gpt-image-1,OpenAI,GPT-img-1,M1,edit_changed_ratio,0.9701292367703362,0.9701292367703362,0.0,1,122
+render_03,gpt-image-1,OpenAI,GPT-img-1,M2,protect_changed_ratio,0.8432820299500315,0.8432820299500315,0.0,1,122
+render_03,gpt-image-1,OpenAI,GPT-img-1,M3,border_changed_ratio,0.9715558601748746,0.9715558601748746,0.0,1,122
+render_03,gpt-image-1,OpenAI,GPT-img-1,M4,distance_lab_generated_to_target,23.532148361206055,23.532148361206055,0.0,1,122
+render_03,gpt-image-1,OpenAI,GPT-img-1,M6,highpass_correlation,-0.042619644815943124,-0.042619644815943124,0.0,1,122
+render_03,gpt-image-1-mini,OpenAI,GPT-img-mini,M1,edit_changed_ratio,0.9939039258705268,0.9939039258705268,0.0,1,120
+render_03,gpt-image-1-mini,OpenAI,GPT-img-mini,M2,protect_changed_ratio,0.83410614661833,0.83410614661833,0.0,1,120
+render_03,gpt-image-1-mini,OpenAI,GPT-img-mini,M3,border_changed_ratio,0.9708704592153158,0.9708704592153158,0.0,1,120
+render_03,gpt-image-1-mini,OpenAI,GPT-img-mini,M4,distance_lab_generated_to_target,26.095006942749023,26.095006942749023,0.0,1,120
+render_03,gpt-image-1-mini,OpenAI,GPT-img-mini,M6,highpass_correlation,-0.03862611697023968,-0.03862611697023968,0.0,1,120
+render_03,gpt-image-1.5,OpenAI,GPT-img-1.5,M1,edit_changed_ratio,0.9636673981943871,0.9636673981943871,0.0,1,121
+render_03,gpt-image-1.5,OpenAI,GPT-img-1.5,M2,protect_changed_ratio,0.6927180189879187,0.6927180189879187,0.0,1,121
+render_03,gpt-image-1.5,OpenAI,GPT-img-1.5,M3,border_changed_ratio,0.8989033584616213,0.8989033584616213,0.0,1,121
+render_03,gpt-image-1.5,OpenAI,GPT-img-1.5,M4,distance_lab_generated_to_target,22.90419578552246,22.90419578552246,0.0,1,121
+render_03,gpt-image-1.5,OpenAI,GPT-img-1.5,M6,highpass_correlation,-0.05136913037455297,-0.05136913037455297,0.0,1,121
+render_04,06_sd15_CN,SD1.5,SD1.5 CN,M1,edit_changed_ratio,0.6984384475437544,0.6879371336161246,0.041912906214121845,6,128
+render_04,06_sd15_CN,SD1.5,SD1.5 CN,M2,protect_changed_ratio,0.0,0.0,0.0,6,123
+render_04,06_sd15_CN,SD1.5,SD1.5 CN,M3,border_changed_ratio,0.70459531231878,0.7035946580448328,0.012683354088604552,6,127
+render_04,06_sd15_CN,SD1.5,SD1.5 CN,M4,distance_lab_generated_to_target,10.423862934112549,10.425596872965494,0.08959223111290966,6,123
+render_04,06_sd15_CN,SD1.5,SD1.5 CN,M6,highpass_correlation,0.25463884372784384,0.25756150207358136,0.014244672607265656,6,124
+render_04,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M1,edit_changed_ratio,0.667525773195674,0.6660450778247425,0.023015761578206288,6,130
+render_04,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M2,protect_changed_ratio,0.0,0.0,0.0,6,129
+render_04,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M3,border_changed_ratio,0.6558134164638543,0.6556787130038998,0.022099822496391495,6,129
+render_04,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M4,distance_lab_generated_to_target,15.767083168029785,15.76768430074056,0.22421475096633003,6,130
+render_04,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M6,highpass_correlation,0.5241528125113788,0.5236177351114271,0.012339282517148433,6,130
+render_04,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M1,edit_changed_ratio,0.7949514857486978,0.7975288053363259,0.028192238832956663,6,136
+render_04,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M2,protect_changed_ratio,0.0,0.0,0.0,6,135
+render_04,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M3,border_changed_ratio,0.8084516799436456,0.8078936227524057,0.00798580535991557,6,136
+render_04,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M4,distance_lab_generated_to_target,15.505599975585938,15.286211331685385,0.6218854558702425,6,136
+render_04,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M6,highpass_correlation,0.19937638070723135,0.20288875866332134,0.027476337282206227,6,136
+render_04,07_sdxl_CN,SDXL,SDXL CN,M1,edit_changed_ratio,0.2688750758034358,0.2680159692742264,0.03424799629799126,6,141
+render_04,07_sdxl_CN,SDXL,SDXL CN,M2,protect_changed_ratio,0.0,0.0,0.0,6,141
+render_04,07_sdxl_CN,SDXL,SDXL CN,M3,border_changed_ratio,0.4162336912591892,0.4154832005537288,0.015622105404109916,6,141
+render_04,07_sdxl_CN,SDXL,SDXL CN,M4,distance_lab_generated_to_target,10.823012828826904,10.821894327799479,0.1473135272491437,6,141
+render_04,07_sdxl_CN,SDXL,SDXL CN,M6,highpass_correlation,0.6133337127402974,0.6130173615681088,0.004732555448885149,6,146
+render_04,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M1,edit_changed_ratio,0.5249393571860144,0.5231352334746746,0.022000383487197954,6,147
+render_04,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M2,protect_changed_ratio,0.0,0.0,0.0,6,147
+render_04,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M3,border_changed_ratio,0.5513220182420605,0.5517068852705017,0.014204826281738648,6,147
+render_04,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M4,distance_lab_generated_to_target,14.769019603729248,14.769867102305094,0.10358520755777666,6,147
+render_04,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M6,highpass_correlation,0.7403306432799086,0.7403638115401326,0.04141010054998897,6,149
+render_04,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M1,edit_changed_ratio,0.9968465736807166,0.9941328077619788,0.005382932249692819,6,155
+render_04,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M2,protect_changed_ratio,0.0008950666034854273,0.0007559175936998776,0.0004027083897503265,6,156
+render_04,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M3,border_changed_ratio,0.9030712388859218,0.8778816918744433,0.05254938946811468,6,155
+render_04,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M4,distance_lab_generated_to_target,15.740898132324219,14.517759641011557,3.037961813677706,6,155
+render_04,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M6,highpass_correlation,0.060666094633068435,0.09656710959028782,0.07994541372395803,6,155
+render_04,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M1,edit_changed_ratio,0.43720436628246306,0.43720436628246306,0.0,1,159
+render_04,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M2,protect_changed_ratio,0.05799881159223638,0.05799881159223638,0.0,1,159
+render_04,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M3,border_changed_ratio,0.44867798175678475,0.44867798175678475,0.0,1,159
+render_04,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M4,distance_lab_generated_to_target,7.5758771896362305,7.5758771896362305,0.0,1,159
+render_04,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M6,highpass_correlation,0.8847011989286904,0.8847011989286904,0.0,1,159
+render_04,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M1,edit_changed_ratio,0.9987568223162527,0.9987568223162527,0.0,1,160
+render_04,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M2,protect_changed_ratio,0.30972313107834387,0.30972313107834387,0.0,1,160
+render_04,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M3,border_changed_ratio,0.9718277335169474,0.9718277335169474,0.0,1,160
+render_04,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M4,distance_lab_generated_to_target,12.526432991027832,12.526432991027832,0.0,1,160
+render_04,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M6,highpass_correlation,0.8284974051595315,0.8284974051595315,0.0,1,160
+render_04,gpt-image-1,OpenAI,GPT-img-1,M1,edit_changed_ratio,0.9610673135230562,0.9610673135230562,0.0,1,163
+render_04,gpt-image-1,OpenAI,GPT-img-1,M2,protect_changed_ratio,0.9166158960819462,0.9166158960819462,0.0,1,163
+render_04,gpt-image-1,OpenAI,GPT-img-1,M3,border_changed_ratio,0.9669784089585879,0.9669784089585879,0.0,1,163
+render_04,gpt-image-1,OpenAI,GPT-img-1,M4,distance_lab_generated_to_target,17.70439338684082,17.70439338684082,0.0,1,163
+render_04,gpt-image-1,OpenAI,GPT-img-1,M6,highpass_correlation,0.09367216738397408,0.09367216738397408,0.0,1,163
+render_04,gpt-image-1-mini,OpenAI,GPT-img-mini,M1,edit_changed_ratio,0.8526379624011969,0.8526379624011969,0.0,1,161
+render_04,gpt-image-1-mini,OpenAI,GPT-img-mini,M2,protect_changed_ratio,0.9179772999074156,0.9179772999074156,0.0,1,161
+render_04,gpt-image-1-mini,OpenAI,GPT-img-mini,M3,border_changed_ratio,0.8653735134501034,0.8653735134501034,0.0,1,161
+render_04,gpt-image-1-mini,OpenAI,GPT-img-mini,M4,distance_lab_generated_to_target,9.966423034667969,9.966423034667969,0.0,1,161
+render_04,gpt-image-1-mini,OpenAI,GPT-img-mini,M6,highpass_correlation,0.05225249349731148,0.05225249349731148,0.0,1,161
+render_04,gpt-image-1.5,OpenAI,GPT-img-1.5,M1,edit_changed_ratio,0.9495148574890997,0.9495148574890997,0.0,1,162
+render_04,gpt-image-1.5,OpenAI,GPT-img-1.5,M2,protect_changed_ratio,0.8318929530427878,0.8318929530427878,0.0,1,162
+render_04,gpt-image-1.5,OpenAI,GPT-img-1.5,M3,border_changed_ratio,0.9273755917319854,0.9273755917319854,0.0,1,162
+render_04,gpt-image-1.5,OpenAI,GPT-img-1.5,M4,distance_lab_generated_to_target,13.068063735961914,13.068063735961914,0.0,1,162
+render_04,gpt-image-1.5,OpenAI,GPT-img-1.5,M6,highpass_correlation,-0.03606432950578146,-0.03606432950578146,0.0,1,162
+render_05,06_sd15_CN,SD1.5,SD1.5 CN,M1,edit_changed_ratio,0.9920945851401557,0.991441630520502,0.006155236665332016,6,165
+render_05,06_sd15_CN,SD1.5,SD1.5 CN,M2,protect_changed_ratio,0.0,0.0,0.0,6,164
+render_05,06_sd15_CN,SD1.5,SD1.5 CN,M3,border_changed_ratio,0.9063324538178863,0.9070653767143911,0.005554762627185532,6,166
+render_05,06_sd15_CN,SD1.5,SD1.5 CN,M4,distance_lab_generated_to_target,16.14097833633423,15.908745129903158,2.940277113065466,6,166
+render_05,06_sd15_CN,SD1.5,SD1.5 CN,M6,highpass_correlation,0.03966441590697557,0.04118928880277242,0.030686023132550477,6,166
+render_05,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M1,edit_changed_ratio,0.9156289352171467,0.8909954448637855,0.11136545222195267,6,173
+render_05,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M2,protect_changed_ratio,0.0,0.0,0.0,6,170
+render_05,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M3,border_changed_ratio,0.8861037818743527,0.885224274398547,0.025040233261998474,6,172
+render_05,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M4,distance_lab_generated_to_target,23.58060359954834,23.365588823954266,5.1969448011802015,6,172
+render_05,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M6,highpass_correlation,0.1462477032278125,0.14515176647354208,0.031151698365435715,6,175
+render_05,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M1,edit_changed_ratio,0.9999999999995336,0.9999999999995336,0.0,6,176
+render_05,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M2,protect_changed_ratio,0.0,0.0,0.0,6,176
+render_05,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M3,border_changed_ratio,0.9270008794993229,0.9270008794993229,0.0,6,176
+render_05,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M4,distance_lab_generated_to_target,19.07196617126465,19.09338633219401,1.7891933531333795,6,177
+render_05,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M6,highpass_correlation,0.48497162723549014,0.4601899251837375,0.04253020096945198,6,177
+render_05,07_sdxl_CN,SDXL,SDXL CN,M1,edit_changed_ratio,0.6294016137304094,0.6218693157965478,0.2815781988484712,6,185
+render_05,07_sdxl_CN,SDXL,SDXL CN,M2,protect_changed_ratio,0.0,0.0,0.0,6,182
+render_05,07_sdxl_CN,SDXL,SDXL CN,M3,border_changed_ratio,0.6512752858342017,0.6530343007858133,0.08499390543719892,6,183
+render_05,07_sdxl_CN,SDXL,SDXL CN,M4,distance_lab_generated_to_target,28.92845916748047,28.93080488840739,4.1947766805598405,6,184
+render_05,07_sdxl_CN,SDXL,SDXL CN,M6,highpass_correlation,0.5090083656781808,0.5088469637760539,0.0014267981543747749,6,182
+render_05,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M1,edit_changed_ratio,0.9681917820992638,0.9585296083822464,0.04284191156963148,6,190
+render_05,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M2,protect_changed_ratio,0.0,0.0,0.0,6,188
+render_05,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M3,border_changed_ratio,0.9142480211001387,0.9117560832520222,0.015697559108894536,6,191
+render_05,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M4,distance_lab_generated_to_target,19.132745265960693,19.081297397613525,5.957836824800906,6,190
+render_05,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M6,highpass_correlation,0.44218830736631964,0.4425484238109896,0.0673033485973083,6,190
+render_05,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M1,edit_changed_ratio,0.9999999999995336,0.9999999999995336,0.0,6,194
+render_05,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M2,protect_changed_ratio,7.565092688830794e-05,6.687980493024324e-05,4.7195747869778365e-05,6,197
+render_05,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M3,border_changed_ratio,0.9643799472210698,0.9426854294845265,0.04025742053573346,6,196
+render_05,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M4,distance_lab_generated_to_target,20.182405471801758,20.36917273203532,0.5655261559567808,6,198
+render_05,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M6,highpass_correlation,-0.15120964379723095,-0.08527888862902439,0.14004433395324853,6,196
+render_05,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M1,edit_changed_ratio,0.9999999999995336,0.9999999999995336,0.0,1,200
+render_05,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M2,protect_changed_ratio,0.08129514386832257,0.08129514386832257,0.0,1,200
+render_05,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M3,border_changed_ratio,0.9991204925153992,0.9991204925153992,0.0,1,200
+render_05,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M4,distance_lab_generated_to_target,11.975751876831055,11.975751876831055,0.0,1,200
+render_05,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M6,highpass_correlation,-0.04217732193785835,-0.04217732193785835,0.0,1,200
+render_05,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M1,edit_changed_ratio,0.9999999999995336,0.9999999999995336,0.0,1,201
+render_05,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M2,protect_changed_ratio,0.027379057192098925,0.027379057192098925,0.0,1,201
+render_05,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M3,border_changed_ratio,0.9982409850395934,0.9982409850395934,0.0,1,201
+render_05,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M4,distance_lab_generated_to_target,10.81430435180664,10.81430435180664,0.0,1,201
+render_05,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M6,highpass_correlation,0.032876644212607505,0.032876644212607505,0.0,1,201
+render_05,gpt-image-1,OpenAI,GPT-img-1,M1,edit_changed_ratio,0.9999999999995336,0.9999999999995336,0.0,1,204
+render_05,gpt-image-1,OpenAI,GPT-img-1,M2,protect_changed_ratio,0.8299893430867662,0.8299893430867662,0.0,1,204
+render_05,gpt-image-1,OpenAI,GPT-img-1,M3,border_changed_ratio,0.999999999991205,0.999999999991205,0.0,1,204
+render_05,gpt-image-1,OpenAI,GPT-img-1,M4,distance_lab_generated_to_target,17.491031646728516,17.491031646728516,0.0,1,204
+render_05,gpt-image-1,OpenAI,GPT-img-1,M6,highpass_correlation,0.06725763628916175,0.06725763628916175,0.0,1,204
+render_05,gpt-image-1-mini,OpenAI,GPT-img-mini,M1,edit_changed_ratio,0.9999999999995336,0.9999999999995336,0.0,1,202
+render_05,gpt-image-1-mini,OpenAI,GPT-img-mini,M2,protect_changed_ratio,0.957267093820243,0.957267093820243,0.0,1,202
+render_05,gpt-image-1-mini,OpenAI,GPT-img-mini,M3,border_changed_ratio,0.999999999991205,0.999999999991205,0.0,1,202
+render_05,gpt-image-1-mini,OpenAI,GPT-img-mini,M4,distance_lab_generated_to_target,14.274897575378418,14.274897575378418,0.0,1,202
+render_05,gpt-image-1-mini,OpenAI,GPT-img-mini,M6,highpass_correlation,-0.001378498621945717,-0.001378498621945717,0.0,1,202
+render_05,gpt-image-1.5,OpenAI,GPT-img-1.5,M1,edit_changed_ratio,0.9999999999995336,0.9999999999995336,0.0,1,203
+render_05,gpt-image-1.5,OpenAI,GPT-img-1.5,M2,protect_changed_ratio,0.6834699435577852,0.6834699435577852,0.0,1,203
+render_05,gpt-image-1.5,OpenAI,GPT-img-1.5,M3,border_changed_ratio,0.9929639401847585,0.9929639401847585,0.0,1,203
+render_05,gpt-image-1.5,OpenAI,GPT-img-1.5,M4,distance_lab_generated_to_target,14.70322036743164,14.70322036743164,0.0,1,203
+render_05,gpt-image-1.5,OpenAI,GPT-img-1.5,M6,highpass_correlation,-0.02262427849970624,-0.02262427849970624,0.0,1,203
+render_06,06_sd15_CN,SD1.5,SD1.5 CN,M1,edit_changed_ratio,0.9638212716528252,0.9622388599901147,0.005747176611560352,6,207
+render_06,06_sd15_CN,SD1.5,SD1.5 CN,M2,protect_changed_ratio,0.0,0.0,0.0,6,205
+render_06,06_sd15_CN,SD1.5,SD1.5 CN,M3,border_changed_ratio,0.8322225666447114,0.8301560239706083,0.007186298152763423,6,207
+render_06,06_sd15_CN,SD1.5,SD1.5 CN,M4,distance_lab_generated_to_target,21.239794731140137,21.421608924865723,1.5698504799674866,6,207
+render_06,06_sd15_CN,SD1.5,SD1.5 CN,M6,highpass_correlation,0.04664780522211257,0.046113466852437564,0.007460293516064372,6,205
+render_06,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M1,edit_changed_ratio,0.7026223423058555,0.7094170328097013,0.18481258763029795,6,214
+render_06,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M2,protect_changed_ratio,0.0,0.0,0.0,6,211
+render_06,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M3,border_changed_ratio,0.7262089274632265,0.7279654887362143,0.06496701748575645,6,213
+render_06,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M4,distance_lab_generated_to_target,25.473508834838867,25.25015672047933,2.9869838083414986,6,213
+render_06,06_sd15_ui_loop_CN,SD1.5,SD1.5 Loop,M6,highpass_correlation,0.5456640567358564,0.5453196420665302,0.014129780648014748,6,215
+render_06,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M1,edit_changed_ratio,0.9997032978131156,0.9997011935422875,4.1662436815520924e-05,6,217
+render_06,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M2,protect_changed_ratio,0.0,0.0,0.0,6,217
+render_06,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M3,border_changed_ratio,0.9051456912571215,0.9051198594736953,0.0006290450331611871,6,221
+render_06,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M4,distance_lab_generated_to_target,9.93173360824585,9.966820081075033,0.8162997340759842,6,218
+render_06,06b_sd15_CN_lora,SD1.5,SD1.5 LoRA,M6,highpass_correlation,0.14334427103843675,0.1459689717564507,0.016862695171031054,6,218
+render_06,07_sdxl_CN,SDXL,SDXL CN,M1,edit_changed_ratio,0.6843341245390784,0.6843193946432818,0.2823612393568855,6,226
+render_06,07_sdxl_CN,SDXL,SDXL CN,M2,protect_changed_ratio,0.0,0.0,0.0,6,223
+render_06,07_sdxl_CN,SDXL,SDXL CN,M3,border_changed_ratio,0.7869652820818553,0.7874044224001023,0.04628807644357708,6,226
+render_06,07_sdxl_CN,SDXL,SDXL CN,M4,distance_lab_generated_to_target,25.780466079711914,25.729109128316242,3.5869754435322463,6,225
+render_06,07_sdxl_CN,SDXL,SDXL CN,M6,highpass_correlation,0.6066239890954039,0.6061348102222524,0.006030727948218402,6,226
+render_06,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M1,edit_changed_ratio,0.7750997424371528,0.7715182734877736,0.1571518801992765,6,231
+render_06,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M2,protect_changed_ratio,0.0,0.0,0.0,6,229
+render_06,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M3,border_changed_ratio,0.7008679479220383,0.6996280223175765,0.07383893181206254,6,231
+render_06,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M4,distance_lab_generated_to_target,19.646445274353027,19.635423978169758,2.3204935702081952,6,231
+render_06,07_sdxl_ui_loop_CN,SDXL,SDXL Loop,M6,highpass_correlation,0.6698669849361527,0.6697069948319833,0.00451136557421399,6,231
+render_06,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M1,edit_changed_ratio,0.9952653906367108,0.9950486507414196,0.0022695875402236527,6,236
+render_06,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M2,protect_changed_ratio,0.00047224970765488976,0.0004497616263379903,0.00025755153582512593,6,237
+render_06,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M3,border_changed_ratio,0.8254804711704503,0.8261004339726812,0.013064652712578256,6,237
+render_06,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M4,distance_lab_generated_to_target,23.91273784637451,23.81082312266032,0.5762415287212105,6,237
+render_06,07b_sdxl_CN_lora,SDXL,SDXL LoRA,M6,highpass_correlation,0.4812662288703073,0.49488864235248337,0.03965308717109962,6,237
+render_06,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M1,edit_changed_ratio,0.986780970657923,0.986780970657923,0.0,1,241
+render_06,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M2,protect_changed_ratio,0.10089277682826965,0.10089277682826965,0.0,1,241
+render_06,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M3,border_changed_ratio,0.6971481711086528,0.6971481711086528,0.0,1,241
+render_06,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M4,distance_lab_generated_to_target,21.698530197143555,21.698530197143555,0.0,1,241
+render_06,gemini-2.5-flash-image,Gemini,Gemini 2.5 Flash,M6,highpass_correlation,0.7970864911253264,0.7970864911253264,0.0,1,241
+render_06,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M1,edit_changed_ratio,0.9965279531335544,0.9965279531335544,0.0,1,242
+render_06,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M2,protect_changed_ratio,0.08709633894035182,0.08709633894035182,0.0,1,242
+render_06,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M3,border_changed_ratio,0.7820830750142869,0.7820830750142869,0.0,1,242
+render_06,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M4,distance_lab_generated_to_target,19.173982620239258,19.173982620239258,0.0,1,242
+render_06,gemini-3-pro-image-preview,Gemini,Gemini 3 Pro,M6,highpass_correlation,0.7953191396718375,0.7953191396718375,0.0,1,242
+render_06,gpt-image-1,OpenAI,GPT-img-1,M1,edit_changed_ratio,0.9957072875106061,0.9957072875106061,0.0,1,245
+render_06,gpt-image-1,OpenAI,GPT-img-1,M2,protect_changed_ratio,0.969708554466024,0.969708554466024,0.0,1,245
+render_06,gpt-image-1,OpenAI,GPT-img-1,M3,border_changed_ratio,0.9793862368242725,0.9793862368242725,0.0,1,245
+render_06,gpt-image-1,OpenAI,GPT-img-1,M4,distance_lab_generated_to_target,21.393657684326172,21.393657684326172,0.0,1,245
+render_06,gpt-image-1,OpenAI,GPT-img-1,M6,highpass_correlation,0.017012573697883854,0.017012573697883854,0.0,1,245
+render_06,gpt-image-1-mini,OpenAI,GPT-img-mini,M1,edit_changed_ratio,0.9963890712589015,0.9963890712589015,0.0,1,243
+render_06,gpt-image-1-mini,OpenAI,GPT-img-mini,M2,protect_changed_ratio,0.9790298641718788,0.9790298641718788,0.0,1,243
+render_06,gpt-image-1-mini,OpenAI,GPT-img-mini,M3,border_changed_ratio,0.9832610043382156,0.9832610043382156,0.0,1,243
+render_06,gpt-image-1-mini,OpenAI,GPT-img-mini,M4,distance_lab_generated_to_target,21.261667251586914,21.261667251586914,0.0,1,243
+render_06,gpt-image-1-mini,OpenAI,GPT-img-mini,M6,highpass_correlation,-0.012929203892090355,-0.012929203892090355,0.0,1,243
+render_06,gpt-image-1.5,OpenAI,GPT-img-1.5,M1,edit_changed_ratio,0.9878036462803662,0.9878036462803662,0.0,1,244
+render_06,gpt-image-1.5,OpenAI,GPT-img-1.5,M2,protect_changed_ratio,0.9606795898172887,0.9606795898172887,0.0,1,244
+render_06,gpt-image-1.5,OpenAI,GPT-img-1.5,M3,border_changed_ratio,0.9589274643506527,0.9589274643506527,0.0,1,244
+render_06,gpt-image-1.5,OpenAI,GPT-img-1.5,M4,distance_lab_generated_to_target,15.05754280090332,15.05754280090332,0.0,1,244
+render_06,gpt-image-1.5,OpenAI,GPT-img-1.5,M6,highpass_correlation,0.009436662482700012,0.009436662482700012,0.0,1,244

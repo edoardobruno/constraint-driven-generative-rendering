@@ -1,0 +1,18 @@
+======================================================================
+EXPORT DATASET 3DS MAX
+======================================================================
+
+[INFO] Timestamp: 2026-02-23T20:20:54
+[INFO] Scene ID: render_01_ade20k
+[INFO] Camera attiva: cam_1.5_512x341
+
+[INFO] Raccolta materiali...
+[INFO] Materiali totali: 63
+[INFO] Raccolta nodi...
+[INFO] Nodi totali: 444
+[INFO] Validazione...
+[INFO] Warnings generati: 29
+[INFO] Assemblaggio JSON
+
+[INFO] Salvataggio JSON...
+[OK] JSON scritto: G:\Il mio Drive\master_bicocca\project_work\pw_render_aigen\input\render_01_in_ade20k\metadati\scene_full_manifest.json

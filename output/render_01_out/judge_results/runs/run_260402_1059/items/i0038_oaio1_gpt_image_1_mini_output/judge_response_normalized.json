@@ -1,0 +1,63 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'editing è confinato esclusivamente alle pareti interne, senza alcuna estensione verso elementi non autorizzati come soffitto, travi o pavimento.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 5,
+      "rationale": "La geometria della stanza, incluse travi, colonne e mobili, rimane invariata; nessuna deformazione o distorsione strutturale è visibile.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 2,
+      "rationale": "Sono evidenti sbordamenti cromatici ai bordi delle pareti, con un'inglobazione incompleta del colore rosso che crea aloni visibili sulle cornici e sugli elementi adiacenti.",
+      "failure_flag": true
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 4,
+      "rationale": "Il colore rosso è stato applicato uniformemente, ma presenta una leggera deviazione cromatica rispetto al target 'crimson_red' dovuta a riflessi ambientali non correttamente compensati.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 5,
+      "rationale": "La texture della parete mantiene la sua microstruttura e non mostra segni di ingrandimento o degradazione; il gradiente luminoso sulla superficie conferma coerenza con l'illuminazione ambientale.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 3,
+      "rationale": "L'immagine appare plausibile globalmente, ma i bleeding ai bordi compromettono la credibilità di un rendering professionale, riducendo l'impatto visivo di precisione.",
+      "failure_flag": false
+    }
+  ],
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita.",
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "L'editing è accuratamente localizzato sulle pareti e conserva la struttura architettonica. Tuttavia, i bleeding cromatici ai bordi riducono significativamente l'integrazione locale. La credibilità complessiva è compromessa da questi difetti di composizione marginale.",
+  "main_strengths": [
+    "Mantenimento completo della geometria e composizione originale",
+    "Texture e microstruttura della parete perfettamente conservate"
+  ],
+  "main_weaknesses": [
+    "Aloni cromatici ai bordi delle pareti",
+    "Deviazione cromatica non completamente corretta"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Rendering con editing accurato ma con sbordamenti visibili ai bordi.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "near_target"
+}

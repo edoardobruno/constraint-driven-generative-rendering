@@ -1,0 +1,11 @@
+family_id,family_name,group_kind,primary_metric,direction,count_cases,count_valid,count_null,valid_ratio,metric_mean,metric_median,metric_std,metric_min,metric_max,display_model_label,rank,model_name
+M3,Border leakage,display_model_label,border_changed_ratio,asc,6,6,0,1.0,0.5570409982158139,0.5586749851439137,0.18360080915706323,0.3841354723696252,0.7275698158029484,07_sdxl_CN,1,07_sdxl_CN
+M3,Border leakage,display_model_label,border_changed_ratio,asc,6,6,0,1.0,0.7643592790628905,0.7663398692787691,0.15553819416074222,0.6176470588216945,0.9073083778939176,07_sdxl_ui_loop_CN,2,07_sdxl_ui_loop_CN
+M3,Border leakage,display_model_label,border_changed_ratio,asc,6,6,0,1.0,0.8567042978782234,0.8618538324395073,0.05618498444357937,0.7953060011859914,0.9087938205558266,06_sd15_ui_loop_CN,3,06_sd15_ui_loop_CN
+M3,Border leakage,display_model_label,border_changed_ratio,asc,6,6,0,1.0,0.8580411962739412,0.8576945929861625,0.03510496288663773,0.8235294117622592,0.8933452168719747,06_sd15_CN,4,06_sd15_CN
+M3,Border leakage,display_model_label,border_changed_ratio,asc,6,6,0,1.0,0.9062190532751847,0.905674390965818,0.0017891209808838216,0.9043374925701,0.9090909090882084,06b_sd15_CN_lora,5,06b_sd15_CN_lora
+M3,Border leakage,display_model_label,border_changed_ratio,asc,6,6,0,1.0,0.9508813626432436,0.9677658942336074,0.03801789222293349,0.8850267379652851,0.980986333924596,07b_sdxl_CN_lora,6,07b_sdxl_CN_lora
+M3,Border leakage,display_model_label,border_changed_ratio,asc,2,2,0,1.0,0.9774212715360149,0.9774212715360149,0.02226777148115014,0.9616755793197812,0.9931669637522486,single_turn_001,7,single_turn_001
+M3,Border leakage,display_model_label,border_changed_ratio,asc,1,1,0,1.0,0.987522281636995,0.987522281636995,,0.987522281636995,0.987522281636995,gpt-image-1.5,8,gpt-image-1.5
+M3,Border leakage,display_model_label,border_changed_ratio,asc,2,2,0,1.0,0.993909685083203,0.993909685083203,0.008613005950256093,0.9878193701693768,0.9999999999970292,gpt-image-1,9,gpt-image-1
+M3,Border leakage,display_model_label,border_changed_ratio,asc,1,1,0,1.0,0.9999999999970292,0.9999999999970292,,0.9999999999970292,0.9999999999970292,gpt-image-1-mini,10,gpt-image-1-mini

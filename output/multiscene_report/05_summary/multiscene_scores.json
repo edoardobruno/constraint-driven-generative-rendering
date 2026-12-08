@@ -1,0 +1,1755 @@
+{
+  "generated_at": "2026-04-02T17:11:55",
+  "scenes_included": [
+    "render_01",
+    "render_02",
+    "render_03",
+    "render_04",
+    "render_05",
+    "render_06"
+  ],
+  "metric_order": [
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M6"
+  ],
+  "metric_specs": {
+    "M1": {
+      "column": "edit_changed_ratio",
+      "direction": "max",
+      "name": "ROI edit magnitude",
+      "label": "M1 Edit (↑)",
+      "fmt": "{:.3f}"
+    },
+    "M2": {
+      "column": "protect_changed_ratio",
+      "direction": "min",
+      "name": "Protected region preservation",
+      "label": "M2 Protect (↓)",
+      "fmt": "{:.3f}"
+    },
+    "M3": {
+      "column": "border_changed_ratio",
+      "direction": "min",
+      "name": "Border leakage",
+      "label": "M3 Border (↓)",
+      "fmt": "{:.3f}"
+    },
+    "M4": {
+      "column": "distance_lab_generated_to_target",
+      "direction": "min",
+      "name": "Color accuracy",
+      "label": "M4 Color (↓)",
+      "fmt": "{:.2f}"
+    },
+    "M6": {
+      "column": "highpass_correlation",
+      "direction": "max",
+      "name": "Surface texture consistency",
+      "label": "M6 Texture (↑)",
+      "fmt": "{:.3f}"
+    }
+  },
+  "run_selection": {
+    "render_01": {
+      "06_sd15_CN": "run_0001",
+      "06_sd15_ui_loop_CN": "run_0001",
+      "06b_sd15_CN_lora": "run_0001",
+      "07_sdxl_CN": "run_0001",
+      "07_sdxl_ui_loop_CN": "run_0001",
+      "07b_sdxl_CN_lora": "run_0001",
+      "gemini-2.5-flash-image": "single_turn_001",
+      "gemini-3-pro-image-preview": "single_turn_001",
+      "gpt-image-1": "run_openai_001",
+      "gpt-image-1.5": "run_openai_001",
+      "gpt-image-1-mini": "run_openai_001"
+    },
+    "render_02": {
+      "06_sd15_CN": "run_0001",
+      "06_sd15_ui_loop_CN": "run_0001",
+      "06b_sd15_CN_lora": "run_0001",
+      "07_sdxl_CN": "run_0001",
+      "07_sdxl_ui_loop_CN": "run_0001",
+      "07b_sdxl_CN_lora": "run_0001",
+      "gemini-2.5-flash-image": "single_turn_001",
+      "gemini-3-pro-image-preview": "single_turn_001",
+      "gpt-image-1": "run_openai_001",
+      "gpt-image-1.5": "run_openai_001",
+      "gpt-image-1-mini": "run_openai_001"
+    },
+    "render_03": {
+      "06_sd15_CN": "run_0001",
+      "06_sd15_ui_loop_CN": "run_0001",
+      "06b_sd15_CN_lora": "run_0001",
+      "07_sdxl_CN": "run_0001",
+      "07_sdxl_ui_loop_CN": "run_0001",
+      "07b_sdxl_CN_lora": "run_0001",
+      "gemini-2.5-flash-image": "single_turn_001",
+      "gemini-3-pro-image-preview": "single_turn_001",
+      "gpt-image-1": "run_openai_001",
+      "gpt-image-1.5": "run_openai_001",
+      "gpt-image-1-mini": "run_openai_001"
+    },
+    "render_04": {
+      "06_sd15_CN": "run_0001",
+      "06_sd15_ui_loop_CN": "run_0001",
+      "06b_sd15_CN_lora": "run_0001",
+      "07_sdxl_CN": "run_0001",
+      "07_sdxl_ui_loop_CN": "run_0001",
+      "07b_sdxl_CN_lora": "run_0001",
+      "gemini-2.5-flash-image": "single_turn_001",
+      "gemini-3-pro-image-preview": "single_turn_001",
+      "gpt-image-1": "run_openai_001",
+      "gpt-image-1.5": "run_openai_001",
+      "gpt-image-1-mini": "run_openai_001"
+    },
+    "render_05": {
+      "06_sd15_CN": "run_0001",
+      "06_sd15_ui_loop_CN": "run_0001",
+      "06b_sd15_CN_lora": "run_0001",
+      "07_sdxl_CN": "run_0001",
+      "07_sdxl_ui_loop_CN": "run_0001",
+      "07b_sdxl_CN_lora": "run_0001",
+      "gemini-2.5-flash-image": "single_turn_002",
+      "gemini-3-pro-image-preview": "single_turn_002",
+      "gpt-image-1": "run_openai_003",
+      "gpt-image-1.5": "run_openai_003",
+      "gpt-image-1-mini": "run_openai_003"
+    },
+    "render_06": {
+      "06_sd15_CN": "run_0001",
+      "06_sd15_ui_loop_CN": "run_0001",
+      "06b_sd15_CN_lora": "run_0001",
+      "07_sdxl_CN": "run_0001",
+      "07_sdxl_ui_loop_CN": "run_0001",
+      "07b_sdxl_CN_lora": "run_0001",
+      "gemini-2.5-flash-image": "single_turn_001",
+      "gemini-3-pro-image-preview": "single_turn_001",
+      "gpt-image-1": "run_openai_001",
+      "gpt-image-1.5": "run_openai_001",
+      "gpt-image-1-mini": "run_openai_001"
+    }
+  },
+  "scores_by_submodel": {
+    "gemini-2.5-flash-image": {
+      "display_label": "Gemini 2.5 Flash",
+      "group": "Gemini",
+      "composite_score": 0.7830845056596403,
+      "scene_coverage_min": 6,
+      "scene_coverage_ratio": 1.0,
+      "metrics": {
+        "M1": {
+          "mean": 0.8951715343498411,
+          "std": 0.20545043513620886,
+          "n_scenes": 6,
+          "avg_images_per_scene": 1.0,
+          "norm_score": 0.7877627279934053
+        },
+        "M2": {
+          "mean": 0.16951713172030178,
+          "std": 0.14342960608301655,
+          "n_scenes": 6,
+          "avg_images_per_scene": 1.0,
+          "norm_score": 0.81588747217453
+        },
+        "M3": {
+          "mean": 0.7829989240852492,
+          "std": 0.18219802044058378,
+          "n_scenes": 6,
+          "avg_images_per_scene": 1.0,
+          "norm_score": 0.5170679066971836
+        },
+        "M4": {
+          "mean": 18.628656546274822,
+          "std": 12.27711726742219,
+          "n_scenes": 6,
+          "avg_images_per_scene": 1.0,
+          "norm_score": 1.0
+        },
+        "M6": {
+          "mean": 0.5187978971015303,
+          "std": 0.37467785186525987,
+          "n_scenes": 6,
+          "avg_images_per_scene": 1.0,
+          "norm_score": 0.7947044214330825
+        }
+      }
+    },
+    "06b_sd15_CN_lora": {
+      "display_label": "SD1.5 LoRA",
+      "group": "SD1.5",
+      "composite_score": 0.7164410497511717,
+      "scene_coverage_min": 6,
+      "scene_coverage_ratio": 1.0,
+      "metrics": {
+        "M1": {
+          "mean": 0.954330279167254,
+          "std": 0.07539925323519478,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 0.9133944824746059
+        },
+        "M2": {
+          "mean": 0.0,
+          "std": 0.0,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 1.0
+        },
+        "M3": {
+          "mean": 0.8794580854028501,
+          "std": 0.04335111276178076,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 0.2652991780465322
+        },
+        "M4": {
+          "mean": 19.437982002894085,
+          "std": 8.660693166270296,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 0.8758064866450525
+        },
+        "M6": {
+          "mean": 0.33025044637126394,
+          "std": 0.1371332513277485,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 0.5277051015896679
+        }
+      }
+    },
+    "gemini-3-pro-image-preview": {
+      "display_label": "Gemini 3 Pro",
+      "group": "Gemini",
+      "composite_score": 0.707476087847801,
+      "scene_coverage_min": 6,
+      "scene_coverage_ratio": 1.0,
+      "metrics": {
+        "M1": {
+          "mean": 0.9918517403767814,
+          "std": 0.013349359839393391,
+          "n_scenes": 6,
+          "avg_images_per_scene": 1.0,
+          "norm_score": 0.9930764807489123
+        },
+        "M2": {
+          "mean": 0.11119392796067118,
+          "std": 0.094251589605973,
+          "n_scenes": 6,
+          "avg_images_per_scene": 1.0,
+          "norm_score": 0.8792322938223088
+        },
+        "M3": {
+          "mean": 0.875469168256529,
+          "std": 0.1129724459451656,
+          "n_scenes": 6,
+          "avg_images_per_scene": 1.0,
+          "norm_score": 0.2757106784670609
+        },
+        "M4": {
+          "mean": 20.717100461324055,
+          "std": 10.209502283001111,
+          "n_scenes": 6,
+          "avg_images_per_scene": 1.0,
+          "norm_score": 0.6795217731835862
+        },
+        "M6": {
+          "mean": 0.4588684609070734,
+          "std": 0.4070510410209619,
+          "n_scenes": 6,
+          "avg_images_per_scene": 1.0,
+          "norm_score": 0.7098392130171367
+        }
+      }
+    },
+    "07_sdxl_ui_loop_CN": {
+      "display_label": "SDXL Loop",
+      "group": "SDXL",
+      "composite_score": 0.7066342872791386,
+      "scene_coverage_min": 6,
+      "scene_coverage_ratio": 1.0,
+      "metrics": {
+        "M1": {
+          "mean": 0.7358032506453207,
+          "std": 0.1303305443923307,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 0.449322195621539
+        },
+        "M2": {
+          "mean": 0.0,
+          "std": 0.0,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 1.0
+        },
+        "M3": {
+          "mean": 0.6890475064638156,
+          "std": 0.12666201597374732,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 0.7622911560637378
+        },
+        "M4": {
+          "mean": 22.949150562286377,
+          "std": 10.944648432168856,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 0.33700672963024303
+        },
+        "M6": {
+          "mean": 0.6528624909331158,
+          "std": 0.10125716643284217,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 0.984551355080173
+        }
+      }
+    },
+    "07b_sdxl_CN_lora": {
+      "display_label": "SDXL LoRA",
+      "group": "SDXL",
+      "composite_score": 0.6419915923244417,
+      "scene_coverage_min": 6,
+      "scene_coverage_ratio": 1.0,
+      "metrics": {
+        "M1": {
+          "mean": 0.9951119567950344,
+          "std": 0.007603132099556521,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 1.0
+        },
+        "M2": {
+          "mean": 0.0006475678862053372,
+          "std": 0.00031009424785760566,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 0.9992966766293299
+        },
+        "M3": {
+          "mean": 0.8968188228728261,
+          "std": 0.0949776835240877,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 0.2199857962842544
+        },
+        "M4": {
+          "mean": 21.403462251027424,
+          "std": 5.685593860303646,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 0.5741974176988038
+        },
+        "M6": {
+          "mean": 0.2517050288008121,
+          "std": 0.3370271131413049,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 0.4164780710098203
+        }
+      }
+    },
+    "06_sd15_CN": {
+      "display_label": "SD1.5 CN",
+      "group": "SD1.5",
+      "composite_score": 0.6145834002587198,
+      "scene_coverage_min": 6,
+      "scene_coverage_ratio": 1.0,
+      "metrics": {
+        "M1": {
+          "mean": 0.897444554949879,
+          "std": 0.10614867593635566,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 0.7925898007589961
+        },
+        "M2": {
+          "mean": 0.0,
+          "std": 0.0,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 1.0
+        },
+        "M3": {
+          "mean": 0.7994808873040679,
+          "std": 0.07188315431798799,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 0.4740482197272162
+        },
+        "M4": {
+          "mean": 21.892603715260822,
+          "std": 10.72982478090981,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 0.4991371357394444
+        },
+        "M6": {
+          "mean": 0.17449484457300446,
+          "std": 0.11471716504723256,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 0.30714184506794306
+        }
+      }
+    },
+    "07_sdxl_CN": {
+      "display_label": "SDXL CN",
+      "group": "SDXL",
+      "composite_score": 0.6,
+      "scene_coverage_min": 6,
+      "scene_coverage_ratio": 1.0,
+      "metrics": {
+        "M1": {
+          "mean": 0.5242218935167618,
+          "std": 0.16057796842791708,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 0.0
+        },
+        "M2": {
+          "mean": 0.0,
+          "std": 0.0,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 1.0
+        },
+        "M3": {
+          "mean": 0.5979750533964437,
+          "std": 0.1105753612073807,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 1.0
+        },
+        "M4": {
+          "mean": 25.145304918289185,
+          "std": 11.833378334815071,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 0.0
+        },
+        "M6": {
+          "mean": 0.6637718918206488,
+          "std": 0.10394457782563205,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 1.0
+        }
+      }
+    },
+    "06_sd15_ui_loop_CN": {
+      "display_label": "SD1.5 Loop",
+      "group": "SD1.5",
+      "composite_score": 0.5923733301689704,
+      "scene_coverage_min": 6,
+      "scene_coverage_ratio": 1.0,
+      "metrics": {
+        "M1": {
+          "mean": 0.8356006083174975,
+          "std": 0.12387175081749144,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 0.6612556498494774
+        },
+        "M2": {
+          "mean": 0.0,
+          "std": 0.0,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 1.0
+        },
+        "M3": {
+          "mean": 0.7461974419056917,
+          "std": 0.0965851910226515,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 0.6131237116020114
+        },
+        "M4": {
+          "mean": 24.90157477060954,
+          "std": 8.516180266545067,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 0.037401150678367225
+        },
+        "M6": {
+          "mean": 0.4166725113459582,
+          "std": 0.14808724495672615,
+          "n_scenes": 6,
+          "avg_images_per_scene": 6.0,
+          "norm_score": 0.6500861387149962
+        }
+      }
+    },
+    "gpt-image-1.5": {
+      "display_label": "GPT-img-1.5",
+      "group": "OpenAI",
+      "composite_score": 0.42765120613825297,
+      "scene_coverage_min": 6,
+      "scene_coverage_ratio": 1.0,
+      "metrics": {
+        "M1": {
+          "mean": 0.966509584588132,
+          "std": 0.035277368827756214,
+          "n_scenes": 6,
+          "avg_images_per_scene": 1.0,
+          "norm_score": 0.9392589174471497
+        },
+        "M2": {
+          "mean": 0.797109223589076,
+          "std": 0.09422305543188127,
+          "n_scenes": 6,
+          "avg_images_per_scene": 1.0,
+          "norm_score": 0.13425980832351203
+        },
+        "M3": {
+          "mean": 0.9483551716374437,
+          "std": 0.03438365645690367,
+          "n_scenes": 6,
+          "avg_images_per_scene": 1.0,
+          "norm_score": 0.08547041349918001
+        },
+        "M4": {
+          "mean": 18.763766924540203,
+          "std": 8.091396774443977,
+          "n_scenes": 6,
+          "avg_images_per_scene": 1.0,
+          "norm_score": 0.979266891421423
+        },
+        "M6": {
+          "mean": -0.04240013453822955,
+          "std": 0.062028264248167424,
+          "n_scenes": 6,
+          "avg_images_per_scene": 1.0,
+          "norm_score": 0.0
+        }
+      }
+    },
+    "gpt-image-1-mini": {
+      "display_label": "GPT-img-mini",
+      "group": "OpenAI",
+      "composite_score": 0.34596341997874935,
+      "scene_coverage_min": 6,
+      "scene_coverage_ratio": 1.0,
+      "metrics": {
+        "M1": {
+          "mean": 0.9738034513408804,
+          "std": 0.054234404926672745,
+          "n_scenes": 6,
+          "avg_images_per_scene": 1.0,
+          "norm_score": 0.9547484495514578
+        },
+        "M2": {
+          "mean": 0.9207256764243444,
+          "std": 0.0454897671777808,
+          "n_scenes": 6,
+          "avg_images_per_scene": 1.0,
+          "norm_score": 0.0
+        },
+        "M3": {
+          "mean": 0.9668541877911548,
+          "std": 0.04654561328414594,
+          "n_scenes": 6,
+          "avg_images_per_scene": 1.0,
+          "norm_score": 0.03718600261805535
+        },
+        "M4": {
+          "mean": 20.544352372487385,
+          "std": 6.381098922340229,
+          "n_scenes": 6,
+          "avg_images_per_scene": 1.0,
+          "norm_score": 0.7060305057367394
+        },
+        "M6": {
+          "mean": -0.019907042887050027,
+          "std": 0.06716041119227366,
+          "n_scenes": 6,
+          "avg_images_per_scene": 1.0,
+          "norm_score": 0.03185214198749425
+        }
+      }
+    },
+    "gpt-image-1": {
+      "display_label": "GPT-img-1",
+      "group": "OpenAI",
+      "composite_score": 0.289358080827979,
+      "scene_coverage_min": 6,
+      "scene_coverage_ratio": 1.0,
+      "metrics": {
+        "M1": {
+          "mean": 0.9841190178339078,
+          "std": 0.015305742595304499,
+          "n_scenes": 6,
+          "avg_images_per_scene": 1.0,
+          "norm_score": 0.976654977842184
+        },
+        "M2": {
+          "mean": 0.8946936573662504,
+          "std": 0.053413429134381754,
+          "n_scenes": 6,
+          "avg_images_per_scene": 1.0,
+          "norm_score": 0.02827337145542621
+        },
+        "M3": {
+          "mean": 0.9811011145024895,
+          "std": 0.013916236412430503,
+          "n_scenes": 6,
+          "avg_images_per_scene": 1.0,
+          "norm_score": 0.0
+        },
+        "M4": {
+          "mean": 22.950288772583008,
+          "std": 8.128160775146382,
+          "n_scenes": 6,
+          "avg_images_per_scene": 1.0,
+          "norm_score": 0.33683206771331053
+        },
+        "M6": {
+          "mean": 0.031769104301085066,
+          "std": 0.06667914754353049,
+          "n_scenes": 6,
+          "avg_images_per_scene": 1.0,
+          "norm_score": 0.1050299871289742
+        }
+      }
+    }
+  },
+  "best_by_metric": {
+    "M1": {
+      "submodel": "07b_sdxl_CN_lora",
+      "display_label": "SDXL LoRA",
+      "group": "SDXL",
+      "value": 0.9951119567950344,
+      "std": 0.007603132099556521,
+      "n_scenes": 6
+    },
+    "M2": {
+      "submodel": "06_sd15_CN",
+      "display_label": "SD1.5 CN",
+      "group": "SD1.5",
+      "value": 0.0,
+      "std": 0.0,
+      "n_scenes": 6
+    },
+    "M3": {
+      "submodel": "07_sdxl_CN",
+      "display_label": "SDXL CN",
+      "group": "SDXL",
+      "value": 0.5979750533964437,
+      "std": 0.1105753612073807,
+      "n_scenes": 6
+    },
+    "M4": {
+      "submodel": "gemini-2.5-flash-image",
+      "display_label": "Gemini 2.5 Flash",
+      "group": "Gemini",
+      "value": 18.628656546274822,
+      "std": 12.27711726742219,
+      "n_scenes": 6
+    },
+    "M6": {
+      "submodel": "07_sdxl_CN",
+      "display_label": "SDXL CN",
+      "group": "SDXL",
+      "value": 0.6637718918206488,
+      "std": 0.10394457782563205,
+      "n_scenes": 6
+    }
+  },
+  "best_overall": {
+    "submodel": "gemini-2.5-flash-image",
+    "display_label": "Gemini 2.5 Flash",
+    "group": "Gemini",
+    "composite_score": 0.7830845056596403,
+    "scene_coverage_ratio": 1.0
+  },
+  "group_representatives": [
+    {
+      "group": "Gemini",
+      "submodel_key": "gemini-2.5-flash-image",
+      "display_label": "Gemini 2.5 Flash",
+      "composite_score": 0.7830845056596403
+    },
+    {
+      "group": "OpenAI",
+      "submodel_key": "gpt-image-1.5",
+      "display_label": "GPT-img-1.5",
+      "composite_score": 0.42765120613825297
+    },
+    {
+      "group": "SD1.5",
+      "submodel_key": "06b_sd15_CN_lora",
+      "display_label": "SD1.5 LoRA",
+      "composite_score": 0.7164410497511717
+    },
+    {
+      "group": "SDXL",
+      "submodel_key": "07_sdxl_ui_loop_CN",
+      "display_label": "SDXL Loop",
+      "composite_score": 0.7066342872791386
+    }
+  ],
+  "group_metric_best": [
+    {
+      "group": "Gemini",
+      "metric_id": "M1",
+      "submodel_key": "gemini-3-pro-image-preview",
+      "display_label": "Gemini 3 Pro",
+      "metric_mean": 0.9918517403767814,
+      "metric_std": 0.013349359839393391,
+      "metric_norm_score": 0.9930764807489123
+    },
+    {
+      "group": "Gemini",
+      "metric_id": "M2",
+      "submodel_key": "gemini-3-pro-image-preview",
+      "display_label": "Gemini 3 Pro",
+      "metric_mean": 0.11119392796067118,
+      "metric_std": 0.094251589605973,
+      "metric_norm_score": 0.8792322938223088
+    },
+    {
+      "group": "Gemini",
+      "metric_id": "M3",
+      "submodel_key": "gemini-2.5-flash-image",
+      "display_label": "Gemini 2.5 Flash",
+      "metric_mean": 0.7829989240852492,
+      "metric_std": 0.18219802044058378,
+      "metric_norm_score": 0.5170679066971836
+    },
+    {
+      "group": "Gemini",
+      "metric_id": "M4",
+      "submodel_key": "gemini-2.5-flash-image",
+      "display_label": "Gemini 2.5 Flash",
+      "metric_mean": 18.628656546274822,
+      "metric_std": 12.27711726742219,
+      "metric_norm_score": 1.0
+    },
+    {
+      "group": "Gemini",
+      "metric_id": "M6",
+      "submodel_key": "gemini-2.5-flash-image",
+      "display_label": "Gemini 2.5 Flash",
+      "metric_mean": 0.5187978971015303,
+      "metric_std": 0.37467785186525987,
+      "metric_norm_score": 0.7947044214330825
+    },
+    {
+      "group": "OpenAI",
+      "metric_id": "M1",
+      "submodel_key": "gpt-image-1",
+      "display_label": "GPT-img-1",
+      "metric_mean": 0.9841190178339078,
+      "metric_std": 0.015305742595304499,
+      "metric_norm_score": 0.976654977842184
+    },
+    {
+      "group": "OpenAI",
+      "metric_id": "M2",
+      "submodel_key": "gpt-image-1.5",
+      "display_label": "GPT-img-1.5",
+      "metric_mean": 0.797109223589076,
+      "metric_std": 0.09422305543188127,
+      "metric_norm_score": 0.13425980832351203
+    },
+    {
+      "group": "OpenAI",
+      "metric_id": "M3",
+      "submodel_key": "gpt-image-1.5",
+      "display_label": "GPT-img-1.5",
+      "metric_mean": 0.9483551716374437,
+      "metric_std": 0.03438365645690367,
+      "metric_norm_score": 0.08547041349918001
+    },
+    {
+      "group": "OpenAI",
+      "metric_id": "M4",
+      "submodel_key": "gpt-image-1.5",
+      "display_label": "GPT-img-1.5",
+      "metric_mean": 18.763766924540203,
+      "metric_std": 8.091396774443977,
+      "metric_norm_score": 0.979266891421423
+    },
+    {
+      "group": "OpenAI",
+      "metric_id": "M6",
+      "submodel_key": "gpt-image-1",
+      "display_label": "GPT-img-1",
+      "metric_mean": 0.031769104301085066,
+      "metric_std": 0.06667914754353049,
+      "metric_norm_score": 0.1050299871289742
+    },
+    {
+      "group": "SD1.5",
+      "metric_id": "M1",
+      "submodel_key": "06b_sd15_CN_lora",
+      "display_label": "SD1.5 LoRA",
+      "metric_mean": 0.954330279167254,
+      "metric_std": 0.07539925323519478,
+      "metric_norm_score": 0.9133944824746059
+    },
+    {
+      "group": "SD1.5",
+      "metric_id": "M2",
+      "submodel_key": "06_sd15_CN",
+      "display_label": "SD1.5 CN",
+      "metric_mean": 0.0,
+      "metric_std": 0.0,
+      "metric_norm_score": 1.0
+    },
+    {
+      "group": "SD1.5",
+      "metric_id": "M3",
+      "submodel_key": "06_sd15_ui_loop_CN",
+      "display_label": "SD1.5 Loop",
+      "metric_mean": 0.7461974419056917,
+      "metric_std": 0.0965851910226515,
+      "metric_norm_score": 0.6131237116020114
+    },
+    {
+      "group": "SD1.5",
+      "metric_id": "M4",
+      "submodel_key": "06b_sd15_CN_lora",
+      "display_label": "SD1.5 LoRA",
+      "metric_mean": 19.437982002894085,
+      "metric_std": 8.660693166270296,
+      "metric_norm_score": 0.8758064866450525
+    },
+    {
+      "group": "SD1.5",
+      "metric_id": "M6",
+      "submodel_key": "06_sd15_ui_loop_CN",
+      "display_label": "SD1.5 Loop",
+      "metric_mean": 0.4166725113459582,
+      "metric_std": 0.14808724495672615,
+      "metric_norm_score": 0.6500861387149962
+    },
+    {
+      "group": "SDXL",
+      "metric_id": "M1",
+      "submodel_key": "07b_sdxl_CN_lora",
+      "display_label": "SDXL LoRA",
+      "metric_mean": 0.9951119567950344,
+      "metric_std": 0.007603132099556521,
+      "metric_norm_score": 1.0
+    },
+    {
+      "group": "SDXL",
+      "metric_id": "M2",
+      "submodel_key": "07_sdxl_CN",
+      "display_label": "SDXL CN",
+      "metric_mean": 0.0,
+      "metric_std": 0.0,
+      "metric_norm_score": 1.0
+    },
+    {
+      "group": "SDXL",
+      "metric_id": "M3",
+      "submodel_key": "07_sdxl_CN",
+      "display_label": "SDXL CN",
+      "metric_mean": 0.5979750533964437,
+      "metric_std": 0.1105753612073807,
+      "metric_norm_score": 1.0
+    },
+    {
+      "group": "SDXL",
+      "metric_id": "M4",
+      "submodel_key": "07b_sdxl_CN_lora",
+      "display_label": "SDXL LoRA",
+      "metric_mean": 21.403462251027424,
+      "metric_std": 5.685593860303646,
+      "metric_norm_score": 0.5741974176988038
+    },
+    {
+      "group": "SDXL",
+      "metric_id": "M6",
+      "submodel_key": "07_sdxl_CN",
+      "display_label": "SDXL CN",
+      "metric_mean": 0.6637718918206488,
+      "metric_std": 0.10394457782563205,
+      "metric_norm_score": 1.0
+    }
+  ],
+  "gallery_manifest": {
+    "families": {
+      "M1": {
+        "family_name": "ROI edit magnitude",
+        "ranked_models": [
+          {
+            "rank": 1,
+            "submodel_key": "07b_sdxl_CN_lora",
+            "display_label": "SDXL LoRA",
+            "run_label": "run_0001",
+            "metric_mean": 0.9951119567950344,
+            "metric_std": 0.007603132099556521,
+            "metric_norm_score": 1.0,
+            "rank_dir": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M1_roi_edit_magnitude\\rank_01__07b_sdxl_CN_lora__run_0001",
+            "copied_scene_items": [
+              {
+                "scene_id": "render_01",
+                "image_stem": "mi_002_condc02_seed42_s0.90_g7.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M1_roi_edit_magnitude\\rank_01__07b_sdxl_CN_lora__run_0001\\render_01__mi_002_condc02_seed42_s0.90_g7.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_02",
+                "image_stem": "mi_002_condc02_seed42_s0.90_g7.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M1_roi_edit_magnitude\\rank_01__07b_sdxl_CN_lora__run_0001\\render_02__mi_002_condc02_seed42_s0.90_g7.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_03",
+                "image_stem": "mi_004_condc01_croma_seed42_s0.90_g6.50_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M1_roi_edit_magnitude\\rank_01__07b_sdxl_CN_lora__run_0001\\render_03__mi_004_condc01_croma_seed42_s0.90_g6.50_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_04",
+                "image_stem": "mi_002_condc02_seed42_s0.90_g7.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M1_roi_edit_magnitude\\rank_01__07b_sdxl_CN_lora__run_0001\\render_04__mi_002_condc02_seed42_s0.90_g7.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_05",
+                "image_stem": "mi_000_condc00_seed42_s0.90_g6.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M1_roi_edit_magnitude\\rank_01__07b_sdxl_CN_lora__run_0001\\render_05__mi_000_condc00_seed42_s0.90_g6.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_06",
+                "image_stem": "mi_001_condc01_seed42_s0.90_g6.50_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M1_roi_edit_magnitude\\rank_01__07b_sdxl_CN_lora__run_0001\\render_06__mi_001_condc01_seed42_s0.90_g6.50_n45__preview.png"
+                ]
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "submodel_key": "gemini-3-pro-image-preview",
+            "display_label": "Gemini 3 Pro",
+            "run_label": "mixed_runs",
+            "metric_mean": 0.9918517403767814,
+            "metric_std": 0.013349359839393391,
+            "metric_norm_score": 0.9930764807489123,
+            "rank_dir": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M1_roi_edit_magnitude\\rank_02__gemini-3-pro-image-preview__mixed_runs",
+            "copied_scene_items": [
+              {
+                "scene_id": "render_01",
+                "image_stem": "edited_image_01",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M1_roi_edit_magnitude\\rank_02__gemini-3-pro-image-preview__mixed_runs\\render_01__edited_image_01__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_02",
+                "image_stem": "edited_image_01",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M1_roi_edit_magnitude\\rank_02__gemini-3-pro-image-preview__mixed_runs\\render_02__edited_image_01__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_03",
+                "image_stem": "edited_image_01",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M1_roi_edit_magnitude\\rank_02__gemini-3-pro-image-preview__mixed_runs\\render_03__edited_image_01__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_04",
+                "image_stem": "edited_image_01",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M1_roi_edit_magnitude\\rank_02__gemini-3-pro-image-preview__mixed_runs\\render_04__edited_image_01__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_05",
+                "image_stem": "edited_image_01",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M1_roi_edit_magnitude\\rank_02__gemini-3-pro-image-preview__mixed_runs\\render_05__edited_image_01__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_06",
+                "image_stem": "edited_image_01",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M1_roi_edit_magnitude\\rank_02__gemini-3-pro-image-preview__mixed_runs\\render_06__edited_image_01__preview.png"
+                ]
+              }
+            ]
+          },
+          {
+            "rank": 3,
+            "submodel_key": "gpt-image-1",
+            "display_label": "GPT-img-1",
+            "run_label": "mixed_runs",
+            "metric_mean": 0.9841190178339078,
+            "metric_std": 0.015305742595304499,
+            "metric_norm_score": 0.976654977842184,
+            "rank_dir": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M1_roi_edit_magnitude\\rank_03__gpt-image-1__mixed_runs",
+            "copied_scene_items": [
+              {
+                "scene_id": "render_01",
+                "image_stem": "gpt-image-1_output",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M1_roi_edit_magnitude\\rank_03__gpt-image-1__mixed_runs\\render_01__gpt-image-1_output__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_02",
+                "image_stem": "gpt-image-1_output",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M1_roi_edit_magnitude\\rank_03__gpt-image-1__mixed_runs\\render_02__gpt-image-1_output__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_03",
+                "image_stem": "gpt-image-1_output",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M1_roi_edit_magnitude\\rank_03__gpt-image-1__mixed_runs\\render_03__gpt-image-1_output__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_04",
+                "image_stem": "gpt-image-1_output",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M1_roi_edit_magnitude\\rank_03__gpt-image-1__mixed_runs\\render_04__gpt-image-1_output__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_05",
+                "image_stem": "gpt-image-1_output",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M1_roi_edit_magnitude\\rank_03__gpt-image-1__mixed_runs\\render_05__gpt-image-1_output__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_06",
+                "image_stem": "gpt-image-1_output",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M1_roi_edit_magnitude\\rank_03__gpt-image-1__mixed_runs\\render_06__gpt-image-1_output__preview.png"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "M2": {
+        "family_name": "Protected region preservation",
+        "ranked_models": [
+          {
+            "rank": 1,
+            "submodel_key": "06_sd15_CN",
+            "display_label": "SD1.5 CN",
+            "run_label": "run_0001",
+            "metric_mean": 0.0,
+            "metric_std": 0.0,
+            "metric_norm_score": 1.0,
+            "rank_dir": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M2_protected_region_preservation\\rank_01__06_sd15_CN__run_0001",
+            "copied_scene_items": [
+              {
+                "scene_id": "render_01",
+                "image_stem": "mi_000_condc01_seed42_s0.85_g9.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M2_protected_region_preservation\\rank_01__06_sd15_CN__run_0001\\render_01__mi_000_condc01_seed42_s0.85_g9.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_02",
+                "image_stem": "mi_000_condc01_seed42_s0.85_g9.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M2_protected_region_preservation\\rank_01__06_sd15_CN__run_0001\\render_02__mi_000_condc01_seed42_s0.85_g9.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_03",
+                "image_stem": "mi_000_condc01_seed42_s0.85_g9.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M2_protected_region_preservation\\rank_01__06_sd15_CN__run_0001\\render_03__mi_000_condc01_seed42_s0.85_g9.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_04",
+                "image_stem": "mi_000_condc01_seed42_s0.85_g9.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M2_protected_region_preservation\\rank_01__06_sd15_CN__run_0001\\render_04__mi_000_condc01_seed42_s0.85_g9.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_05",
+                "image_stem": "mi_000_condc01_seed42_s0.85_g9.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M2_protected_region_preservation\\rank_01__06_sd15_CN__run_0001\\render_05__mi_000_condc01_seed42_s0.85_g9.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_06",
+                "image_stem": "mi_000_condc01_seed42_s0.85_g9.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M2_protected_region_preservation\\rank_01__06_sd15_CN__run_0001\\render_06__mi_000_condc01_seed42_s0.85_g9.00_n45__preview.png"
+                ]
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "submodel_key": "06_sd15_ui_loop_CN",
+            "display_label": "SD1.5 Loop",
+            "run_label": "run_0001",
+            "metric_mean": 0.0,
+            "metric_std": 0.0,
+            "metric_norm_score": 1.0,
+            "rank_dir": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M2_protected_region_preservation\\rank_02__06_sd15_ui_loop_CN__run_0001",
+            "copied_scene_items": [
+              {
+                "scene_id": "render_01",
+                "image_stem": "mi_000_condc01_seed42_s0.85_g9.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M2_protected_region_preservation\\rank_02__06_sd15_ui_loop_CN__run_0001\\render_01__mi_000_condc01_seed42_s0.85_g9.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_02",
+                "image_stem": "mi_000_condc01_seed42_s0.85_g9.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M2_protected_region_preservation\\rank_02__06_sd15_ui_loop_CN__run_0001\\render_02__mi_000_condc01_seed42_s0.85_g9.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_03",
+                "image_stem": "mi_000_condc01_seed42_s0.85_g9.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M2_protected_region_preservation\\rank_02__06_sd15_ui_loop_CN__run_0001\\render_03__mi_000_condc01_seed42_s0.85_g9.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_04",
+                "image_stem": "mi_000_condc01_seed42_s0.85_g9.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M2_protected_region_preservation\\rank_02__06_sd15_ui_loop_CN__run_0001\\render_04__mi_000_condc01_seed42_s0.85_g9.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_05",
+                "image_stem": "mi_000_condc01_seed42_s0.85_g9.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M2_protected_region_preservation\\rank_02__06_sd15_ui_loop_CN__run_0001\\render_05__mi_000_condc01_seed42_s0.85_g9.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_06",
+                "image_stem": "mi_000_condc01_seed42_s0.85_g9.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M2_protected_region_preservation\\rank_02__06_sd15_ui_loop_CN__run_0001\\render_06__mi_000_condc01_seed42_s0.85_g9.00_n45__preview.png"
+                ]
+              }
+            ]
+          },
+          {
+            "rank": 3,
+            "submodel_key": "06b_sd15_CN_lora",
+            "display_label": "SD1.5 LoRA",
+            "run_label": "run_0001",
+            "metric_mean": 0.0,
+            "metric_std": 0.0,
+            "metric_norm_score": 1.0,
+            "rank_dir": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M2_protected_region_preservation\\rank_03__06b_sd15_CN_lora__run_0001",
+            "copied_scene_items": [
+              {
+                "scene_id": "render_01",
+                "image_stem": "mi_000_condc01_seed42_s0.85_g9.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M2_protected_region_preservation\\rank_03__06b_sd15_CN_lora__run_0001\\render_01__mi_000_condc01_seed42_s0.85_g9.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_02",
+                "image_stem": "mi_000_condc01_seed42_s0.85_g9.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M2_protected_region_preservation\\rank_03__06b_sd15_CN_lora__run_0001\\render_02__mi_000_condc01_seed42_s0.85_g9.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_03",
+                "image_stem": "mi_000_condc01_seed42_s0.85_g9.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M2_protected_region_preservation\\rank_03__06b_sd15_CN_lora__run_0001\\render_03__mi_000_condc01_seed42_s0.85_g9.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_04",
+                "image_stem": "mi_000_condc01_seed42_s0.85_g9.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M2_protected_region_preservation\\rank_03__06b_sd15_CN_lora__run_0001\\render_04__mi_000_condc01_seed42_s0.85_g9.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_05",
+                "image_stem": "mi_000_condc01_seed42_s0.85_g9.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M2_protected_region_preservation\\rank_03__06b_sd15_CN_lora__run_0001\\render_05__mi_000_condc01_seed42_s0.85_g9.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_06",
+                "image_stem": "mi_000_condc01_seed42_s0.85_g9.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M2_protected_region_preservation\\rank_03__06b_sd15_CN_lora__run_0001\\render_06__mi_000_condc01_seed42_s0.85_g9.00_n45__preview.png"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "M3": {
+        "family_name": "Border leakage",
+        "ranked_models": [
+          {
+            "rank": 1,
+            "submodel_key": "07_sdxl_CN",
+            "display_label": "SDXL CN",
+            "run_label": "run_0001",
+            "metric_mean": 0.5979750533964437,
+            "metric_std": 0.1105753612073807,
+            "metric_norm_score": 1.0,
+            "rank_dir": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M3_border_leakage\\rank_01__07_sdxl_CN__run_0001",
+            "copied_scene_items": [
+              {
+                "scene_id": "render_01",
+                "image_stem": "mi_002_condc02_seed42_s0.90_g7.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M3_border_leakage\\rank_01__07_sdxl_CN__run_0001\\render_01__mi_002_condc02_seed42_s0.90_g7.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_02",
+                "image_stem": "mi_002_condc02_seed42_s0.90_g7.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M3_border_leakage\\rank_01__07_sdxl_CN__run_0001\\render_02__mi_002_condc02_seed42_s0.90_g7.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_03",
+                "image_stem": "mi_001_condc01_seed42_s0.90_g6.50_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M3_border_leakage\\rank_01__07_sdxl_CN__run_0001\\render_03__mi_001_condc01_seed42_s0.90_g6.50_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_04",
+                "image_stem": "mi_000_condc00_seed42_s0.90_g6.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M3_border_leakage\\rank_01__07_sdxl_CN__run_0001\\render_04__mi_000_condc00_seed42_s0.90_g6.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_05",
+                "image_stem": "mi_001_condc01_seed42_s0.90_g6.50_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M3_border_leakage\\rank_01__07_sdxl_CN__run_0001\\render_05__mi_001_condc01_seed42_s0.90_g6.50_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_06",
+                "image_stem": "mi_003_condc00_croma_seed42_s0.90_g6.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M3_border_leakage\\rank_01__07_sdxl_CN__run_0001\\render_06__mi_003_condc00_croma_seed42_s0.90_g6.00_n45__preview.png"
+                ]
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "submodel_key": "07_sdxl_ui_loop_CN",
+            "display_label": "SDXL Loop",
+            "run_label": "run_0001",
+            "metric_mean": 0.6890475064638156,
+            "metric_std": 0.12666201597374732,
+            "metric_norm_score": 0.7622911560637378,
+            "rank_dir": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M3_border_leakage\\rank_02__07_sdxl_ui_loop_CN__run_0001",
+            "copied_scene_items": [
+              {
+                "scene_id": "render_01",
+                "image_stem": "mi_002_condc02_seed42_s0.90_g7.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M3_border_leakage\\rank_02__07_sdxl_ui_loop_CN__run_0001\\render_01__mi_002_condc02_seed42_s0.90_g7.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_02",
+                "image_stem": "mi_003_condc00_croma_seed42_s0.90_g6.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M3_border_leakage\\rank_02__07_sdxl_ui_loop_CN__run_0001\\render_02__mi_003_condc00_croma_seed42_s0.90_g6.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_03",
+                "image_stem": "mi_002_condc02_seed42_s0.90_g7.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M3_border_leakage\\rank_02__07_sdxl_ui_loop_CN__run_0001\\render_03__mi_002_condc02_seed42_s0.90_g7.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_04",
+                "image_stem": "mi_000_condc00_seed42_s0.90_g6.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M3_border_leakage\\rank_02__07_sdxl_ui_loop_CN__run_0001\\render_04__mi_000_condc00_seed42_s0.90_g6.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_05",
+                "image_stem": "mi_003_condc00_croma_seed42_s0.90_g6.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M3_border_leakage\\rank_02__07_sdxl_ui_loop_CN__run_0001\\render_05__mi_003_condc00_croma_seed42_s0.90_g6.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_06",
+                "image_stem": "mi_002_condc02_seed42_s0.90_g7.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M3_border_leakage\\rank_02__07_sdxl_ui_loop_CN__run_0001\\render_06__mi_002_condc02_seed42_s0.90_g7.00_n45__preview.png"
+                ]
+              }
+            ]
+          },
+          {
+            "rank": 3,
+            "submodel_key": "06_sd15_ui_loop_CN",
+            "display_label": "SD1.5 Loop",
+            "run_label": "run_0001",
+            "metric_mean": 0.7461974419056917,
+            "metric_std": 0.0965851910226515,
+            "metric_norm_score": 0.6131237116020114,
+            "rank_dir": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M3_border_leakage\\rank_03__06_sd15_ui_loop_CN__run_0001",
+            "copied_scene_items": [
+              {
+                "scene_id": "render_01",
+                "image_stem": "mi_002_condc03_seed42_s0.95_g10.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M3_border_leakage\\rank_03__06_sd15_ui_loop_CN__run_0001\\render_01__mi_002_condc03_seed42_s0.95_g10.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_02",
+                "image_stem": "mi_002_condc03_seed42_s0.95_g10.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M3_border_leakage\\rank_03__06_sd15_ui_loop_CN__run_0001\\render_02__mi_002_condc03_seed42_s0.95_g10.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_03",
+                "image_stem": "mi_002_condc03_seed42_s0.95_g10.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M3_border_leakage\\rank_03__06_sd15_ui_loop_CN__run_0001\\render_03__mi_002_condc03_seed42_s0.95_g10.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_04",
+                "image_stem": "mi_000_condc01_seed42_s0.85_g9.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M3_border_leakage\\rank_03__06_sd15_ui_loop_CN__run_0001\\render_04__mi_000_condc01_seed42_s0.85_g9.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_05",
+                "image_stem": "mi_002_condc03_seed42_s0.95_g10.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M3_border_leakage\\rank_03__06_sd15_ui_loop_CN__run_0001\\render_05__mi_002_condc03_seed42_s0.95_g10.00_n45__preview.png"
+                ]
+              },
+              {
+                "scene_id": "render_06",
+                "image_stem": "mi_002_condc03_seed42_s0.95_g10.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M3_border_leakage\\rank_03__06_sd15_ui_loop_CN__run_0001\\render_06__mi_002_condc03_seed42_s0.95_g10.00_n45__preview.png"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "M4": {
+        "family_name": "Color accuracy",
+        "ranked_models": [
+          {
+            "rank": 1,
+            "submodel_key": "gemini-2.5-flash-image",
+            "display_label": "Gemini 2.5 Flash",
+            "run_label": "mixed_runs",
+            "metric_mean": 18.628656546274822,
+            "metric_std": 12.27711726742219,
+            "metric_norm_score": 1.0,
+            "rank_dir": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_01__gemini-2.5-flash-image__mixed_runs",
+            "copied_scene_items": [
+              {
+                "scene_id": "render_01",
+                "image_stem": "edited_image_01",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_01__gemini-2.5-flash-image__mixed_runs\\render_01__edited_image_01__color_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_01__gemini-2.5-flash-image__mixed_runs\\render_01__edited_image_01__color_swatch.png"
+                ]
+              },
+              {
+                "scene_id": "render_02",
+                "image_stem": "edited_image_01",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_01__gemini-2.5-flash-image__mixed_runs\\render_02__edited_image_01__color_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_01__gemini-2.5-flash-image__mixed_runs\\render_02__edited_image_01__color_swatch.png"
+                ]
+              },
+              {
+                "scene_id": "render_03",
+                "image_stem": "edited_image_01",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_01__gemini-2.5-flash-image__mixed_runs\\render_03__edited_image_01__color_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_01__gemini-2.5-flash-image__mixed_runs\\render_03__edited_image_01__color_swatch.png"
+                ]
+              },
+              {
+                "scene_id": "render_04",
+                "image_stem": "edited_image_01",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_01__gemini-2.5-flash-image__mixed_runs\\render_04__edited_image_01__color_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_01__gemini-2.5-flash-image__mixed_runs\\render_04__edited_image_01__color_swatch.png"
+                ]
+              },
+              {
+                "scene_id": "render_05",
+                "image_stem": "edited_image_01",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_01__gemini-2.5-flash-image__mixed_runs\\render_05__edited_image_01__color_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_01__gemini-2.5-flash-image__mixed_runs\\render_05__edited_image_01__color_swatch.png"
+                ]
+              },
+              {
+                "scene_id": "render_06",
+                "image_stem": "edited_image_01",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_01__gemini-2.5-flash-image__mixed_runs\\render_06__edited_image_01__color_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_01__gemini-2.5-flash-image__mixed_runs\\render_06__edited_image_01__color_swatch.png"
+                ]
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "submodel_key": "gpt-image-1.5",
+            "display_label": "GPT-img-1.5",
+            "run_label": "mixed_runs",
+            "metric_mean": 18.763766924540203,
+            "metric_std": 8.091396774443977,
+            "metric_norm_score": 0.979266891421423,
+            "rank_dir": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_02__gpt-image-1.5__mixed_runs",
+            "copied_scene_items": [
+              {
+                "scene_id": "render_01",
+                "image_stem": "gpt-image-1.5_output",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_02__gpt-image-1.5__mixed_runs\\render_01__gpt-image-1.5_output__color_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_02__gpt-image-1.5__mixed_runs\\render_01__gpt-image-1.5_output__color_swatch.png"
+                ]
+              },
+              {
+                "scene_id": "render_02",
+                "image_stem": "gpt-image-1.5_output",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_02__gpt-image-1.5__mixed_runs\\render_02__gpt-image-1.5_output__color_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_02__gpt-image-1.5__mixed_runs\\render_02__gpt-image-1.5_output__color_swatch.png"
+                ]
+              },
+              {
+                "scene_id": "render_03",
+                "image_stem": "gpt-image-1.5_output",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_02__gpt-image-1.5__mixed_runs\\render_03__gpt-image-1.5_output__color_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_02__gpt-image-1.5__mixed_runs\\render_03__gpt-image-1.5_output__color_swatch.png"
+                ]
+              },
+              {
+                "scene_id": "render_04",
+                "image_stem": "gpt-image-1.5_output",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_02__gpt-image-1.5__mixed_runs\\render_04__gpt-image-1.5_output__color_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_02__gpt-image-1.5__mixed_runs\\render_04__gpt-image-1.5_output__color_swatch.png"
+                ]
+              },
+              {
+                "scene_id": "render_05",
+                "image_stem": "gpt-image-1.5_output",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_02__gpt-image-1.5__mixed_runs\\render_05__gpt-image-1.5_output__color_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_02__gpt-image-1.5__mixed_runs\\render_05__gpt-image-1.5_output__color_swatch.png"
+                ]
+              },
+              {
+                "scene_id": "render_06",
+                "image_stem": "gpt-image-1.5_output",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_02__gpt-image-1.5__mixed_runs\\render_06__gpt-image-1.5_output__color_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_02__gpt-image-1.5__mixed_runs\\render_06__gpt-image-1.5_output__color_swatch.png"
+                ]
+              }
+            ]
+          },
+          {
+            "rank": 3,
+            "submodel_key": "06b_sd15_CN_lora",
+            "display_label": "SD1.5 LoRA",
+            "run_label": "run_0001",
+            "metric_mean": 19.437982002894085,
+            "metric_std": 8.660693166270296,
+            "metric_norm_score": 0.8758064866450525,
+            "rank_dir": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_03__06b_sd15_CN_lora__run_0001",
+            "copied_scene_items": [
+              {
+                "scene_id": "render_01",
+                "image_stem": "mi_001_condc02_seed42_s0.90_g9.50_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_03__06b_sd15_CN_lora__run_0001\\render_01__mi_001_condc02_seed42_s0.90_g9.50_n45__color_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_03__06b_sd15_CN_lora__run_0001\\render_01__mi_001_condc02_seed42_s0.90_g9.50_n45__color_swatch.png"
+                ]
+              },
+              {
+                "scene_id": "render_02",
+                "image_stem": "mi_001_condc02_seed42_s0.90_g9.50_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_03__06b_sd15_CN_lora__run_0001\\render_02__mi_001_condc02_seed42_s0.90_g9.50_n45__color_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_03__06b_sd15_CN_lora__run_0001\\render_02__mi_001_condc02_seed42_s0.90_g9.50_n45__color_swatch.png"
+                ]
+              },
+              {
+                "scene_id": "render_03",
+                "image_stem": "mi_000_condc01_seed42_s0.85_g9.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_03__06b_sd15_CN_lora__run_0001\\render_03__mi_000_condc01_seed42_s0.85_g9.00_n45__color_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_03__06b_sd15_CN_lora__run_0001\\render_03__mi_000_condc01_seed42_s0.85_g9.00_n45__color_swatch.png"
+                ]
+              },
+              {
+                "scene_id": "render_04",
+                "image_stem": "mi_001_condc02_seed42_s0.90_g9.50_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_03__06b_sd15_CN_lora__run_0001\\render_04__mi_001_condc02_seed42_s0.90_g9.50_n45__color_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_03__06b_sd15_CN_lora__run_0001\\render_04__mi_001_condc02_seed42_s0.90_g9.50_n45__color_swatch.png"
+                ]
+              },
+              {
+                "scene_id": "render_05",
+                "image_stem": "mi_001_condc02_seed42_s0.90_g9.50_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_03__06b_sd15_CN_lora__run_0001\\render_05__mi_001_condc02_seed42_s0.90_g9.50_n45__color_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_03__06b_sd15_CN_lora__run_0001\\render_05__mi_001_condc02_seed42_s0.90_g9.50_n45__color_swatch.png"
+                ]
+              },
+              {
+                "scene_id": "render_06",
+                "image_stem": "mi_001_condc02_seed42_s0.90_g9.50_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_03__06b_sd15_CN_lora__run_0001\\render_06__mi_001_condc02_seed42_s0.90_g9.50_n45__color_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M4_color_accuracy\\rank_03__06b_sd15_CN_lora__run_0001\\render_06__mi_001_condc02_seed42_s0.90_g9.50_n45__color_swatch.png"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "M6": {
+        "family_name": "Surface texture consistency",
+        "ranked_models": [
+          {
+            "rank": 1,
+            "submodel_key": "07_sdxl_CN",
+            "display_label": "SDXL CN",
+            "run_label": "run_0001",
+            "metric_mean": 0.6637718918206488,
+            "metric_std": 0.10394457782563205,
+            "metric_norm_score": 1.0,
+            "rank_dir": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_01__07_sdxl_CN__run_0001",
+            "copied_scene_items": [
+              {
+                "scene_id": "render_01",
+                "image_stem": "mi_002_condc02_seed42_s0.90_g7.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_01__07_sdxl_CN__run_0001\\render_01__mi_002_condc02_seed42_s0.90_g7.00_n45__texture_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_01__07_sdxl_CN__run_0001\\render_01__mi_002_condc02_seed42_s0.90_g7.00_n45__texture_diffmap.png"
+                ]
+              },
+              {
+                "scene_id": "render_02",
+                "image_stem": "mi_001_condc01_seed42_s0.90_g6.50_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_01__07_sdxl_CN__run_0001\\render_02__mi_001_condc01_seed42_s0.90_g6.50_n45__texture_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_01__07_sdxl_CN__run_0001\\render_02__mi_001_condc01_seed42_s0.90_g6.50_n45__texture_diffmap.png"
+                ]
+              },
+              {
+                "scene_id": "render_03",
+                "image_stem": "mi_001_condc01_seed42_s0.90_g6.50_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_01__07_sdxl_CN__run_0001\\render_03__mi_001_condc01_seed42_s0.90_g6.50_n45__texture_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_01__07_sdxl_CN__run_0001\\render_03__mi_001_condc01_seed42_s0.90_g6.50_n45__texture_diffmap.png"
+                ]
+              },
+              {
+                "scene_id": "render_04",
+                "image_stem": "mi_005_condc02_croma_seed42_s0.90_g7.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_01__07_sdxl_CN__run_0001\\render_04__mi_005_condc02_croma_seed42_s0.90_g7.00_n45__texture_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_01__07_sdxl_CN__run_0001\\render_04__mi_005_condc02_croma_seed42_s0.90_g7.00_n45__texture_diffmap.png"
+                ]
+              },
+              {
+                "scene_id": "render_05",
+                "image_stem": "mi_000_condc00_seed42_s0.90_g6.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_01__07_sdxl_CN__run_0001\\render_05__mi_000_condc00_seed42_s0.90_g6.00_n45__texture_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_01__07_sdxl_CN__run_0001\\render_05__mi_000_condc00_seed42_s0.90_g6.00_n45__texture_diffmap.png"
+                ]
+              },
+              {
+                "scene_id": "render_06",
+                "image_stem": "mi_003_condc00_croma_seed42_s0.90_g6.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_01__07_sdxl_CN__run_0001\\render_06__mi_003_condc00_croma_seed42_s0.90_g6.00_n45__texture_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_01__07_sdxl_CN__run_0001\\render_06__mi_003_condc00_croma_seed42_s0.90_g6.00_n45__texture_diffmap.png"
+                ]
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "submodel_key": "07_sdxl_ui_loop_CN",
+            "display_label": "SDXL Loop",
+            "run_label": "run_0001",
+            "metric_mean": 0.6528624909331158,
+            "metric_std": 0.10125716643284217,
+            "metric_norm_score": 0.984551355080173,
+            "rank_dir": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_02__07_sdxl_ui_loop_CN__run_0001",
+            "copied_scene_items": [
+              {
+                "scene_id": "render_01",
+                "image_stem": "mi_002_condc02_seed42_s0.90_g7.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_02__07_sdxl_ui_loop_CN__run_0001\\render_01__mi_002_condc02_seed42_s0.90_g7.00_n45__texture_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_02__07_sdxl_ui_loop_CN__run_0001\\render_01__mi_002_condc02_seed42_s0.90_g7.00_n45__texture_diffmap.png"
+                ]
+              },
+              {
+                "scene_id": "render_02",
+                "image_stem": "mi_002_condc02_seed42_s0.90_g7.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_02__07_sdxl_ui_loop_CN__run_0001\\render_02__mi_002_condc02_seed42_s0.90_g7.00_n45__texture_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_02__07_sdxl_ui_loop_CN__run_0001\\render_02__mi_002_condc02_seed42_s0.90_g7.00_n45__texture_diffmap.png"
+                ]
+              },
+              {
+                "scene_id": "render_03",
+                "image_stem": "mi_002_condc02_seed42_s0.90_g7.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_02__07_sdxl_ui_loop_CN__run_0001\\render_03__mi_002_condc02_seed42_s0.90_g7.00_n45__texture_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_02__07_sdxl_ui_loop_CN__run_0001\\render_03__mi_002_condc02_seed42_s0.90_g7.00_n45__texture_diffmap.png"
+                ]
+              },
+              {
+                "scene_id": "render_04",
+                "image_stem": "mi_002_condc02_seed42_s0.90_g7.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_02__07_sdxl_ui_loop_CN__run_0001\\render_04__mi_002_condc02_seed42_s0.90_g7.00_n45__texture_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_02__07_sdxl_ui_loop_CN__run_0001\\render_04__mi_002_condc02_seed42_s0.90_g7.00_n45__texture_diffmap.png"
+                ]
+              },
+              {
+                "scene_id": "render_05",
+                "image_stem": "mi_002_condc02_seed42_s0.90_g7.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_02__07_sdxl_ui_loop_CN__run_0001\\render_05__mi_002_condc02_seed42_s0.90_g7.00_n45__texture_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_02__07_sdxl_ui_loop_CN__run_0001\\render_05__mi_002_condc02_seed42_s0.90_g7.00_n45__texture_diffmap.png"
+                ]
+              },
+              {
+                "scene_id": "render_06",
+                "image_stem": "mi_002_condc02_seed42_s0.90_g7.00_n45",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_02__07_sdxl_ui_loop_CN__run_0001\\render_06__mi_002_condc02_seed42_s0.90_g7.00_n45__texture_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_02__07_sdxl_ui_loop_CN__run_0001\\render_06__mi_002_condc02_seed42_s0.90_g7.00_n45__texture_diffmap.png"
+                ]
+              }
+            ]
+          },
+          {
+            "rank": 3,
+            "submodel_key": "gemini-2.5-flash-image",
+            "display_label": "Gemini 2.5 Flash",
+            "run_label": "mixed_runs",
+            "metric_mean": 0.5187978971015303,
+            "metric_std": 0.37467785186525987,
+            "metric_norm_score": 0.7947044214330825,
+            "rank_dir": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_03__gemini-2.5-flash-image__mixed_runs",
+            "copied_scene_items": [
+              {
+                "scene_id": "render_01",
+                "image_stem": "edited_image_01",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_03__gemini-2.5-flash-image__mixed_runs\\render_01__edited_image_01__texture_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_03__gemini-2.5-flash-image__mixed_runs\\render_01__edited_image_01__texture_diffmap.png"
+                ]
+              },
+              {
+                "scene_id": "render_02",
+                "image_stem": "edited_image_01",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_03__gemini-2.5-flash-image__mixed_runs\\render_02__edited_image_01__texture_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_03__gemini-2.5-flash-image__mixed_runs\\render_02__edited_image_01__texture_diffmap.png"
+                ]
+              },
+              {
+                "scene_id": "render_03",
+                "image_stem": "edited_image_01",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_03__gemini-2.5-flash-image__mixed_runs\\render_03__edited_image_01__texture_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_03__gemini-2.5-flash-image__mixed_runs\\render_03__edited_image_01__texture_diffmap.png"
+                ]
+              },
+              {
+                "scene_id": "render_04",
+                "image_stem": "edited_image_01",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_03__gemini-2.5-flash-image__mixed_runs\\render_04__edited_image_01__texture_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_03__gemini-2.5-flash-image__mixed_runs\\render_04__edited_image_01__texture_diffmap.png"
+                ]
+              },
+              {
+                "scene_id": "render_05",
+                "image_stem": "edited_image_01",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_03__gemini-2.5-flash-image__mixed_runs\\render_05__edited_image_01__texture_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_03__gemini-2.5-flash-image__mixed_runs\\render_05__edited_image_01__texture_diffmap.png"
+                ]
+              },
+              {
+                "scene_id": "render_06",
+                "image_stem": "edited_image_01",
+                "assets": [
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_03__gemini-2.5-flash-image__mixed_runs\\render_06__edited_image_01__texture_preview.png",
+                  "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\multiscene_report\\04_best_models_gallery\\M6_surface_texture_consistency\\rank_03__gemini-2.5-flash-image__mixed_runs\\render_06__edited_image_01__texture_diffmap.png"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "top_n": 3
+  },
+  "warnings_count": 0
+}

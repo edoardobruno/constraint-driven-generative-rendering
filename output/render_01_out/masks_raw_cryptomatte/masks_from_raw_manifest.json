@@ -1,0 +1,86 @@
+{
+  "crypto_exr": "input/render_01_in/render_01_exr_raw/render_01_raw.cryptomatte.0000.exr",
+  "output_masks_dir": "output/render_01_out/masks_raw_cryptomatte",
+  "sets": [
+    {
+      "crypto_name": "VRayCryptomatte_layer name",
+      "metadata_id": "313d61f",
+      "status": "ok",
+      "scheme": "R",
+      "prefixes": [
+        "VRayCryptomatte_layer name00",
+        "VRayCryptomatte_layer name01",
+        "VRayCryptomatte_layer name02"
+      ],
+      "levels": 6,
+      "items_in_manifest": 28,
+      "written": 25,
+      "skipped_empty": 3,
+      "out_dir": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_layer_name"
+    },
+    {
+      "crypto_name": "VRayCryptomatte_node user propety",
+      "metadata_id": "5e827d1",
+      "status": "ok",
+      "scheme": "R",
+      "prefixes": [
+        "VRayCryptomatte_node user propety00",
+        "VRayCryptomatte_node user propety01",
+        "VRayCryptomatte_node user propety02"
+      ],
+      "levels": 6,
+      "items_in_manifest": 1,
+      "written": 1,
+      "skipped_empty": 0,
+      "out_dir": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_user_propety"
+    },
+    {
+      "crypto_name": "VRayCryptomatte_node name",
+      "metadata_id": "7816069",
+      "status": "ok",
+      "scheme": "R",
+      "prefixes": [
+        "VRayCryptomatte_node name00",
+        "VRayCryptomatte_node name01",
+        "VRayCryptomatte_node name02"
+      ],
+      "levels": 6,
+      "items_in_manifest": 423,
+      "written": 185,
+      "skipped_empty": 238,
+      "out_dir": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name"
+    },
+    {
+      "crypto_name": "VRayCryptomatte_node material name",
+      "metadata_id": "a201f6f",
+      "status": "ok",
+      "scheme": "R",
+      "prefixes": [
+        "VRayCryptomatte_node material name00",
+        "VRayCryptomatte_node material name01",
+        "VRayCryptomatte_node material name02"
+      ],
+      "levels": 6,
+      "items_in_manifest": 68,
+      "written": 45,
+      "skipped_empty": 23,
+      "out_dir": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_material_name"
+    },
+    {
+      "crypto_name": "VRayCryptomatte_node name with hierarchy",
+      "metadata_id": "f8e3035",
+      "status": "ok",
+      "scheme": "R",
+      "prefixes": [
+        "VRayCryptomatte_node name with hierarchy00",
+        "VRayCryptomatte_node name with hierarchy01",
+        "VRayCryptomatte_node name with hierarchy02"
+      ],
+      "levels": 6,
+      "items_in_manifest": 423,
+      "written": 185,
+      "skipped_empty": 238,
+      "out_dir": "output/render_01_out/masks_raw_cryptomatte/cryptomatte/VRayCryptomatte_node_name_with_hierarchy"
+    }
+  ]
+}

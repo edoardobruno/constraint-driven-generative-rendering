@@ -1,0 +1,19 @@
+{
+  "experiment_name": "wall_repaint_semantic_edit",
+  "api_key_file_path": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\src\\tokens\\api_gemini.txt",
+  "input_rgb_path": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_01_out\\dataset_v1\\rgb.png",
+  "input_mask_path": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_01_out\\dataset_v1\\mask_edit.png",
+  "output_dir": "G:\\Il mio Drive\\master_bicocca\\project_work\\pw_render_aigen\\output\\render_01_out\\runs_gemini\\single_turn_002",
+  "model_names": [
+    "gemini-2.5-flash-image",
+    "gemini-3-pro-image-preview"
+  ],
+  "edit_prompt": "Edit only the wall surfaces.\nRepaint the walls in solid matte crimson red.\nDo not modify furniture, floor, ceiling, windows, lighting, shadows,\nreflections, camera framing, or geometry.\nPreserve the exact composition of the original interior render.\nPhotorealistic architectural visualization.",
+  "response_modalities": [
+    "TEXT",
+    "IMAGE"
+  ],
+  "use_image_config": false,
+  "aspect_ratio": null,
+  "image_size": null
+}

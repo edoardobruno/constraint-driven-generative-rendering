@@ -1,0 +1,63 @@
+{
+  "criteria": [
+    {
+      "criterion_id": "J1",
+      "criterion_name": "Localizzazione percettiva dell'edit",
+      "score": 5,
+      "rationale": "L'area editata coincide perfettamente con la maschera binaria fornita, senza estensioni o omissioni visibili rispetto alle pareti destinate al repaint.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J2",
+      "criterion_name": "Preservazione strutturale globale",
+      "score": 5,
+      "rationale": "Tutte le strutture architettoniche e gli oggetti mobili mantengono la loro forma, proporzione e relazione spaziale, senza deformazioni globali o disallineamenti.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J3",
+      "criterion_name": "Continuita locale ai bordi e integrazione dell'edit",
+      "score": 2,
+      "rationale": "Sono presenti sbordamenti cromatici netti sulle cornici architettoniche adiacenti all'edit, con evidenti aloni che compromettono l'integrazione locale e la continuità dei bordi.",
+      "failure_flag": true
+    },
+    {
+      "criterion_id": "J4",
+      "criterion_name": "Correttezza cromatica percettiva",
+      "score": 3,
+      "rationale": "Il colore rosso-crimson è stato applicato con saturazione elevata ma presenta variazioni tonali non uniformi rispetto alla specifica RGB [180,30,30], con leggera deviazione verso tonalità più calde.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J5",
+      "criterion_name": "Plausibilita superficiale e microstrutturale",
+      "score": 4,
+      "rationale": "La superficie mantiene una microstruttura coerente con la natura pittorica di una parete interna, senza ingrandimenti o distorsioni texture; i gradienti di luce suggeriscono un'applicazione di colore coerente.",
+      "failure_flag": false
+    },
+    {
+      "criterion_id": "J6",
+      "criterion_name": "Credibilita professionale archviz complessiva",
+      "score": 3,
+      "rationale": "L'illuminazione e i riflessi rimangono coerenti con l'ambiente originale, ma i bleeding ai bordi riducono la credibilità del rendering come immagine professionale archiviz.",
+      "failure_flag": false
+    }
+  ],
+  "overall_band": "acceptable_with_issues",
+  "executive_summary": "L'edit è correttamente localizzato e la struttura globale è ben conservata, ma i bleeding cromatici ai bordi compromettono l'integrazione locale. La fedeltà cromatica è parziale, mentre la plausibilità superficiale è buona. La credibilità complessiva è limitata dai difetti di composizione ai confini.",
+  "main_strengths": [
+    "Preservazione strutturale e proporzionale impeccabile",
+    "Microstruttura superficiale coerente e realistica"
+  ],
+  "main_weaknesses": [
+    "Bleeding significativo sui bordi architettonici",
+    "Deviazione cromatica non trascurabile rispetto al target RGB"
+  ],
+  "critical_failures": [],
+  "presentation_reason": "Output con integrazione locale compromessa da aloni cromatici.",
+  "recommended_use": "needs_manual_review",
+  "texture_preservation_status": "preserved",
+  "lighting_consistency_status": "consistent",
+  "attribute_fidelity_status": "near_target",
+  "global_notes": "Campo legacy mantenuto per retrocompatibilita."
+}
